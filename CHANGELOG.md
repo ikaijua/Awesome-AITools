@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## November 2026
+- Added GetMeAudio to Text to Speech (TTS) (both EN/CN): multi-speaker AI voiceover studio with pause control and automatic background music ducking
 - Added Orchestrator to Agent Workspaces & Collaboration
 - Added Gemini Omni to Video Creation, plus EN/CN deep-dive discussions
 - Added 豆包工作 to 语音合成 TTS (CN only, no English release): generates voiceover audio inside PPT / video workflows
