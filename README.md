@@ -462,6 +462,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | immersive-translate | Open source project. Immersive bilingual web translation extension | [GitHub](https://github.com/immersive-translate/immersive-translate/) <br> ![GitHub Repo stars](https://img.shields.io/github/stars/immersive-translate/immersive-translate?style=social)| Free |
 | openai-translator | Open source project. Crossword translation browser plugin and cross-platform desktop application based on ChatGPT API | [GitHub](https://github.com/nextai-translator/nextai-translator) <br> ![GitHub Repo stars](https://img.shields.io/github/stars/nextai-translator/nextai-translator?style=social)| Free, requires OpenAI API key |
 |RTranslator |RTranslator is an open-source, free, and offline real-time translation app for Android.|[GitHub](https://github.com/niedev/RTranslator) <br> ![GitHub Repo stars](https://img.shields.io/github/stars/niedev/RTranslator?style=social)|Free|
+| Palingo | Bilingual web translation, YouTube/TED dual-subtitle sentence dictation, and layout-preserving two-column academic PDF/EPUB translation; includes an MIT-licensed local EPUB reader extension | [URL](https://palingo.pro/en/) <br> [GitHub](https://github.com/ashenp/palingo-epub-reader) | Freemium |
 
 ### Speech Recognition & Subtitles
 
