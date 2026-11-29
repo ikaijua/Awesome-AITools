@@ -4,6 +4,8 @@ Thanks for your interest in improving this list! Awesome-AITools is a curated, b
 
 There is no application code. The value is in keeping entries accurate, links alive, and the two READMEs in sync.
 
+*Creative, surprising projects and PRs are more likely to be accepted, so make the surprise explicit in your PR: what makes this tool (or this contribution) genuinely different. A perfectly formatted bilingual PR with a changelog entry and a standout write-up is always welcome.*
+
 ## Ways to contribute
 
 - **Recommend a tool** — submit a PR that adds the entry directly to both READMEs. Focus your PR on the three [submission requirements](#before-you-submit) below.
