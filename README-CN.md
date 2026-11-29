@@ -13,6 +13,7 @@
 
 这个仓库收集整理AI相关的实用工具，欢迎大家一起推荐更多实用的AI工具，[贡献指南](CONTRIBUTING-CN.md)
 
+- [薅羊毛指南（免费额度/优惠）](https://github.com/ikaijua/Awesome-AITools/discussions/1616)
 - [AI新闻动态](https://github.com/ikaijua/Awesome-AITools/discussions?discussions_q=is%3Aopen+label%3A%22AI+news%22)
 - [赞助项目/赞赏支持](#赞助项目-赞赏支持)
 
@@ -24,8 +25,33 @@
 
 <details open>
 <summary>点击折叠</summary>
+
+<br>
+
+Zapply 是一个求职申请平台，提供自动填写申请的 Chrome 扩展、职位信息、多份简历档案和申请进度跟踪。
+
+[![使用 Zapply 快速申请职位](apply-faster-banner.png)](https://app.zapply.jobs/onboarding/?ref=github-cta-ikaijua)
+
+Zapply 提供：
+
+- Chrome 扩展，帮助快速自动填写职位申请。
+- 专属职位页面，展示不同岗位的最新招聘信息。
+- 多份个人档案，适用于不同简历和求职岗位。
+- 求职申请跟踪，以及连续申请记录和坚持奖励。
+
+<p align="center">
+<a href="https://app.zapply.jobs/onboarding/?ref=github-cta-ikaijua">
+<img src="get-started-button.png" alt="访问 Zapply" width="700">
+</a> </p>
+
+<p align="right"><sub>由 Zapply 赞助</sub></p>
+
 <br>
 <table>
+  <tr>
+    <td width="180" align="center"><a href="https://x6.ai/" target="_blank"><img src="assets/sponsors/x6ai-logo.jpg" alt="x6.ai" width="100"><br><b>x6.ai</b></a></td>
+    <td><a href="https://x6.ai/" target="_blank"><b>x6.ai</b></a> — 一个 Key 畅用 Claude、GPT、Gemini、DeepSeek、Grok 等主流模型，完全兼容 OpenAI 接口。Claude 低至官价 1.9 折；5 美元订阅套餐，用量约等于 Claude 官方 20 美元 Pro 套餐。自带定制 Harness 客户端，免配置、开箱即用，新手也能轻松上手。<a href="https://console.x6pro.io/register?code=AQa4Fdc3" target="_blank">点此注册领 8 折优惠券</a>。</td>
+  </tr>
   <tr>
     <td width="180" align="center"><a href="https://www.xuanshuapi.com/" target="_blank"><img src="assets/sponsors/xuanshuapi-logo.svg" alt="玄枢API" width="100"><br><b>玄枢API</b></a></td>
     <td><a href="https://www.xuanshuapi.com/" target="_blank"><b>玄枢API</b></a> — 面向企业、技术团队和个人开发者的新一代 AI 模型路由网关，提供企业级稳定性的全球顶级模型（Claude、GPT、Grok 等）一站式 API 接入。充值享八折，模型 2 折起，注册送 5 美金，企业支持开票；点<a href="https://www.xuanshuapi.com/register?aff=AWESOME-AI-TOOLS&promo=AWESOME-AI-TOOLS" target="_blank">此链接</a>注册额外获赠 5 美金额度。</td>
@@ -77,32 +103,36 @@
 ### AI 助手与专有模型
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
-| ChatGPT | 🌟 OpenAI 的 AI 助手，当前最强模型：**GPT-6 Astra**；DevDay 发布的 **GPT-6.1 Sol** 与 **GPT-6 Luna** 将 API 价格下调约 50%（Sol $2/$10、Luna 输入 $0.10 起每百万 token），消费端额度内免费用。**核心差异：** 持久记忆和用户画像 —— 跨会话记住偏好、续聊最自然；通用能力最均衡，适合日常、编程和创意写作。<br>2026 年 10 月 7 日起，**GPT-6（Sol/Luna）与 Intelligent UI** 开始向全球所有 ChatGPT 用户推出：付费用户默认由 GPT-6 Sol 驱动，Free/Go 用户由 GPT-6 Luna 驱动，回复可自动渲染交互式图表、表单和可视化界面。<br>1.[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1079)<br>2.[开通ChatGPT订阅经验](https://github.com/ikaijua/Awesome-AITools/discussions/1025) | 1. [URL](https://chatgpt.com)<br>2. [API](https://platform.openai.com/) | 免费/付费 |
+| ChatGPT | 🌟 OpenAI 的 AI 助手，当前最强模型：**GPT-6 Astra，用来处理复杂推理**；搭配 Sol、Terra 等模型兼顾日常任务的速度与成本。<br>**核心优势：**<br>1. **旗舰模型能力在第一梯队，图像生成模型行业最强。**<br>2. 持久记忆和用户画像——跨会话记住偏好、续聊最自然。<br>3. 通用能力最均衡，适合日常、编程和创意写作。<br>4. 相比 Claude，对特定区域用户的风控没那么严格。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1079)<br>[开通 ChatGPT 订阅经验](https://github.com/ikaijua/Awesome-AITools/discussions/1025) | 1. [URL](https://chatgpt.com)<br>2. [API](https://platform.openai.com/) | 免费/付费 |
 | 豆包 | 🌟 字节跳动的 AI 助手，当前旗舰：**Doubao-Seed-2.1 Pro**（Pro 最新快照 260915）；滚动迭代的最强版本为 **Doubao-Seed-Evolving**（用户无感迁移）。**核心差异：** 字节生态入口 + 多模态交互 —— 集成搜索、语音、音乐等能力；<br>2026-08 推出办公 Agent「豆包工作」：虚拟桌面操作电脑、飞书上下文打通、200+ 技能与连接器、多 Agents 并行协作，**可做文字转语音（TTS）**：讲稿、文档能直接转成配音，做 PPT / 视频时自动合成旁白。**在桌面端下载并登录豆包工作，即可免费领取 30 天订阅权益。**[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/944) | 1. [URL](https://www.doubao.com/)<br>2. [API](https://www.volcengine.com/product/ark) | 免费 |
-| Claude | 🌟 Anthropic 研发的 AI 助手，当前最强模型：**Claude Fable 5.1**（公开版）/ **Mythos 5.1**（可信访问）；<br>**Opus 5.5**（9-22）在大多数任务上媲美 Fable 5.1 且成本低约 40%，**Sonnet 5.5**（9-28）、**Haiku 5.5**（10-7，$0.10/$0.50 每百万 token，≤100k）进一步压低价格，Sonnet 5.5 cache read 降价 50%。**核心差异：** Cowork 模式把 AI 从"聊天机器人"变成可拉取数据、生成 Excel 预测模型并执行工作流的代理；**Claude Duet**（10-21 研究预览，基于 Opus 5.5）是主动式智能体，每天推送跨应用简报、监控已连接应用并在后台工作，敏感操作需用户批准。在编程、长上下文、安全和企业场景最强。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1104) | 1. [URL](https://claude.ai/)<br>2. [API](https://console.anthropic.com/) | 免费/付费 |
-| Gemini | 🌟 Google 的 AI 助手，原生多模态、Deep Research 与 Workspace 集成。**Gemini 4 Carbon**（10-28 发布）是 Google 目前最强模型——主打网络安全与长程 Agent 任务，登顶 Artificial Analysis Intelligence Index v5.0（59 分），正通过 Fairwind 优先向网络防御方分级开放。**Gemini 4 Argon** 仍是公开可用旗舰（API、AI Studio、Enterprise、Gemini App；100 万 token 输入输出共享预算）；**Gemini 3.8 Flash** 为快速版。Gemini Spark 可跨 Gmail、Calendar、Tasks 执行后台任务。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1108) | 1. [URL](https://gemini.google.com/)<br>2. [API](https://aistudio.google.com/) | 免费/付费 |
-| 通义千问 | 阿里云的 AI 助手，当前最强模型：**Qwen3.8-Max**（8 月 3 日 GA；Qwen3.8-27B 开源权重于 8 月 14 日发布）。**核心差异：** 开源权重 2.4T MoE + 长链路 Agent 推理 —— 支持 100 万超长上下文、原生多模态和深度研究。 | 1. [URL](https://chat.qwen.ai/)<br>2. [API](https://bailian.console.aliyun.com/) | 免费 |
+| Claude | 🌟 Anthropic 的 AI 助手，当前公开旗舰：**Claude Fable 5.2，用来处理高难编程与知识工作**；Opus 5.5 作为日常主力，Sonnet、Haiku 兼顾速度与成本。<br>**核心优势：**<br>1. **旗舰模型当前位列 Artificial Analysis 智能指数第一（Fable 5.2，max 档），复杂编程与专业知识工作表现突出。**<br>2. Claude Code 面向整个代码库完成修改、测试和排错，适合需要多步推进的开发任务。<br>3. Cowork 可结合本地文件与已连接应用，交付带公式的表格、报告和演示文稿。<br>4. Skills、连接器与子代理可组合成可复用的专业工作流，适合持续处理团队任务。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1104) | 1. [URL](https://claude.ai/)<br>2. [API](https://console.anthropic.com/) | 免费/付费 |
+| Gemini | 🌟 Google 的 AI 助手，当前最强模型：**Gemini 4 Carbon，用来处理复杂推理与长程任务**；搭配 Argon 处理日常软件工程与知识工作，Flash 侧重快速响应。<br>**核心优势：**<br>1. **原生多模态理解，可结合文本、图像、音频和视频分析问题。**<br>2. 与 Google 生态深度整合，可在授权后结合 Gmail、Drive 与 Calendar 处理邮件、资料和日程。<br>3. 长上下文适合集中分析长文档、代码和视频资料；Carbon 模型支持最高 100 万 token，客户端额度依套餐而定。<br>4. 结合 Google 搜索与 Deep Research，适合从多源检索、资料整理推进到研究报告。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1108) | 1. [URL](https://gemini.google.com/)<br>2. [API](https://aistudio.google.com/) | 免费/付费 |
+| 通义千问 | 阿里云的 AI 助手，新一代旗舰 **Qwen4-Max-Preview** 已开放预览，面向复杂编程、知识工作与智能体任务。**核心优势：** 结合文本、图片和视频理解处理资料，并通过联网搜索与工具调用推进任务；模型支持最高 100 万 token 上下文。预览 API 仅通过 Token Plan 开放；Qwen4 预览模型与另行提供的开放权重模型需分别看待。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1656) | 1. [URL](https://chat.qwen.ai/)<br>2. [API](https://bailian.console.aliyun.com/) | 免费/付费 |
 | 腾讯元宝 | 腾讯的 AI 助手，当前最强模型：**混元 Hy4 preview**（2026 年 8 月发布并开源，1M 上下文）。**核心差异：** 混元 + DeepSeek 双模型可切换；依托腾讯生态，适合中文搜索和内容创作。 | 1. [腾讯元宝智能助手](https://hunyuan.tencent.com/bot)<br>2. [混元 AI Studio](https://hunyuan.tencent.com/) | 免费 |
 | DeepSeek | DeepSeek 的 AI 助手，网页端、App 和 API 已更新为 **DeepSeek-V4.1-Flash-1017**。主打低成本推理、编程与智能体任务，支持原生多模态理解，模型权重采用 MIT 许可。此次更新重点改善从零构建完整项目的能力，并缩短任务耗时和输出长度；模型价格与 `deepseek-flash` 调用名不变。评测提升来自官方披露，实际表现取决于任务及运行框架。 | 1. [URL](https://chat.deepseek.com/)<br>2. [API](https://platform.deepseek.com/) | 免费/付费 |
-| 月之暗面的 Kimi Chat | Moonshot AI 的 AI 助手，当前最强模型：**Kimi K3.1 Pro**（2026-10-24 发布，K3.1 系列首款）——3 万亿级参数、100 万 token 上下文，在编程智能体、3D 创作与金融工作流上大幅提升：Terminal-Bench 4.0 得分 65.7%（超 GPT-6 Astra）、BenchCAD 3D 基准 92.7%、OfficeQA Pro v2 金融基准 64.4 获当前 SoTA。同步推出 **K3.1 Pro Highspeed** 高速版（同等智能、输出速度约 2~3 倍），完整模型权重将于 11 月 4 日前发布。**核心差异：** 面向软件工程、知识工作和深度推理。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1413) | 1. [kimi](https://kimi.moonshot.cn/)<br>2. [Moonshot AI 开放平台](https://platform.moonshot.cn/) | 免费 |
+| 月之暗面的 Kimi Chat | Moonshot AI 的 AI 助手，当前旗舰：**Kimi K3.1 Pro，用来处理长资料、复杂编程与财务研究**；另有 Highspeed 高速版。<br>**核心优势：**<br>1. **长资料分析：模型支持最高 100 万 token 上下文，适合结合多份文档和代码梳理问题；客户端额度依套餐而定。**<br>2. 项目编程：通过 Kimi Code 从修改现有代码推进到完整项目开发，也能结合游戏引擎制作交互作品。<br>3. 财务研究：可跨财报核对数据、追溯来源并建立财务模型，适合把资料整理推进到分析工作簿。<br>4. 3D 创作：3D Make 可将文字、草图或参考图转为模型，支持在线预览、编辑及导出用于 3D 打印。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1413) | 1. [kimi](https://kimi.moonshot.cn/)<br>2. [Moonshot AI 开放平台](https://platform.moonshot.cn/) | 免费/付费 |
 | 智谱AI | 智谱 AI 的 AI 助手，当前最强模型：**GLM-5.3**（2026 年 8 月发布）；同步提供 **GLM-5.3-Flash**（原生多模态，MIT 开源权重，100 万 token 上下文），编程与 Agent 能力接近 Claude Opus 4.8，价格大幅降低。**核心差异：** Agentic 编程、仓库级分析、网络安全与长上下文推理。 | 1. [URL](https://chat.z.ai/)<br>2. [API 开发者网站](https://open.bigmodel.cn/) | 免费/付费 |
 | Minimax | MiniMax 的 AI 助手，当前最强模型：**MiniMax-M3**。**核心差异：** 长文本 + 多模态 Agent —— 支持超长上下文和语音/文本混合交互，适合内容创作和复杂任务。 | 1. [URL](https://www.minimax.io/)<br>2. [API](https://platform.minimaxi.com/) | 免费/付费 |
 | Grok | SpaceXAI（原 xAI）的 AI 助手，当前最强模型：**Grok 4.7**（2026 年 9 月 21 日发布；主打编程与知识工作，500K 上下文，支持文本与图像输入）。**核心差异：** 实时 X 数据访问 —— 可直接调用 X 帖子作为信息源，实时新闻和事件跟踪能力强。 | 1. [URL](https://x.com/i/grok)<br>2. [API](https://console.x.ai/) | 免费/付费 |
 | Meta Muse | 🌱 Meta 的个人 AI 智能体，可代办差旅、购物、表单和邮件日历任务，在隔离虚拟机中执行，敏感操作需用户确认。**Muse Wonder** 计划优先向 Muse 订阅用户推出；开发者已可通过 Meta Model API、Muse Code 使用 Wonder，Wonder Full 则面向 Muse Code 订阅用户。服务按地区向成年人开放，提供免费和付费方案，具体可用范围以官网为准。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1010) | [URL](https://muse.ai/) | 免费/付费 |
 
 ### 决策模型
+
+API 价格单位：美元/百万输入 token，输出免费。核对日期：2026-11-15；详细规则见定价链接。
+
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
-| Jev | 🌱 TypeSafe AI 推出的"System One"决策模型（当前为 early access）——不生成任何文本，只通过三类原语（Choice/Score/Noul）返回带校准概率的类型化答案，底层采用 RLCD 训练使置信度与实际正确率对齐。官方称结构化任务上比前沿大模型快 20-200 倍、成本低至 1/40；<br>输入 $0.042/百万 token，输出免费，延迟 70-500ms。注意：性能数字为官方口径，尚无第三方验证。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/996) | [URL](https://typesafe.ai/) | 免费/付费 |
-| SemIf（原名 OpenJev） | 🌱 MIT 许可的**独立开源项目**（官方声明与 Jev / TypeSafe 无关联），把「运行时语义决策」做成一次前向即可读出的概率接口：**不训练、不微调**，用冻结的 Qwen3.5-4B **直接读取各选项概率**，不生成任何文本、无需 JSON 解析——面向 agent 的小决策（路由、重试、证据是否成立）。21 个是非判断：直接读概率中位 **1.02s**，逐字生成 JSON 需 **5.33s**（约 5.2 倍）；与 TypeSafe 公开的 102 条子集一致率 **84.5%**（闭源 Jev 公布 88.3%）。可跑在单卡 3090、Apple Silicon（MLX/MPS）、纯 CPU（llama.cpp），也有免 waitlist 的纯浏览器 WebGPU demo。 | [GitHub](https://github.com/TheoLeeCJ/SemIf-OpenJev) ![GitHub Repo stars](https://img.shields.io/github/stars/TheoLeeCJ/SemIf-OpenJev?style=social) [官网/Demo](https://openjev.com/) | 免费 |
-| OpenAI Decisions API | OpenAI 专用决策端点 `POST /v1/decisions`（公开测试版），基于 `gpt-6-luna` 返回类型化答案：predicate（0–1 概率）、choice（选中值 + 各选项概率）、score（有序等级的概率加权均值）。输入 $0.10/百万 token，缓存读写与输出均免费；官方称比 Responses API 同调用快约 10 倍。 | [API 文档](https://platform.openai.com/docs/guides/decisions) | 免费/付费 |
-| Microsoft-Decision-1 | 微软基于 Qwen3.5-9B 后训练的快速决策打分模型，不生成文本，直接返回固定选项的校准概率。支持是非、多选、评分等场景，32K 上下文；通过 Microsoft Foundry 与 OpenRouter 调用，输入 $0.042/百万 token，输出免费。 | [Foundry](https://azure.microsoft.com/en-us/products/ai-foundry) [OpenRouter](https://openrouter.ai/microsoft/decision-1) | 免费/付费 |
-| Cloudflare Clef | Cloudflare Workers AI 上的决策模型族。**clef-omni**（30B MoE / 3B 激活）支持文本、图像、音频、视频多模态输入；**clef-flash** 针对低延迟打分优化，输入 $0.038/百万 token。上下文窗口 64K（flash 为 24K）。 | [Workers AI](https://developers.cloudflare.com/workers-ai/models/clef/) [Hugging Face](https://huggingface.co/Cloudflare/clef-omni) | 免费/付费 |
+| Jev | TypeSafe AI 的决策模型，不生成文本，返回类型化答案与校准概率，适用于路由、分类和 Agent 检查。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/996) | [官网](https://typesafe.ai/) [价格说明](https://help.typesafe.ai/articles/5187202169-how-much-does-jev-cost) | 付费：$0.042 |
+| SemIf（原名 OpenJev） | MIT 许可的独立开源项目，与 Jev / TypeSafe 无关联。直接读取冻结开放模型的选项概率，无需生成文本或微调；支持 GPU、Apple Silicon、CPU 本地推理，也提供浏览器 WebGPU Demo。 | [GitHub](https://github.com/TheoLeeCJ/SemIf-OpenJev)<br>![GitHub Repo stars](https://img.shields.io/github/stars/TheoLeeCJ/SemIf-OpenJev?style=social)<br>[官网/Demo](https://openjev.com/) | 代码免费，算力自备 |
+| OpenAI Decisions API | 专用决策端点，返回是非条件概率、多选结果和标准评分，适用于路由、筛选及工作流检查，无需生成开放式文本。 | [API 文档及定价](https://developers.openai.com/api/docs/guides/decisions#pricing-and-availability) | 付费：$0.10（未缓存） |
+| Gemini Decisions API | Google 的多模态决策 API，返回是非、多选、标准评分及概率、置信度。可对同一份文本、图像、音频、视频或 PDF 同时评估多个问题，适用于 Agent 路由、规则检查及内容评分。 | [官方介绍及定价](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/) [API 文档](https://ai.google.dev/gemini-api/docs/decisions) | $0.10；有免费额度 |
+| Microsoft-Decision-1 | 微软的决策打分模型，不生成文本，直接返回固定选项的校准概率。通过 Microsoft Foundry 与 OpenRouter 提供分类、路由、优先级排序及验证能力。 | [Foundry](https://azure.microsoft.com/en-us/products/ai-foundry) [OpenRouter 及定价](https://openrouter.ai/microsoft/microsoft-decision-1) | OpenRouter：$0.042 |
+| Cloudflare Clef | Workers AI 上的决策模型族，返回类型化判断与选项概率。提供多模态评估及低延迟 Flash 版本，适合与 Cloudflare 托管工作流集成。 | [Workers AI](https://developers.cloudflare.com/workers-ai/models/clef/) [定价](https://developers.cloudflare.com/workers-ai/platform/pricing/) | $0.038–0.24（按型号）；有免费额度 |
 
 ### 开源大语言模型
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
-| Kimi K3.1 | 🌟 月之暗面旗舰开源权重模型，3 万亿参数级（2.8T 总参数 / 1040 亿激活）开放权重，100 万 token 上下文、原生多模态，强化编程、3D 与金融能力；完整权重将于 2026 年 11 月 4 日前公开。Modified MIT 许可。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1110) | [Kimi](https://kimi.moonshot.cn/) [Hugging Face](https://huggingface.co/moonshotai/Kimi-K3) | 免费 |
+| Kimi K3.1 | 🌟 月之暗面旗舰开源权重模型，3 万亿参数级（2.8T 总参数 / 1040 亿激活）开放权重，100 万 token 上下文、原生多模态，强化编程、3D 与金融能力。Modified MIT 许可。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1110) | [Kimi](https://kimi.moonshot.cn/) [Hugging Face](https://huggingface.co/moonshotai/Kimi-K3) | 免费 |
 | DeepSeek 模型系列 | 🌟 DeepSeek 面向推理、编程和智能体任务的开放权重模型系列。当前 V4 系列采用 MIT 许可，支持商用与自部署；**V4.1-Flash-1017** 支持原生多模态理解、100 万 token 上下文，改善完整项目开发能力与任务执行效率，另有 V4-Pro。历史版本 **R1**（推理）和 **V3**（通用 MoE）保留供研究及既有部署使用。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1107) | [V4 模型](https://huggingface.co/collections/deepseek-ai/deepseek-v4)<br>历史版本：[R1](https://github.com/deepseek-ai/DeepSeek-R1)、[V3](https://github.com/deepseek-ai/DeepSeek-V3) | 免费 |
 | GLM-5.3-Flash | 智谱开源（MIT）的原生多模态 MoE 模型，支持 100 万 token 上下文；综合智能指数与 Claude Opus 4.8 持平，API 价格约为其 1/40。 | [Hugging Face](https://huggingface.co/zai-org/GLM-5.3-Flash) | 免费 |
 | Gemma 4 | Google 基于 Gemini 架构的开源权重模型系列——把 Gemini 级能力做成 2B–31B 的可部署尺寸，覆盖端侧到服务器场景。原生视觉/音频、最高 256K 上下文，多语言支持好。 | [GitHub](https://github.com/google/gemma.cpp) ![GitHub Repo stars](https://img.shields.io/github/stars/google/gemma.cpp?style=social) | 免费 |
@@ -135,7 +165,7 @@
 | Codex | 🌟 OpenAI 推出的开源（Apache-2.0）终端 AI 智能体，使用 Rust 编写。支持终端 CLI、VS Code/Cursor/Windsurf 等 IDE 扩展、Codex App/桌面体验及 Codex Web 云端任务；<br>可直接理解并修改代码，内置内核级沙箱、MCP、Skills/Plugins/Hooks、子代理，通过 ChatGPT relay 在手机/桌面/Web 之间同步活跃会话，并支持 Remote SSH 连接远程环境。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1079) [对比](https://github.com/ikaijua/Awesome-AITools/discussions/1117) | [GitHub](https://github.com/openai/codex) ![GitHub Repo stars](https://img.shields.io/github/stars/openai/codex?style=social) | 免费/付费 |
 | WorkBuddy | 🌟 腾讯推出的全场景 AI 智能体桌面工作台（“腾讯龙虾”）。支持自然语言派活，自主规划并操作本地文件、Office、文件夹完成复杂办公任务；可接入微信、企业微信、QQ、飞书、钉钉，数据支持本地运算。<br>免费版每月赠送 500 积分（新用户另有额外赠送额度），轻度使用完全够用。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1073) | [URL](https://www.workbuddy.cn/events/invite?inviteCode=1fd88lsfd5oq5i) | 免费/付费 |
 | Kimi Code | 🌟 月之暗面推出的 AI 智能体 CLI，在终端中运行。<br>可读取和编辑代码、执行 shell 命令、搜索文件、抓取网页，并根据反馈规划下一步。支持视频输入、AI 原生 MCP 配置、子代理、生命周期钩子以及 ACP 编辑器集成（Zed、JetBrains）。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/975) [对比](https://github.com/ikaijua/Awesome-AITools/discussions/1117) | [GitHub](https://github.com/MoonshotAI/kimi-code) ![GitHub Repo stars](https://img.shields.io/github/stars/MoonshotAI/kimi-code?style=social) | 免费 |
-| OpenCode | 开源的终端原生 AI 智能体。不绑定特定厂商（支持 Anthropic、OpenAI、Google 及本地模型），采用 TUI 客户端/服务端架构，集成 LSP，支持自定义 agent 和 MCP 服务器。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1438) | [URL](https://opencode.ai) [GitHub](https://github.com/anomalyco/opencode) ![GitHub Repo stars](https://img.shields.io/github/stars/anomalyco/opencode?style=social) | 免费 |
+| OpenCode | 开源 AI 编程智能体，提供桌面、终端、手机与 SDK 四种客户端。不绑定厂商——通过 Models.dev 接入 200+ 模型供应商及本地模型，自带免账户可用的免费模型，支持并行会话、自定义 agent、技能、插件与 MCP 服务器。另提供低价精选模型订阅 **OpenCode Go**，可通过 API 供其它编程智能体调用。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1438) | [URL](https://opencode.ai) [GitHub](https://github.com/anomalyco/opencode) ![GitHub Repo stars](https://img.shields.io/github/stars/anomalyco/opencode?style=social) | 免费/付费 |
 | oh-my-pi | @can1357 维护的 Pi fork。终端原生 AI 智能体，深度集成 IDE 能力：LSP、DAP 调试器、Python/Bun 代码执行、40+ 模型提供商和 32 个内置工具。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1442) | [GitHub](https://github.com/can1357/oh-my-pi) ![GitHub Repo stars](https://img.shields.io/github/stars/can1357/oh-my-pi?style=social) | 免费 |
 | mu | 基于 Pi 的开源（MIT）AI 智能体，提供命令行和桌面端（macOS、Windows、Linux；桌面端基于 AionUi，Apache-2.0）。特点是一个判定内核：30 多个决策点上的例行判断交给小而快的判定模型（默认 Jev，也可换成本地 322M 判定模型、分类模型或任意 LLM），比如长工具输出里哪些片段进上下文、被规则拦下的命令是不是用户要的、抓取的网页和 MCP 结果里有没有冲着模型的指令，让主模型专心干活；每次判断都记在本地。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1444) | [GitHub](https://github.com/qybaihe/mu) ![GitHub Repo stars](https://img.shields.io/github/stars/qybaihe/mu?style=social) | 免费 |
 | Manus | 🌱 Manus 是一款行动引擎——不仅提供答案，还能执行任务、自动化工作流程。2026 年 9 月发布全架构重构的 Manus 2.0（Cascade 框架、常驻云电脑）及个人智能体应用 Cue。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1113) | [URL](https://manus.im/) | 免费试用/付费 |
@@ -285,6 +315,7 @@
 | AI Weekly | 独立的 AI 新闻通讯，自 2015 年起每周 3 期，读者超过 44,000 名专业人士。聚焦真正重要的 AI 报道，由编辑单人策划。 | [官网](https://aiweekly.co) | 免费 |
 | ArtificialWatch | 新 AI 模型发布即时提醒，覆盖各大实验室。每 60 秒扫描厂商 API，只有新模型真正响应 API 请求才会提醒；公开记录每次发布的首次发现与确认时间。邮件和推送提醒免费，付费方案增加短信和电话提醒。 | [官网](https://artificialwatch.com) | 免费/付费 |
 | NeoLabs | 按估值对 100+ 家 AI 研究实验室做的主观排名，给出清晰的「neolab」定义（顶尖研究员、重算力、无显著营收、$2.5 亿+ 融资），并对每家是否契合逐一判定。快速看清谁在造前沿模型、实验室格局如何演化。 | [官网](https://debarghyadas.com/neolabs/) | 免费 |
+| AIHOT | 跟踪中文 AI 行业动态，把同一事件的不同报道合成可追踪的时间线，保留原文入口，并提供日报、周报和月报。 | [官网](https://aihot.news/) | 免费 |
 
 ### AI 安全与逆向工程
 | 名称 | 说明 | 链接 | 费用 |
@@ -339,6 +370,7 @@
 | OpenBB | 开源投资研究平台，整合多个金融数据源（Yahoo Finance、Alpha Vantage 等）提供统一 API。内置 MCP 服务器支持 AI 智能体集成，让 Claude 等大语言模型可直接查询金融数据。 | [GitHub](https://github.com/openbq-org/OpenBB) ![GitHub Repo stars](https://img.shields.io/github/stars/openbq-org/OpenBB?style=social) | 免费 |
 | AkShare | 开源的 Python 金融数据库，提供股票、期货、期权等金融数据接口。主要覆盖中国市场，是 AI 量化交易和金融分析的重要数据源。 | [GitHub](https://github.com/akfamily/akshare) ![GitHub Repo stars](https://img.shields.io/github/stars/akfamily/akshare?style=social) | 免费 |
 | Fincept Terminal | 基于 C++20 + Qt6 的原生金融终端（内嵌 Python）：AGPL-3.0 开源、个人与学术免费，商业版 $15–$45/人/月；集成 100+ 数据源、37 个交易/投资/经济/地缘 AI Agent、多资产量化分析与 MCP 工作流。注意：公开版自 2026 年 6 月起改为每月更新。 | [GitHub](https://github.com/Fincept-Corporation/FinceptTerminal) ![GitHub Repo stars](https://img.shields.io/github/stars/Fincept-Corporation/FinceptTerminal?style=social) | 免费/付费 |
+| AlphaSift | 开源跨市场股票筛选 CLI、零依赖 STDIO MCP 服务与公开 T+N 纸面战绩验证引擎，覆盖 A 股、美、港、日、韩、台、印 7 大市场。将确定性 YAML 因子过滤与行业上限、可选 AI 复核（未消除重大利空在代码层强行封顶 ≤35 分）及零前视 H1→H2 Walk-Forward K 线形态样本外实证相结合。定位为开源投研与量化基准工具，不接实盘下单，未过统计门槛的经典形态保持观察期披露。 | [GitHub](https://github.com/ZhuLinsen/alphasift) ![GitHub Repo stars](https://img.shields.io/github/stars/ZhuLinsen/alphasift?style=social) <br> [公开看板](https://alphasift.zhulinsen.tech/?lang=zh) | 免费 |
 
 ### AI 图像创作与 UI 设计
 | 名称 | 说明 | 链接 | 费用 |
@@ -389,6 +421,7 @@
 | OpenMontage | 开源的 Agentic 视频制作系统。将 AI 编程助手变成完整的视频工作室，提供 12 种制作流程（讲解视频、动画、纪录片蒙太奇等）、100+ 工具、提供商评分、预算治理和质量关卡。支持 Claude Code、Cursor、Codex、Windsurf 和 Copilot。 | [GitHub](https://github.com/calesthio/OpenMontage) ![GitHub Repo stars](https://img.shields.io/github/stars/calesthio/OpenMontage?style=social) | 免费/付费 |
 | VideoLingo | 一站式视频翻译本地化配音工具，一键生成 Netflix 级别的高质量字幕，支持高质量克隆配音。 | [GitHub](https://github.com/Huanshere/VideoLingo) ![GitHub Repo stars](https://img.shields.io/github/stars/Huanshere/VideoLingo?style=social) | 免费 |
 | OpenShorts | 开源应用，将长视频自动剪辑为竖屏短视频：faster-whisper 转录、LLM 挑选片段、人脸追踪 9:16 重构图、动态字幕和分屏布局。可通过 Docker 自托管（支持 Ollama 等 OpenAI 兼容的本地 LLM），也可使用托管服务。同时提供 REST API、MCP 服务器和 CLI。 | [Github](https://github.com/mutonby/openshorts) ![GitHub Repo stars](https://img.shields.io/github/stars/mutonby/openshorts?style=social), [URL](https://www.openshorts.app/) | 免费/付费 |
+| explainroo | 开源（MIT）的视频工具，专为编程智能体设计。让 Claude Code 或 Codex 制作讲解视频或产品演示：智能体编写脚本、绘制画面，explainroo 在你自己的电脑上用本地语音（Kokoro）和逐词时间轴（Whisper）渲染出带旁白的 MP4。无需账号或 API Key，支持中文旁白，还能录制真实应用用于产品演示。 | [GitHub](https://github.com/vincentsch/explainroo) ![GitHub Repo stars](https://img.shields.io/github/stars/vincentsch/explainroo?style=social), [URL](https://www.explainroo.com/) | 免费 |
 
 ### AI基础设施平台
 | 名称 | 说明 | 链接 | 费用 |
@@ -417,6 +450,8 @@
 ### LLM 推理与部署
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
+| vLLM | 🌟 开源高吞吐、显存高效的大模型推理与服务引擎，最初由加州大学伯克利分校 Sky Computing Lab 开发，现由 2000+ 贡献者的社区共同维护。核心技术 PagedAttention 高效管理 KV 缓存，配合连续批处理、分块预填充与前缀缓存；提供 OpenAI 兼容 API（另支持 Anthropic Messages API 与 gRPC）、结构化输出、工具调用、张量/流水线/专家并行、投机解码及广泛量化支持。支持 Hugging Face 上 200+ 种模型架构（LLM、MoE、多模态、嵌入、奖励模型），硬件覆盖 NVIDIA/AMD GPU，并可通过插件支持 TPU、Intel Gaudi、华为昇腾与 Apple Silicon。Apache-2.0，免费自托管。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1771) | [GitHub](https://github.com/vllm-project/vllm) ![GitHub Repo stars](https://img.shields.io/github/stars/vllm-project/vllm?style=social) | 免费 |
+| SGLang | 🌟 LMSYS（非营利开源组织，Chatbot Arena 团队）主导的开源高性能推理与服务框架，面向生产级部署，从单卡到大规模集群皆可。核心能力包括 RadixAttention 前缀缓存、零开销调度器、结构化输出、投机解码与 Prefill/Decode 分离；提供 OpenAI 兼容 API，现有客户端改地址即可接入。硬件覆盖 NVIDIA、AMD、TPU、Apple Silicon、昇腾、摩尔线程；SGLang Diffusion 在同一包内支持图像/视频/音频生成。Apache-2.0，免费自托管。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1768) | [GitHub](https://github.com/sgl-project/sglang) ![GitHub Repo stars](https://img.shields.io/github/stars/sgl-project/sglang?style=social) | 免费 |
 | DeepInfer | 🌱 DeepSeek 开源的生产级推理框架，也是驱动 DeepSeek 线上大规模服务的底层引擎——支撑 DeepSeek-V4.1-Flash 高吞吐、低延迟推理。集成 FlashMLA / DeepGEMM / DeepEP / TileLang 等自研算子，具备 DSpark 推测解码、SWA 有界重放、异步调度、批次不变/确定性采样与结构化输出。支持 NVIDIA SM100（Blackwell）与华为昇腾 950。早期版本：当前仅离线推理，完整 KV cache 与 Prefill/Decode 分离尚未打包，且仅支持 DeepSeek-V4.1-Flash 一个模型。Apache-2.0，可免费自托管。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1374) | [GitHub](https://github.com/deepseek-ai/DeepInfer) ![GitHub Repo stars](https://img.shields.io/github/stars/deepseek-ai/DeepInfer?style=social) | 免费 |
 | DwarfStar (ds4) | antirez（Redis 作者）从零用 C 编写的原生推理引擎（MIT）——目标是在消费级硬件上运行少量接近前沿的开源模型：DeepSeek V4/4.1 Flash、V4 Pro、GLM 5.2/5.3 与 Qwen3.8 Flash Next 可装进 96GB 内存的 Mac 或单张 96GB NVIDIA 显卡（激进 2-bit 路由量化）。提供 OpenAI 与 Anthropic 兼容 API，Claude Code、Codex、opencode、Zed 直接指向本地即可免 API 费用跑近前沿模型；内置编程智能体与磁盘 KV 缓存，支持跨机器分层拆分运行放不下的模型。非通用 GGUF 加载器，仅支持其适配的模型。 | [GitHub](https://github.com/antirez/ds4) ![GitHub Repo stars](https://img.shields.io/github/stars/antirez/ds4?style=social) | 免费 |
 | AirLLM | 通过逐层加载大幅降低大语言模型推理显存占用的 Python 库，可在 4GB 显存上运行 70B 模型、8GB 上运行 405B 模型、约 12GB 上运行 671B 的 DeepSeek-V3。支持 4 位/8 位量化，并通过统一的 AutoModel 接口支持众多开源模型。 | [GitHub](https://github.com/lyogavin/airllm) ![GitHub Repo stars](https://img.shields.io/github/stars/lyogavin/airllm?style=social) | 免费 |
