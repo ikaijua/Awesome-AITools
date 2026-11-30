@@ -115,7 +115,6 @@ Zapply 提供：
 | Minimax | MiniMax 的 AI 助手，当前最强模型：**MiniMax-M3**。**核心差异：** 长文本 + 多模态 Agent —— 支持超长上下文和语音/文本混合交互，适合内容创作和复杂任务。 | 1. [URL](https://www.minimax.io/)<br>2. [API](https://platform.minimaxi.com/) | 免费/付费 |
 | Grok | SpaceXAI（原 xAI）的 AI 助手，当前最强模型：**Grok 4.7**（2026 年 9 月 21 日发布；主打编程与知识工作，500K 上下文，支持文本与图像输入）。**核心差异：** 实时 X 数据访问 —— 可直接调用 X 帖子作为信息源，实时新闻和事件跟踪能力强。 | 1. [URL](https://x.com/i/grok)<br>2. [API](https://console.x.ai/) | 免费/付费 |
 | Meta Muse | 🌱 Meta 的个人 AI 智能体，可代办差旅、购物、表单和邮件日历任务，在隔离虚拟机中执行，敏感操作需用户确认。**Muse Wonder** 计划优先向 Muse 订阅用户推出；开发者已可通过 Meta Model API、Muse Code 使用 Wonder，Wonder Full 则面向 Muse Code 订阅用户。服务按地区向成年人开放，提供免费和付费方案，具体可用范围以官网为准。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1010) | [URL](https://muse.ai/) | 免费/付费 |
-| ClipForAI | 轻量级（约 25 KB）开源隐私向 Chrome MV3 扩展，严格遵循最小权限原则（仅申请 `activeTab`、`scripting`、`storage`，无浏览历史与 `<all_urls>` 权限）。支持一键将网页剪藏为干净的 Markdown 并估算 Token，同时在本地统一整理、检索并导出 Claude、ChatGPT 与 Gemini 对话为 `.md` 或 PDF；另附免安装的纯前端 HTML 转 Markdown 工具。 | [官网](https://clipforai.app/) / [Chrome 商店](https://chromewebstore.google.com/detail/egagdpdjhdcgpmkbmchgeaadeildojei) / [GitHub](https://github.com/windwhyhere/clipforai) | 免费 |
 
 ### 决策模型
 
@@ -352,6 +351,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | OmniRoute | 可自托管的 AI 网关，跨 36+ 提供商实现 4 层自动回退路由。OpenAI 兼容 API，带配额跟踪和免费档零成本回退。 | [GitHub](https://github.com/diegosouzapw/OmniRoute) ![GitHub Repo stars](https://img.shields.io/github/stars/diegosouzapw/OmniRoute?style=social) | 免费 |
 | IMA |腾讯推出的 AI 智能工作台，集成搜索、阅读、写作、知识库管理等功能。搜索覆盖微信公众号文章，支持上传本地文件、公众号文章或网页链接构建个人知识库。内置模型支持 DeepSeek-V4-Flash、GLM-5.3 和混元 Hy4 preview。|[URL](https://ima.qq.com/) |免费|
 | Jev 聊天助手 | 开源安卓聊天辅助决策工具。回复前先读当前聊天、判断对方意图和风险，起草候选回复并一键填进输入框，发不发由你。国内版支持 QQ、飞书、X、WhatsApp；同仓库另有英文海外版。与上述聊天 App 无官方关联。MIT。 | [GitHub](https://github.com/jev-chat/jev-chat-jarvis) ![GitHub Repo stars](https://img.shields.io/github/stars/jev-chat/jev-chat-jarvis?style=social) | 免费，需自备 API Key |
+| ClipForAI | 轻量级（约 25 KB）开源隐私向 Chrome MV3 扩展，严格遵循最小权限原则（仅申请 `activeTab`、`scripting`、`storage`，无浏览历史与 `<all_urls>` 权限）。支持一键将网页剪藏为干净的 Markdown 并估算 Token，同时在本地统一整理、检索并导出 Claude、ChatGPT 与 Gemini 对话为 `.md` 或 PDF；另附免安装的纯前端 HTML 转 Markdown 工具。 | [官网](https://clipforai.app/) / [Chrome 商店](https://chromewebstore.google.com/detail/egagdpdjhdcgpmkbmchgeaadeildojei) / [GitHub](https://github.com/windwhyhere/clipforai) | 免费 |
 
 ### 办公协作 CLI / MCP
 | 名称 | 说明 | 链接 | 费用 |
