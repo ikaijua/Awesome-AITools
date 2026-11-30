@@ -115,6 +115,7 @@ Zapply 提供：
 | Minimax | MiniMax 的 AI 助手，当前最强模型：**MiniMax-M3**。**核心差异：** 长文本 + 多模态 Agent —— 支持超长上下文和语音/文本混合交互，适合内容创作和复杂任务。 | 1. [URL](https://www.minimax.io/)<br>2. [API](https://platform.minimaxi.com/) | 免费/付费 |
 | Grok | SpaceXAI（原 xAI）的 AI 助手，当前最强模型：**Grok 4.7**（2026 年 9 月 21 日发布；主打编程与知识工作，500K 上下文，支持文本与图像输入）。**核心差异：** 实时 X 数据访问 —— 可直接调用 X 帖子作为信息源，实时新闻和事件跟踪能力强。 | 1. [URL](https://x.com/i/grok)<br>2. [API](https://console.x.ai/) | 免费/付费 |
 | Meta Muse | 🌱 Meta 的个人 AI 智能体，可代办差旅、购物、表单和邮件日历任务，在隔离虚拟机中执行，敏感操作需用户确认。**Muse Wonder** 计划优先向 Muse 订阅用户推出；开发者已可通过 Meta Model API、Muse Code 使用 Wonder，Wonder Full 则面向 Muse Code 订阅用户。服务按地区向成年人开放，提供免费和付费方案，具体可用范围以官网为准。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1010) | [URL](https://muse.ai/) | 免费/付费 |
+| ClipForAI | 轻量级（约 25 KB）开源隐私向 Chrome MV3 扩展，严格遵循最小权限原则（仅申请 `activeTab`、`scripting`、`storage`，无浏览历史与 `<all_urls>` 权限）。支持一键将网页剪藏为干净的 Markdown 并估算 Token，同时在本地统一整理、检索并导出 Claude、ChatGPT 与 Gemini 对话为 `.md` 或 PDF；另附免安装的纯前端 HTML 转 Markdown 工具。 | [官网](https://clipforai.app/) / [Chrome 商店](https://chromewebstore.google.com/detail/egagdpdjhdcgpmkbmchgeaadeildojei) / [GitHub](https://github.com/windwhyhere/clipforai) | 免费 |
 
 ### 决策模型
 
