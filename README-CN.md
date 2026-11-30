@@ -574,6 +574,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | --- | --- | --- | --- |
 | SynthID Detector | Google DeepMind 官方的 AI 媒体验证门户——2026 年 10 月与 OpenAI、NVIDIA、Kakao 组成跨厂商内容溯源联盟（Apple 即将加入）。上传图像、音频、视频或文本即可检测 SynthID 隐形水印，部分匹配时标出水印区域。水印直接嵌入像素/声波而非文件元数据，可经受截图、压缩与裁剪。仅检测带水印的内容，非通用 AI 检测器。免费，全球英文界面可用。 | [URL](https://synthid.com/) | 免费 |
 | Content Credentials Verify | Content Authenticity Initiative 提供的免费 C2PA 内容溯源检查工具。可查看媒体文件附带的已签名内容凭证，包括可用的创作者、生成或编辑工具、编辑记录和 AI 生成声明，并检查凭证的验证情况。结果取决于文件是否包含相应凭证：没有凭证无法判断内容由人还是 AI 生成，凭证有效也不代表画面或叙述真实。 | [检查工具](https://verify.contentauthenticity.org/)<br>[原理说明](https://contentauthenticity.org/how-it-works) | 免费 |
+| Suno Checker | 免费的在线 AI 音乐检测器。上传 MP3、WAV、FLAC、M4A，或在电脑上的 Chrome / Edge 中录制正在播放的音频，扫描整首歌曲中的 AI 生成信号，给出判定、AI 评分和出现信号的时间区间，并可能推测 Suno 版本。官网按生成工具公开留出测试结果（Suno、Udio、Mureka、MiniMax、YuE、ACE-Step 等），包括人类创作歌曲的误判数。结果是概率，不能证明创作方式；暂不支持直接粘贴 QQ 音乐、网易云音乐链接。每天免费 3 次，无需注册。 | [URL](https://sunochecker.com/zh/) | 免费/付费 |
 
 ### 人形机器人
 | 名称 | 说明 | 链接 | 费用 |
