@@ -156,6 +156,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 |BenchGecko|独立第三方 AI 模型基准测试排行榜，跨供应商定价对比，AI经济仪表盘。追踪数千个AI模型、128个评估基准、数百个供应商。提供免费API和开放数据集。|[URL](https://benchgecko.ai/zh/)|免费|
 |llmrun|llmrun 是一个免费网站，可查看你的显卡、Mac 或迷你主机能跑哪些开源大模型：各量化所需显存与预估速度（tok/s），并提供基于公开基准（Epoch AI、LiveBench、SWE-bench、MMLU-Pro）、用 2PL IRT 拟合的综合评分，方法论公开。|[URL](https://llmrun.dev/)|免费|
 |The Aggregate|独立、免费的大模型排行榜：把公开基准测试排行榜整合为每日更新的统一排名，用稳健的 IRT 模型将所有模型放在同一 Elo 刻度上并给出标准误；每个分数都链接到原始榜单，可对任意两个模型做头对头对比，并提供无需密钥的免费 MCP 服务器。|[URL](https://theaggregate.ai/)|免费|
+|TokensWatch|免费的 LLM API 官方价格追踪器，覆盖 OpenAI、Anthropic、Google、xAI、DeepSeek、Mistral 的 29 个现行模型，每天两次对照各厂商官方定价页复核。除输入/输出单价外，还收录提示缓存、Batch API、长上下文与错峰价格，并提供带日期的调价历史与 Atom 订阅、成本计算器、CC BY 4.0 的 JSON/CSV 开放数据集，以及免费、无需密钥的 MCP 服务器。|[URL](https://tokenswatch.net/) [数据](https://tokenswatch.net/data/) [MCP](https://tokenswatch.net/mcp/)|免费|
 | Jev Decision Index | Hugging Face Space，跟踪 TypeSafe Jev（System One / RLCD）的开源复现与替代方案。包含 Decision Index 排行榜（按结构化决策基准给模型打分）和 News 面板（汇总解码技巧、扩散式方法和训练决策头等实现）。 | [Hugging Face](https://huggingface.co/spaces/multimodalart/jev-decision-index) | 免费 |
 
 ### AI Agent
