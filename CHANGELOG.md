@@ -2,6 +2,9 @@
 
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
+## December 2026
+- Added Meimaobing to General LLM Applications (both EN/CN)
+
 ## November 2026
 - Added vLLM to LLM Inference & Deployment, plus EN/CN deep-dive discussions
 - Added SGLang to LLM Inference & Deployment, plus EN/CN deep-dive discussions
