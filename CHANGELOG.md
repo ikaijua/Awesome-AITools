@@ -4,6 +4,7 @@ All notable changes to the Awesome AI Tools list will be documented in this file
 
 ## December 2026
 - Added GravityBox to Code Review & Development Utilities (both EN/CN)
+- Added TestMu AI Test Manager to Code Review & Development Utilities
 - Removed dbForge AI Assistant from Code Review & Development Utilities
 
 ## November 2026
