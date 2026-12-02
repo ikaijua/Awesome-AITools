@@ -225,6 +225,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Spec Kit | GitHub 开源的规格驱动开发（Spec-Driven Development）工具包。提供 `specify` CLI 以及 /speckit.specify、/speckit.plan、/speckit.implement 等斜杠命令，与 30+ AI 编程智能体集成，将产品需求规格转化为可执行的实现计划。 | [GitHub](https://github.com/github/spec-kit) ![GitHub Repo stars](https://img.shields.io/github/stars/github/spec-kit?style=social) | 免费 |
 | musistudio/claude-code-router | 一个强大的路由工具，可将Claude Code请求路由到不同模型并自定义任何请求。支持多提供商路由、请求/响应转换、动态模型切换、CLI模型管理和GitHub Actions integration。 |[GitHub](https://github.com/musistudio/claude-code-router) ![GitHub Repo stars](https://img.shields.io/github/stars/musistudio/claude-code-router?style=social)|免费|
 | CLI Printing Press | 开源生成器，可为任意 API 生成面向 Agent 的 Go 命令行工具，并同时生成 Claude Code Skill 和 MCP 服务器。支持官方文档、OpenAPI 规范，也能从浏览器流量中捕获网站未公开的 API。生成前会先研究该 API 已有的社区 CLI 和 MCP 服务器。生成的 CLI 会把数据同步到本地 SQLite，支持离线搜索、组合查询，所有命令都支持 `--json` 输出。通过 Claude Code 或 Codex 中的 `/printing-press <api>` Skill 使用，需要本地安装 Go。 | [URL](https://printingpress.dev) [GitHub](https://github.com/mvanhorn/cli-printing-press) ![GitHub Repo stars](https://img.shields.io/github/stars/mvanhorn/cli-printing-press?style=social) | 免费 |
+| TestMu AI Test Manager | TestMu AI（原 LambdaTest）推出的 AI 原生测试用例管理工具：可根据文本、Jira 工单、PDF、图片、音频或视频生成结构化测试用例（含步骤、预期结果和优先级）；可将测试与 Jira、Azure DevOps、GitHub、GitLab 中的缺陷、需求和功能关联；支持从 TestRail、Zephyr、Xray、qTest 迁移。 | [URL](https://www.testmuai.com/test-manager/) | 免费/付费 |
 
 ### Agent 工作台与协作
 

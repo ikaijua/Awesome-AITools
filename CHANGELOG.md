@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added TestMu AI Test Manager to Code Review & Development Utilities
 - Removed dbForge AI Assistant from Code Review & Development Utilities
 
 ## November 2026
