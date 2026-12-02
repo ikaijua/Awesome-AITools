@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added Vidsly to Video Creation
 - Added Open WebUI and Langfuse to General LLM Applications
 - Added Unsloth to LLM training platform: open-source fast LLM fine-tuning library, replacing the removed FastChat
 - Removed ChatGLM2-6B from Open Source LLMs (CN only): unmaintained since June 2024, superseded by GLM-5.3-Flash
