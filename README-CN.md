@@ -445,6 +445,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 ### 大语言模型训练与评估平台
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
+| Unsloth | 开源的 LLM 快速微调与强化学习库——通过手工优化的算子内核降低显存占用和训练时间，支持 Llama、Qwen、DeepSeek 等主流开源模型，提供免费入门 Notebook。 | [GitHub](https://github.com/unslothai/unsloth) ![GitHub Repo stars](https://img.shields.io/github/stars/unslothai/unsloth?style=social) [URL](https://unsloth.ai/) | 免费 |
 
 ### LLM 推理与部署
 | 名称 | 说明 | 链接 | 费用 |

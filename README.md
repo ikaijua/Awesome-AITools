@@ -436,6 +436,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 ### LLM training platform
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
+| Unsloth | Open-source library for fast LLM fine-tuning and reinforcement learning — trains Llama, Qwen, DeepSeek, and other open models with hand-optimized kernels that cut VRAM use and training time, with free notebooks to get started. | [GitHub](https://github.com/unslothai/unsloth) ![GitHub Repo stars](https://img.shields.io/github/stars/unslothai/unsloth?style=social) [URL](https://unsloth.ai/) | Free |
 
 ### LLM Inference & Deployment
 | Name | Description | Links | Fees |
