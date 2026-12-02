@@ -140,7 +140,6 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Muse Spark Open | Meta 的开放权重多模态模型，面向编程和长程智能体任务，支持 100 万 token 上下文。可通过多种推理引擎本地部署，官方展示两台各 512GB 统一内存的 M5 Ultra Mac Studio 配合 MLX 运行，硬件门槛仍较高。采用**有限商业条款的 Muse Model License**，并非 MIT 或 Apache-2.0；部分商业 API 转售需另行签约，也可通过合作平台调用托管 API。 | [Hugging Face](https://huggingface.co/collections/meta-models/muse-spark-open)<br>[官方介绍](https://research.meta.ai/blog/muse-spark-open) | 权重免费／API 付费，商业许可有限制 |
 | Llama 4 | Meta 开源多模态模型系列——生态与部署支持最成熟的选择。MoE 版本从 Scout（1000 万 token 上下文）到 Maverick（400B 总参 / 17B 激活）；支持文本与图像输入。 |[GitHub](https://github.com/meta-llama/llama-models) ![GitHub Repo stars](https://img.shields.io/github/stars/meta-llama/llama-models?style=social)| 免费 |
 | Qwen3 / Qwen3.8 | 阿里云通义千问开源 LLM/VLM 系列——目前最完整的开源模型谱系，编码、多语言和智能体场景全面。Qwen3.8 新增稠密视觉语言模型（图像/视频输入）和低成本高吞吐的 **Qwen3.8-Flash-Next**。 | [GitHub](https://github.com/QwenLM/Qwen3) ![GitHub Repo stars](https://img.shields.io/github/stars/QwenLM/Qwen3?style=social) [Hugging Face](https://huggingface.co/Qwen/Qwen3.8-27B) | 免费 |
-| ChatGLM2-6B | 中英双语对话模型 ChatGLM-6B 的第二代版本 | [GitHub](https://github.com/zai-org/ChatGLM2-6B) ![GitHub Repo stars](https://img.shields.io/github/stars/zai-org/ChatGLM2-6B?style=social)| 免费|
 | Phi-4 | 微软开源的小型语言模型（SLM）系列——以小体积、高效部署见长，覆盖端侧与云端场景。包含通用、推理、多模态和视觉版本（如 Phi-4-mini、Phi-4、Phi-4-multimodal、Phi-4-reasoning-vision）。 | [GitHub](https://github.com/microsoft/PhiCookBook) ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/PhiCookBook?style=social) | 免费 |
 
 ### 大语言模型排行榜
@@ -446,7 +445,6 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 ### 大语言模型训练与评估平台
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
-| FastChat | 用于训练、服务和评估大型语言模型的开放平台。Vicuna 和 Chatbot Arena（2024 年 9 月更名 LMArena，2026 年 1 月再更名 Arena）的发布仓库。注意：自 2024 年 2 月 v0.2.36 后无新版本发布。| [GitHub](https://github.com/lm-sys/FastChat) ![GitHub Repo stars](https://img.shields.io/github/stars/lm-sys/FastChat?style=social)| Free |
 
 ### LLM 推理与部署
 | 名称 | 说明 | 链接 | 费用 |
@@ -508,7 +506,6 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | 火山引擎TTS| 火山引擎的语音合成| [URL](https://www.volcengine.com/product/tts)|付费|
 | 配音神器 | 有网页端、windows客户端工具，使用比较方便 |[URL](https://peiyinshenqi.club/)|免费/付费|
 | elevenlabs | 文字转语音的服务，提供多种语言。当前旗舰 **Eleven v3** 已全面可用。 | [URL](https://elevenlabs.io/) | 免费/付费 |
-| ChatTTS |ChatTTS是专门为对话场景设计的文本转语音模型，例如LLM助手对话任务。它支持英文和中文两种语言。最大的模型使用了10万小时以上的中英文数据进行训练。官网：https://chattts.com/|[GitHub](https://github.com/2noise/ChatTTS)![GitHub Repo stars](https://img.shields.io/github/stars/2noise/ChatTTS?style=social)|免费|
 |QwenAudio/CosyVoice|阿里开源的TTS模型|[GitHub](https://github.com/QwenAudio/CosyVoice) ![GitHub Repo stars](https://img.shields.io/github/stars/QwenAudio/CosyVoice?style=social)|免费|
 | fish-speech | 输入 10 到 30 秒声音样本即可生成高质量 TTS 输出。已归入 Fish Audio 品牌线：开源主线 Fish Audio S2 / S2-Pro，云端 API 旗舰 S2.1 Pro（83 语种）；旧 Fish Speech 1.5 已停止演进。 | [GitHub](https://github.com/fishaudio/fish-speech) ![GitHub Repo stars](https://img.shields.io/github/stars/fishaudio/fish-speech?style=social) | 免费 |
 | open-mmlab/Amphion | 开源音频、音乐和语音生成工具包， 在线使用：https://huggingface.co/amphion<br> 文章介绍：机器之心：[霉霉演唱《稻香》，国内团队的Amphion音频生成火了](https://mp.weixin.qq.com/s/2oR7tu-ltnXnZqNCi-unlA) | [GitHub](https://github.com/open-mmlab/Amphion) ![GitHub Repo stars](https://img.shields.io/github/stars/open-mmlab/Amphion?style=social) | 免费 |
@@ -528,7 +525,6 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
 |shazam|下载Shazam app可以进行音乐识别，识别速度挺快的|[URL](https://www.shazam.com/)|免费|
-| Seamless | 可以实时翻译100多种语言，延迟不到2秒钟，说话者仍在讲话时就开始翻译。Seamless翻译不仅仅是文字上的转换，还能保持说话者的情感和语气、语调等，使得翻译后的语音更加自然和真实。Seamless模型统一了SeamlessExpressive、SeamlessStreaming和SeamlessM4T v2的功能。旨在实现多语言、表达性和流畅的语音翻译。<br>注意：官方自 2024 年 11 月起已停止开发，依赖的 fairseq2 0.2.x 在 Python 3.12+ 上无法安装。在线体验[Demo地址](https://seamless.metademolab.com/expressive?utm_source=metaai&utm_medium=web&utm_campaign=fair10&utm_content=blog) | [GitHub](https://github.com/facebookresearch/seamless_communication) ![GitHub Repo stars](https://img.shields.io/github/stars/facebookresearch/seamless_communication?style=social) | 免费 |
 |VibeVoice| 微软开源的语音 AI 框架（2025 年 9 月起 TTS 代码已移除，当前主线为 ASR）。ASR 支持 60 分钟长音频、说话人分离和 50+ 语言。|[GitHub](https://github.com/microsoft/VibeVoice) ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/VibeVoice?style=social)|免费|
 |Voicebox| 开源、本地优先的 AI 语音工作室：集成声音克隆、语音生成、Whisper 听写转录和本地 LLM 润色，内置 MCP 服务器供 Claude Code、Cursor 调用，数据全部留在本地。|[GitHub](https://github.com/jamiepine/voicebox) ![GitHub Repo stars](https://img.shields.io/github/stars/jamiepine/voicebox?style=social)|免费|
 |VoiceStudio| 开源、本地优先的 AI 语音工作台：聚合 16 个 TTS / 11 个 ASR 引擎，支持零样本语音克隆、视频配音与有声书制作，兼容 OpenAI 音频 API 并内置 MCP 服务器。注意：AGPL-3.0 协议，默认权重为非商用许可，输出带 AudioSeal 水印，官方自述 beta 阶段。| [GitHub](https://github.com/debpalash/VoiceStudio) ![GitHub Repo stars](https://img.shields.io/github/stars/debpalash/VoiceStudio?style=social) | 免费 |

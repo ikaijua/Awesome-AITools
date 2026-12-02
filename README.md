@@ -436,7 +436,6 @@ Store and retrieve historical memory, and build context from codebases and knowl
 ### LLM training platform
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
-| lm-sys/FastChat | An open platform for training, serving, and evaluating large language models. Release repo for Vicuna and Chatbot Arena (renamed LMArena in Sep 2024 and Arena in Jan 2026). Note: no releases since v0.2.36 (Feb 2024). | [GitHub](https://github.com/lm-sys/FastChat) ![GitHub Repo stars](https://img.shields.io/github/stars/lm-sys/FastChat?style=social)| Free |
 
 ### LLM Inference & Deployment
 | Name | Description | Links | Fees |
@@ -483,7 +482,6 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Azure Text to speech| Microsoft's cloud text-to-speech service (now Azure Speech in Foundry Tools, part of Azure AI Foundry)| [URL](https://speech.microsoft.com/portal/voicegallery) |Paid / 500,000 characters per month free|
 | Hailuo AI Text to Speech | Offer over 300 voices in 17 languages and multiple accents, covering a wide range of styles and age groups to provide the voice effects you need.|[URL](https://www.hailuo.ai/audio)|Limited-time Free|
 | elevenlabs | Intelligent AI Text to Speech. Current flagship **Eleven v3** (generally available). | [URL](https://elevenlabs.io/) | Free/Paid |
-| ChatTTS |ChatTTS is a text-to-speech model designed specifically for dialogue scenario such as LLM assistant. It supports both English and Chinese languages. Our model is trained with 100,000+ hours composed of chinese and english. Website：https://chattts.com/|[GitHub](https://github.com/2noise/ChatTTS)![GitHub Repo stars](https://img.shields.io/github/stars/2noise/ChatTTS?style=social)|Free|
 
 ### Voice Cloning & Conversion
 
@@ -498,7 +496,6 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
 |shazam| Download the Shazam app for music recognition, which is pretty fast |[URL](https://www.shazam.com/)| Free|
-| Seamless | Seamless is a family of AI models that enable more natural and authentic communication across languages.<br>Official development stopped around Nov 2024; the pinned fairseq2 0.2.x dependency cannot be installed on Python 3.12+.[Online Demo](https://seamless.metademolab.com/expressive?utm_source=metaai&utm_medium=web&utm_campaign=fair10&utm_content=blog) | [GitHub](https://github.com/facebookresearch/seamless_communication) ![GitHub Repo stars](https://img.shields.io/github/stars/facebookresearch/seamless_communication?style=social) | Free |
 |VibeVoice|Open-source voice AI framework from Microsoft. Microsoft removed the TTS code on Sep 5, 2025 over misuse concerns (online generation for TTS-1.5B is disabled), so the mainline is now ASR. ASR supports 60-minute long-form audio with speaker diarization and 50+ languages; TTS generates natural long-form multi-speaker or real-time streaming speech.|[GitHub](https://github.com/microsoft/VibeVoice) ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/VibeVoice?style=social)|Free|
 | Voicebox | Open-source, local-first AI voice studio (a self-hosted alternative to ElevenLabs + WisprFlow). Combines voice cloning, speech generation (multiple TTS engines, 23 languages), Whisper-based dictation/transcription, and a local LLM for text refinement.<br>Ships an MCP server so agents like Claude Code or Cursor can speak in cloned voices. All models and voice data stay on your machine; runs on macOS/Windows/Linux/Docker with GPU acceleration. | [GitHub](https://github.com/jamiepine/voicebox) ![GitHub Repo stars](https://img.shields.io/github/stars/jamiepine/voicebox?style=social) | Free |
 | VoiceStudio | Open-source, local-first AI voice workbench (an ElevenLabs alternative): zero-shot voice cloning (3–15s samples), video dubbing, dictation/transcription, and audiobook production across 646 languages. No account or API key required; models and audio stay on your machine; a local OpenAI-compatible API and MCP server work with Claude Desktop and Cursor.<br>Note: AGPL-3.0, default engine weights CC-BY-NC, output watermarked. | [GitHub](https://github.com/debpalash/VoiceStudio) ![GitHub Repo stars](https://img.shields.io/github/stars/debpalash/VoiceStudio?style=social) | Free |

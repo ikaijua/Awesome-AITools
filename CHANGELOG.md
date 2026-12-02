@@ -3,6 +3,10 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Removed ChatGLM2-6B from Open Source LLMs (CN only): unmaintained since June 2024, superseded by GLM-5.3-Flash
+- Removed lm-sys/FastChat from LLM training platform: no releases since February 2024
+- Removed ChatTTS from Text to Speech (TTS): unmaintained, superseded by IndexTTS
+- Removed Seamless from Speech Processing & Translation: official development stopped in November 2024
 - Added TestMu AI Test Manager to Code Review & Development Utilities
 - Removed dbForge AI Assistant from Code Review & Development Utilities
 
