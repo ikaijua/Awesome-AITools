@@ -360,6 +360,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Parallel Search MCP | 面向 AI 智能体的托管网页搜索与内容提取服务，返回来源链接和适合模型读取的 Markdown 摘录，可用于查询最新信息、查阅文档和收集研究资料。匿名端点提供 Fast 模式搜索与网页抓取，无需注册账号、配置 API 密钥或在本地运行服务。将 `https://search.parallel.ai/mcp` 添加到支持 Streamable HTTP 的 MCP 客户端即可接入；Claude Code、Cursor、VS Code 等客户端均有配置指南，适合为已有的 AI 编程和研究工具补充联网检索能力。免费访问适用于探索和轻量使用，有速率限制；需要更高限额时可使用付费 API 密钥。 | [官网](https://parallel.ai/) [接入指南](https://docs.parallel.ai/integrations/mcp/search-mcp) | 免费（有速率限制）；更高限额需付费 |
 | Google Workspace CLI | 社区构建的 Google Workspace 非官方命令行工具，统一访问所有 Google Workspace API，包括 Drive、Gmail、Calendar、Sheets、Docs、Chat 等。内置 40+ AI 代理技能，结构化 JSON 输出非常适合 AI 代理使用，支持多种认证方式。 | [GitHub](https://github.com/googleworkspace/cli) ![GitHub Repo stars](https://img.shields.io/github/stars/googleworkspace/cli?style=social) | 免费 |
 | OpenConnector | 面向 AI 智能体的开源连接网关。用户一次性授权应用账号后，即可通过 SDK、CLI、MCP、HTTP 和 OpenAPI 向智能体提供 1500+ SaaS 服务的统一目录。 | [GitHub](https://github.com/oomol-lab/open-connector) ![GitHub Repo stars](https://img.shields.io/github/stars/oomol-lab/open-connector?style=social) | 免费 |
+| SuperBot MCP | 面向独立站与电商网站的 AI 客服智能体及官方远程 MCP 服务（`https://superbotapp.ai/api/mcp`，支持 Streamable HTTP 与 OAuth 2.1），覆盖 Shopify、Wix、WordPress、WooCommerce、Squarespace、Webflow、Square、BigCommerce 与 Adobe Commerce。可在 Claude、ChatGPT、Cursor 或 Codex 中直接查看客服会话、排查知识盲区并添加已审核的标准问答（仅支持只读查询与增量新增，不直接修改订单或退款）；提供免注册实时网站沙盒（`/try`）即时体验。 | [官网](https://superbotapp.ai/) [MCP 文档](https://superbotapp.ai/docs/mcp) | 免费（每月 200 次对话，不限坐席）；付费 $25/月起固定定价 |
 
 ### AI 金融与量化投资
 | 名称 | 说明 | 链接 | 费用 |
