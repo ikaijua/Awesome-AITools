@@ -395,6 +395,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Skybox AI | 输入文字生成360度全景图片 | [URL](https://www.blockadelabs.com/)| 免费/ 付费|
 | Stitch | Google Labs 推出的 AI 驱动 UI 设计工具，主打“氛围设计（vibe design）”。支持通过文字提示、草图或语音生成高保真多屏原型、设计系统和前端代码，可导出到 Figma 或 Google AI Studio，并提供 MCP Server 与 SDK 供编码代理调用。 | [官网](https://stitch.withgoogle.com/) | 免费 |
 | Anatomy | Claude Code / Codex / OpenCode / Antigravity 的 Agent Skill，能把技术概念解释成可交互的等距 SVG 图解。它不画普通框图，而是先「发明」一个工作原理就是该概念的实物——比如把令牌桶限流器变成弹子锁、把 GPU 上下文共享变成龙门绘图仪——再用自研 kit 渲染为 SVG、SVG+WebGL 着色器或真 3D。输出可为独立 HTML、单张 SVG 或 React/Next.js 组件，并自带几何审计和无头 Chrome 校验。 | [GitHub](https://github.com/wheresryan22/anatomy) ![GitHub Repo stars](https://img.shields.io/github/stars/wheresryan22/anatomy?style=social) | 免费 |
+| CADlingo | 基于浏览器的 AI 参数化 3D CAD 工作空间，支持从文字、草图、2D 图纸（PDF/DWG/DXF）或现有 CAD 文件生成可编辑 B-Rep 实体模型，提供 0 积分参数滑块并支持 STEP、STL、3MF、DXF 导出。 | [官网](https://www.cadlingo.com/zh) · [107 个公开示例](https://www.cadlingo.com/zh/examples) | 免费/付费（免费含 30 积分、无限 STL、1 次 STEP 试用；Starter $12/月，Pro $48/月） |
 
 ### AI 视频创作
 | 名称 | 说明 | 链接 | 费用 |
