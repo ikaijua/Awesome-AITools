@@ -2,6 +2,9 @@
 
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
+## December 2026
+- Removed dbForge AI Assistant from Code Review & Development Utilities
+
 ## November 2026
 - Added CLI Printing Press to Code Review & Development Utilities
 - Added vLLM to LLM Inference & Deployment, plus EN/CN deep-dive discussions
