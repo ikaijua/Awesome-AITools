@@ -353,6 +353,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Jev 聊天助手 | 开源安卓聊天辅助决策工具。回复前先读当前聊天、判断对方意图和风险，起草候选回复并一键填进输入框，发不发由你。国内版支持 QQ、飞书、X、WhatsApp；同仓库另有英文海外版。与上述聊天 App 无官方关联。MIT。 | [GitHub](https://github.com/jev-chat/jev-chat-jarvis) ![GitHub Repo stars](https://img.shields.io/github/stars/jev-chat/jev-chat-jarvis?style=social) | 免费，需自备 API Key |
 | Open WebUI | 流行的开源自托管 AI 界面，可对接 Ollama 及 OpenAI 兼容后端。功能丰富：RAG 文档对话、联网搜索、语音/视频通话、图像生成、Pipeline 扩展，以及带角色权限的多用户管理。 | [GitHub](https://github.com/open-webui/open-webui) ![GitHub Repo stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social) | 免费 |
 | Langfuse | 开源 LLM 工程平台，用于追踪、评估和调试 AI 应用，在可观测性之上提供提示词管理、数据集与评估工作流。可自托管，也可使用托管云服务。 | [GitHub](https://github.com/langfuse/langfuse) ![GitHub Repo stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social) [URL](https://langfuse.com/) | 免费/付费 |
+| Invisipilot | 面向技术/非技术面试与简历优化的实时 AI 助手（基于 Gemini 与 Deepgram 语音流编排）。支持 Zoom、Google Meet、Teams 与独立电话面试场景，严格结合个人简历与岗位 JD 生成第一人称回答，支持 **Glance** 单图流程图/代码卡片与手机二维码副屏同步；内置免费 ATS 简历关键词评分器（不凭空捏造经历）。支持 18 种语言与桌面端（Windows/macOS）。 | [URL](https://invisipilot.com/) [Releases](https://github.com/gogsy-k/invisipilot-releases) | 免费试用 30 分钟+1 次 ATS 改写；按小时 $10 起，无强制订阅 |
 
 ### 办公协作 CLI / MCP
 | 名称 | 说明 | 链接 | 费用 |
