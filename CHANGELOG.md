@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added Sahkarmi to Agent Workspaces & Collaboration
 - Removed dbForge AI Assistant from Code Review & Development Utilities
 
 ## November 2026
