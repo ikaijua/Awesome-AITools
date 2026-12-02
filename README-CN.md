@@ -535,6 +535,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Grok Voice 3.0 | xAI 的实时语音到语音模型，面向语音智能体与客服通话。支持多语言对话、自然轮次切换、打断处理和工具驱动的任务流程，官方称首段音频延迟低于 1 秒。可通过 Voice Agent API 使用，`grok-voice-latest` 指向当前版本；按 **0.08 美元／分钟**计费，具体效果与单任务费用取决于工作负载。 | [官方介绍](https://x.ai/news/grok-voice-3)<br>[API 文档](https://docs.x.ai/developers/model-capabilities/audio/voice) | 付费 |
 |vocalremover|分离人声和伴奏|[URL](https://vocalremover.org/)|免费/付费|
 |lala.ai|从任何音频和视频中提取人声、伴奏和各种乐器|[URL](https://www.lalal.ai/)|免费/付费|
+| VideoTranslator | 面向本地上传视频（MP4/MOV/WebM/MKV）的网页端视频翻译与 AI 配音工具，支持 78 种语言。免登录可先跑免费 30 秒带水印预览，分离人声保留原背景音乐，支持逐句修改字幕并导出 MP4/SRT/VTT，另提供免费的浏览器端 SRT/VTT 字幕翻译页（`/srt-translator`）；付费订阅支持配音后异步口型同步。限制说明：仅支持上传本地文件（不支持第三方视频链接），不提供可复用声音库。 | [URL](https://videotranslator.co/)<br>[SRT 翻译](https://videotranslator.co/srt-translator) | 免费/付费 |
 
 ### AI 生成音乐与音效
 | 名称 | 说明 | 链接 | 费用 |
