@@ -183,6 +183,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 |potpie-ai/potpie|几分钟内为代码库构建开源 AI 智能体。内置 Q&A、测试、调试和系统设计等预构建智能体，也可创建自定义智能体。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1462) |[URL](https://potpie.ai) , [GitHub](https://github.com/potpie-ai/potpie) ![GitHub Repo stars](https://img.shields.io/github/stars/potpie-ai/potpie?style=social)|免费试用|
 | MiniMax Agent|Minimax的 Agent 助手 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1474) |[URL](https://agent.minimaxi.com/)|免费/付费|
 |CLI-Anything|香港大学开发的开源框架，让所有软件都能原生支持 AI 代理 —— 通过 7 阶段流水线为任意应用自动生成生产级 CLI，使 AI 代理能够控制任何桌面软件。支持 Claude Code、OpenClaw、Codex 等 16+ AI 代理平台，并包含 CLI-Hub 用于社区 CLI 发现和安装。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1458) |[GitHub](https://github.com/HKUDS/CLI-Anything) ![GitHub Repo stars](https://img.shields.io/github/stars/HKUDS/CLI-Anything?style=social)|免费|
+| Crevio | 帮小企业「打理生意」的 AI Agent：在一个对话里描述你的业务，它会搭好网站、上架要卖的东西（服务、预约、实物、课程、会员），之后持续回复客户、安排预约、发布社媒、开具并催收发票、找潜在客户、维护 CRM。退款、打款等重要操作会先征求确认，所有动作都有日志。支持网页、iOS/Android、桌面端以及 Slack、Telegram、Discord，并可通过远程 MCP 服务器在 Claude、ChatGPT、Cursor 中使用。 | [URL](https://crevio.co) , [GitHub](https://github.com/creviolabs/crevio-mcp) | 免费/付费 |
 
 ### 编程 Agent
 
