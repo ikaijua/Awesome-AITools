@@ -393,6 +393,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Topaz Photo AI | 面向摄影师的AI图像增强套件，集成图像放大、降噪、锐化、人脸修复等功能，本地桌面端运行 |[URL](https://www.topazlabs.com/topaz-photo-ai)|付费/试用|
 | Nero AI | AI图片放大、修复划痕、AI图片上色、AI图片去噪、AI一键抠图换背景、AI神奇擦除笔、AI写真；[介绍](https://github.com/ikaijua/Awesome-AITools/issues/100)。API文档：https://ai.nero.com/ai-api/docs/|[URL]( https://ai.nero.com/)|免费/付费|
 | remove.bg |一键删除图片背景|[URL](https://www.remove.bg/)|免费/付费|
+| remove.ac | 面向独立站 remove.bg 于 2026 年 12 月 1 日关停后的兼容平替抠图工作台与 `/v1.0/removebg` API（沿用 `X-Api-Key` 与 multipart 请求契约）。浏览器端提供免登录、零上传原图的免费单张与 50 张批量本地抠图（ONNX Runtime Web，首次访问需缓存 41-82 MB 模型），云端 GPU 支持 0 积分 `~612px` 预览与最高 25 MB / 50 MP 超清原图导出，配套开源 MIT 协议 Node/Python SDK（`v1.3.3`）、MCP Server、n8n 节点（`v1.0.3`）与桌面端（`v1.1.1`）；主站与核心权重闭源。 | [官网](https://remove.ac/zh) <br> [SDK / MCP](https://github.com/szp2005/remove-ac-sdk) | 免费/付费 |
 | clipdrop | clipdrop（2024 年 2 月起归 Jasper 所有，原 Stability AI 旗下）的图像处理网站，基于 Stability AI 的图像模型（官方未公开具体版本），包含文生图、AI 扩图、图生图、去除背景等功能。 | [URL](https://clipdrop.co/) | 免费/付费 |
 | Skybox AI | 输入文字生成360度全景图片 | [URL](https://www.blockadelabs.com/)| 免费/ 付费|
 | Stitch | Google Labs 推出的 AI 驱动 UI 设计工具，主打“氛围设计（vibe design）”。支持通过文字提示、草图或语音生成高保真多屏原型、设计系统和前端代码，可导出到 Figma 或 Google AI Studio，并提供 MCP Server 与 SDK 供编码代理调用。 | [官网](https://stitch.withgoogle.com/) | 免费 |
