@@ -518,6 +518,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Stable Audio | AI music and sound-effect generation by Stability AI — full-length tracks and SFX from text prompts. Current generation **Stable Audio 3.0** (released May 20, 2026). | [URL](https://www.stableaudio.com/) | Free/Paid |
 | OptimizerAI | Sound effect generation. [Official Introduction](https://twitter.com/OptimizerAI/status/1779881263358419243) | [URL](https://www.optimizerai.xyz/) | Free/Paid |
 | SFX Engine | AI Sound effect generation. | [URL](https://sfxengine.com/) | Free/Paid |
+| Qipao AI Music (气泡AI音乐工作台) | Browser-based all-in-one AI music creation and post-production workbench (direct access in mainland China): free lyric & prompt ideation, Chinese polyphone pronunciation optimization, vocal/instrumental stem separation, AI-artifact removal, and studio mastering. | [URL](https://music.qipaoai.com) | Free/Paid |
 
 ### Video Content Summary
 | Name | Description | Links | Fees |
