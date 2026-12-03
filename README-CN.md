@@ -353,6 +353,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Jev 聊天助手 | 开源安卓聊天辅助决策工具。回复前先读当前聊天、判断对方意图和风险，起草候选回复并一键填进输入框，发不发由你。国内版支持 QQ、飞书、X、WhatsApp；同仓库另有英文海外版。与上述聊天 App 无官方关联。MIT。 | [GitHub](https://github.com/jev-chat/jev-chat-jarvis) ![GitHub Repo stars](https://img.shields.io/github/stars/jev-chat/jev-chat-jarvis?style=social) | 免费，需自备 API Key |
 | Open WebUI | 流行的开源自托管 AI 界面，可对接 Ollama 及 OpenAI 兼容后端。功能丰富：RAG 文档对话、联网搜索、语音/视频通话、图像生成、Pipeline 扩展，以及带角色权限的多用户管理。 | [GitHub](https://github.com/open-webui/open-webui) ![GitHub Repo stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social) | 免费 |
 | Langfuse | 开源 LLM 工程平台，用于追踪、评估和调试 AI 应用，在可观测性之上提供提示词管理、数据集与评估工作流。可自托管，也可使用托管云服务。 | [GitHub](https://github.com/langfuse/langfuse) ![GitHub Repo stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social) [URL](https://langfuse.com/) | 免费/付费 |
+| UncensoredLabs | 注重隐私的 OpenAI 兼容 API 网关与托管聊天平台，提供 DeepSeek V4.1 Flash、GLM-5.3、Kimi K3.1 Pro、MiniMax M3.1 等去审查/标准前沿推理模型；支持零提示词与响应留存、无邮箱匿名 Account Key 注册、付费账号 Stealth Mode（零请求元数据留存）及加密货币支付（BTC、XMR、ETH、LTC、USDT、USDC）。 | [官网](https://uncensoredlabs.dev/) [模型定价](https://uncensoredlabs.dev/models) [文档](https://uncensoredlabs.dev/docs) | 免费试用（$0.10，免绑卡）；按量付费 $0.01/百万输入 token 起 |
 
 ### 办公协作 CLI / MCP
 | 名称 | 说明 | 链接 | 费用 |
