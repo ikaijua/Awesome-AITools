@@ -424,6 +424,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | VideoLingo | 一站式视频翻译本地化配音工具，一键生成 Netflix 级别的高质量字幕，支持高质量克隆配音。 | [GitHub](https://github.com/Huanshere/VideoLingo) ![GitHub Repo stars](https://img.shields.io/github/stars/Huanshere/VideoLingo?style=social) | 免费 |
 | OpenShorts | 开源应用，将长视频自动剪辑为竖屏短视频：faster-whisper 转录、LLM 挑选片段、人脸追踪 9:16 重构图、动态字幕和分屏布局。可通过 Docker 自托管（支持 Ollama 等 OpenAI 兼容的本地 LLM），也可使用托管服务。同时提供 REST API、MCP 服务器和 CLI。 | [Github](https://github.com/mutonby/openshorts) ![GitHub Repo stars](https://img.shields.io/github/stars/mutonby/openshorts?style=social), [URL](https://www.openshorts.app/) | 免费/付费 |
 | explainroo | 开源（MIT）的视频工具，专为编程智能体设计。让 Claude Code 或 Codex 制作讲解视频或产品演示：智能体编写脚本、绘制画面，explainroo 在你自己的电脑上用本地语音（Kokoro）和逐词时间轴（Whisper）渲染出带旁白的 MP4。无需账号或 API Key，支持中文旁白，还能录制真实应用用于产品演示。 | [GitHub](https://github.com/vincentsch/explainroo) ![GitHub Repo stars](https://img.shields.io/github/stars/vincentsch/explainroo?style=social), [URL](https://www.explainroo.com/) | 免费 |
+| AI Production Budget Calculator | 零依赖单文件（MIT）AI 创作前期成本估算与反向预算规划器，覆盖 Seedance 2.5、Veo 3.1、Flux 3 Video、Gemini Omni 等 AI 视频（480p–4K）、图像、音频及 LLM/编程模型。免密钥直连 OpenRouter 公开 API 同步实时价格，支持多轮重拍系数模拟与「720p 生成 + 4K 超分」省钱方案测算（最高省约 64%），也可按固定美元预算反向规划产出并一键导出 PNG 报价单。 | [GitHub](https://github.com/NavidixStudio/ai-production-budget-calculator) ![GitHub Repo stars](https://img.shields.io/github/stars/NavidixStudio/ai-production-budget-calculator?style=social), [在线演示](https://huggingface.co/spaces/NavidixStudio/ai-production-budget-calculator) | 免费 |
 
 ### AI基础设施平台
 | 名称 | 说明 | 链接 | 费用 |
