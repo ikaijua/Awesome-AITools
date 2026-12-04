@@ -7,6 +7,7 @@ All notable changes to the Awesome AI Tools list will be documented in this file
 - Updated the MiniMax assistant to M4 and ElevenLabs voice models to Eleven v4.
 - Added Raven to Agent Workspaces & Collaboration: open-source host agent that plans a task as a DAG and dispatches steps to built-in and third-party agents (both EN/CN)
 - Added MAI-Transcribe to Speech Recognition & Subtitles.
+- Added EndSchool to Writing: AI text humanizer with live detector proof score (both EN/CN)
 - Replaced remove.bg with goodbye.bg in AI Image Creation and UI Design: remove.bg closed on 1 December 2026 (both EN/CN)
 - Added Open WebUI and Langfuse to General LLM Applications
 - Added Unsloth to LLM training platform: open-source fast LLM fine-tuning library, replacing the removed FastChat
