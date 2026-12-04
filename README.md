@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
     <h1>Awesome AI Tools</h1>
     <a href="https://awesome.re"><img src="https://awesome.re/badge.svg"/></a>
     <br>
@@ -186,6 +186,7 @@ API prices in USD per million input tokens; output free. Checked 2026-11-15; see
 | DeepTutor | An agent-native learning workspace by HKUDS that unifies AI tutoring, problem solving, quiz generation, research, visualization, and mastery practice. Features multi-engine RAG, persistent memory, Partners/My Agents, and live coding CLI integration. [More Info](https://github.com/ikaijua/Awesome-AITools/discussions/1457) | [GitHub](https://github.com/HKUDS/DeepTutor) ![GitHub Repo stars](https://img.shields.io/github/stars/HKUDS/DeepTutor?style=social) | Free |
 |potpie-ai/potpie|Open Source AI Agents for your codebase in minutes. Use pre-built agents for Q&A, Testing, Debugging and System Design or create your own purpose-built agents. [More Info](https://github.com/ikaijua/Awesome-AITools/discussions/1463) |[URL](https://potpie.ai) , [GitHub](https://github.com/potpie-ai/potpie) ![GitHub Repo stars](https://img.shields.io/github/stars/potpie-ai/potpie?style=social)|Free Trial|
 |CLI-Anything|An open-source framework that makes all software agent-native — auto-generates production-ready CLIs for any application via a 7-phase pipeline, enabling AI agents to control any desktop software. Supports 16+ AI agent platforms including Claude Code, OpenClaw, Codex and includes CLI-Hub for community CLI discovery. [More Info](https://github.com/ikaijua/Awesome-AITools/discussions/1459) |[GitHub](https://github.com/HKUDS/CLI-Anything) ![GitHub Repo stars](https://img.shields.io/github/stars/HKUDS/CLI-Anything?style=social)|Free|
+| Nekko Agent | Free, open-source local AI agent for coding and everyday work. Built-in Rust/llama.cpp model server runs local LLMs; connects to Ollama, LM Studio, vLLM and cloud providers. CLI and MCP server for Claude Code, Codex and Cursor. macOS, Windows and Linux. | [Website](https://nekkoagent.com) [GitHub](https://github.com/nekko-labs/nekko-agent) ![GitHub Repo stars](https://img.shields.io/github/stars/nekko-labs/nekko-agent?style=social) | Free |
 
 ### Coding Agents
 
