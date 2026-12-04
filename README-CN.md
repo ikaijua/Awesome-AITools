@@ -244,6 +244,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | AgentsMesh | AI Agent 工作流平台。可自托管的远程 AI 工作站（AgentPods），提供 PTY 沙箱 + git worktree 隔离、基于频道和 pod 绑定的多智能体协作、内置看板（MR/PR 集成）、每 pod 独立 MCP 服务器。支持 Claude Code、Codex CLI、Gemini CLI、Aider、OpenCode。 | [GitHub](https://github.com/AgentsMesh/AgentsMesh) ![GitHub Repo stars](https://img.shields.io/github/stars/AgentsMesh/AgentsMesh?style=social) | 免费（BSL-1.1） |
 | Kortix | 开源 AI 管理系统——用智能体、技能、记忆和 3000+ 连接器以文件形式管理整个公司的智能体劳动力，全部保存在你拥有的一个 git 仓库中；每个会话启动一台隔离的 Linux 机器，工作成果通过人工审查的变更请求落地。支持自托管或托管云，自带 Key 接入任意模型。 | [GitHub](https://github.com/kortix-ai/suna) ![GitHub Repo stars](https://img.shields.io/github/stars/kortix-ai/suna?style=social) | 免费 |
 | Orchestrator | 开源（Apache-2.0）桌面应用，用于并行运行多个编程智能体。由编排智能体拆分任务并分派给多个 worker，每个 worker 在独立的 git worktree 中运行 38 种受支持的智能体之一（Claude Code、Codex、Cursor、Gemini CLI、Aider 等）。看板跟踪每个 PR 的 CI 与评审状态，失败的检查和评审意见会自动回传给负责该分支的智能体。<br>支持 macOS、Windows、Linux，并提供 iOS 与 Android 应用用于远程会话。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1635) | [Website](https://orchestrator.inc) [GitHub](https://github.com/OrchestratorInc/agent-orchestrator) ![GitHub Repo stars](https://img.shields.io/github/stars/OrchestratorInc/agent-orchestrator?style=social) | 免费 |
+| Bello | 开源命令行 harness，在现有编程智能体（Codex、Claude Code 或 API 模型）之上，可选加入运行时监督、完成审查和对抗测试角色，每个角色单独配置模型，并可在本地 CPU 上精简工具输出。本身不提供模型，使用你自己的订阅或 API 密钥。 | [GitHub](https://github.com/Makson179/Bello) ![GitHub Repo stars](https://img.shields.io/github/stars/Makson179/Bello?style=social) | 免费 |
 
 ### Agent 开发框架与运行时
 
