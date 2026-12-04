@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added Almighty 3D to 3D Modeling: browser text/photo-to-3D studio (pay-per-pack, no subscription), 25+ zero-upload local 3D converters, keyless remote MCP server, and $1/call HTTP 402 AI 3D API (both EN/CN)
 - Replaced remove.bg with goodbye.bg in AI Image Creation and UI Design: remove.bg closed on 1 December 2026 (both EN/CN)
 - Added Open WebUI and Langfuse to General LLM Applications
 - Added Unsloth to LLM training platform: open-source fast LLM fine-tuning library, replacing the removed FastChat
