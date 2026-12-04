@@ -470,6 +470,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Notion AI | AI辅助笔记软件，支持AI写作、总结、头脑风暴等功能 | [URL](https://www.notion.so)| 提供一定的免费AI试用额度，AI功能每月$10 |
 | Obsidian | 强大的本地优先 markdown 笔记工具，拥有丰富的 AI 插件生态 - 通过社区插件支持 AI 总结、RAG、智能笔记处理等功能 | [URL](https://obsidian.md/) | 免费/付费|
 | Deep L Write | 英文、德文写作工具，可以及時修正写作錯誤、改写句子。 | [URL](https://www.deepl.com/write) | 免費版本使用有文字字数限制/有付费升级版 |
+| EndSchool | AI文本人性化工具，将AI生成的文本改写为人类写作风格，并通过检测器扫描。每次结果都会显示来自Pangram（Turnitin背后的引擎）的实时检测分数 | [URL](https://endschool.today) | 免费增值 — 3次免费使用，之后从$4.99/周起 |
 
 ### 翻译工具
 | 名称 | 说明 | 链接 | 费用 |
