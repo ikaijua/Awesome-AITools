@@ -538,6 +538,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 |Umi-OCR|Comes with a highly efficient offline OCR engine. As long as the computer performance is sufficient, it can be faster than online OCR services.|[GitHub](https://github.com/hiroi-sora/Umi-OCR) ![GitHub Repo stars](https://img.shields.io/github/stars/hiroi-sora/Umi-OCR?style=social)|Free|
 |light-ocr|Fast, offline OCR for Node.js and C++ with bundled PP-OCRv6 models and cross-platform runtimes.|[GitHub](https://github.com/arcships/light-ocr) ![GitHub Repo stars](https://img.shields.io/github/stars/arcships/light-ocr?style=social)|Free|
 |allenai/olmocr|A toolkit for training language models to work with PDF documents in the wild. Online demo: https://olmocr.allenai.org/|[GitHub](https://github.com/allenai/olmocr) ![GitHub Repo stars](https://img.shields.io/github/stars/allenai/olmocr?style=social)|Free|
+|PictureToText|Browser OCR that converts photos, screenshots, and PDFs into editable Word (.docx), Excel (.xlsx), or plain text, preserving tables (merged cells) and native Word math equations via multi-engine routing and quality gates. Single images and up to 3-page batches work without sign-in; free accounts merge up to 20 pages into one document.|[URL](https://picturetotext.app/)<br>[Benchmark](https://picturetotext.app/image-to-word-converters-tested)|Free|
 
 ### AI Detection
 | Name | Description | Links | Fees |
