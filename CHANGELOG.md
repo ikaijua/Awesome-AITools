@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added Forge to AI Image Creation and UI Design (EN/CN): open-source AI website generator that builds publishable multi-page React sites from a plain-language description
 - Replaced remove.bg with goodbye.bg in AI Image Creation and UI Design: remove.bg closed on 1 December 2026 (both EN/CN)
 - Added Open WebUI and Langfuse to General LLM Applications
 - Added Unsloth to LLM training platform: open-source fast LLM fine-tuning library, replacing the removed FastChat
