@@ -518,6 +518,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Stable Audio | AI music and sound-effect generation by Stability AI — full-length tracks and SFX from text prompts. Current generation **Stable Audio 3.0** (released May 20, 2026). | [URL](https://www.stableaudio.com/) | Free/Paid |
 | OptimizerAI | Sound effect generation. [Official Introduction](https://twitter.com/OptimizerAI/status/1779881263358419243) | [URL](https://www.optimizerai.xyz/) | Free/Paid |
 | SFX Engine | AI Sound effect generation. | [URL](https://sfxengine.com/) | Free/Paid |
+| Mixmorrow | AI mixing and mastering studio. Upload a song and describe the sound in plain words ("Bring the vocals forward and clean up the mix") or add a reference song to match, then download the master. It also separates stems, removes vocals, changes key and tempo, tunes vocals and removes noise. Free: stem separation and vocal removal for 3 songs a month, BPM and key finder without limit, mastering as a 30-second preview; Mixmorrow Pro (unlimited mixing and mastering) is US$9.99/month or US$79.99/year. | [URL](https://mixmorrow.com/) | Free/Paid |
 
 ### Video Content Summary
 | Name | Description | Links | Fees |

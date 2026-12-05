@@ -548,6 +548,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Stable Audio | Stability AI 旗下的 AI 音乐、音效生成应用：从文本提示词生成完整曲目与音效。当前版本 **Stable Audio 3.0**（2026 年 5 月 20 日发布）。 | [URL](https://www.stableaudio.com/) | 免费/付费 |
 |OptimizerAI|音效生成|[URL](https://www.optimizerai.xyz/) [官方推文介绍](https://twitter.com/OptimizerAI/status/1779881263358419243)|免费/付费|
 | SFX Engine | AI 音效生成工具。 | [URL](https://sfxengine.com/) | 免费/付费 |
+| Mixmorrow | AI 混音与母带处理工作室。上传歌曲，用日常语言描述想要的声音（如“把人声往前推，清理一下混音”），或添加一首参考歌曲进行匹配，然后下载母带。还可分离音轨、去除人声、调整调性和速度、修正人声音准、去除噪音。免费：每月 3 首歌的音轨分离与人声去除，BPM 与调性检测不限次数，母带处理可免费试听 30 秒；Mixmorrow Pro（不限次混音与母带）每月 9.99 美元或每年 79.99 美元。 | [URL](https://mixmorrow.com/) | 免费/付费 |
 
 ### 学术科研
 | 名称 | 说明 | 链接 | 费用 |
