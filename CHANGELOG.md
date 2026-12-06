@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added AutoCat to AI Finance & Quant Investment: free Solana AI analytics desk with whale cluster bubble map, bundle/wallet X-Ray, sniper and dev-exit tracking, a strategy backtester and a $10K paper trading arena (both EN/CN)
 - Replaced remove.bg with goodbye.bg in AI Image Creation and UI Design: remove.bg closed on 1 December 2026 (both EN/CN)
 - Added Open WebUI and Langfuse to General LLM Applications
 - Added Unsloth to LLM training platform: open-source fast LLM fine-tuning library, replacing the removed FastChat
