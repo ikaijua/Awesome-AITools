@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added AutoCat to AI Finance & Quant Investment: free Solana AI analytics desk with whale cluster bubble map, bundle/wallet X-Ray, sniper and dev-exit tracking, a strategy backtester and a $10K paper trading arena (both EN/CN)
 - Updated the Wan video model entry to include HappyWan.
 - Updated the MiniMax assistant to M4 and ElevenLabs voice models to Eleven v4.
 - Added Raven to Agent Workspaces & Collaboration: open-source host agent that plans a task as a DAG and dispatches steps to built-in and third-party agents (both EN/CN)
