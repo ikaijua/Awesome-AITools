@@ -288,6 +288,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Screenpipe | 可检索的屏幕文字与音频历史，通过 MCP 或本地 API 为回忆、会议笔记和工作总结提供上下文。原始历史默认保存在本地；启用云端 AI、转录、同步或外部集成时，相关上下文可能在设备外处理。<br>源码按 [Screenpipe Commercial License](https://github.com/screenpipe/screenpipe/blob/main/LICENSE.md) 提供。支持 macOS、Windows 和 Linux。 | [GitHub](https://github.com/screenpipe/screenpipe) ![GitHub Repo stars](https://img.shields.io/github/stars/screenpipe/screenpipe?style=social) | 免费版有限制；[付费订阅](https://screenpipe.com/pricing) |
 | codesight | CLI 令牌（token）优化器和 AI 上下文生成器，内置 MCP 服务器。扫描代码库以提取路由、架构、组件和依赖项，将 AI 上下文令牌减少 9 倍至 13 倍。支持 Claude Code、Cursor、Copilot、Codex 和 Windsurf。零运行时依赖。 | [GitHub](https://github.com/Houseofmvps/codesight) ![GitHub Repo stars](https://img.shields.io/github/stars/Houseofmvps/codesight?style=social) | 免费 |
 | Understand Anything | 基于 AI 的代码库和知识库分析工具，构建交互式可视化知识图谱。支持多智能体分析、架构引导教程以及针对大型代码库的语义搜索。可作为 Claude Code、Cursor 等工具的插件使用。 | [GitHub](https://github.com/Egonex-AI/Understand-Anything) ![GitHub Repo stars](https://img.shields.io/github/stars/Egonex-AI/Understand-Anything?style=social) | 免费 |
+| ColdMemory | 纯 Python 标准库（零运行时依赖、Apache-2.0 开源）的 Agent 记忆 CLI、Claude Code 插件、Hermes 原生记忆提供程序与 stdio MCP 服务器，支持 Markdown 笔记库、代码仓库及 Claude Code/Codex 会话记录。每次查询均从磁盘实时核验并返回 `file:line` 原文引用，通过键控决策账本在上下文压缩后保留最新规则，写入时自动脱敏密钥，文件删除后下一次查询即遗忘，并支持精简的单工具 `--tools memory_ask` 模式。支持 macOS 和 Linux。 | [GitHub](https://github.com/ColdStack-dev/coldstack) ![GitHub Repo stars](https://img.shields.io/github/stars/ColdStack-dev/coldstack?style=social) | 免费 |
 
 ### Agent Skills
 | 名称 | 说明 | 链接 | 费用 |
