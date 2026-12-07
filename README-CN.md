@@ -353,6 +353,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Jev 聊天助手 | 开源安卓聊天辅助决策工具。回复前先读当前聊天、判断对方意图和风险，起草候选回复并一键填进输入框，发不发由你。国内版支持 QQ、飞书、X、WhatsApp；同仓库另有英文海外版。与上述聊天 App 无官方关联。MIT。 | [GitHub](https://github.com/jev-chat/jev-chat-jarvis) ![GitHub Repo stars](https://img.shields.io/github/stars/jev-chat/jev-chat-jarvis?style=social) | 免费，需自备 API Key |
 | Open WebUI | 流行的开源自托管 AI 界面，可对接 Ollama 及 OpenAI 兼容后端。功能丰富：RAG 文档对话、联网搜索、语音/视频通话、图像生成、Pipeline 扩展，以及带角色权限的多用户管理。 | [GitHub](https://github.com/open-webui/open-webui) ![GitHub Repo stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social) | 免费 |
 | Langfuse | 开源 LLM 工程平台，用于追踪、评估和调试 AI 应用，在可观测性之上提供提示词管理、数据集与评估工作流。可自托管，也可使用托管云服务。 | [GitHub](https://github.com/langfuse/langfuse) ![GitHub Repo stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social) [URL](https://langfuse.com/) | 免费/付费 |
+| Chat to Markdown | Chrome 扩展，把 AI 对话自动保存为本地 Markdown 文件。支持 ChatGPT、Claude、Gemini、Copilot、Perplexity、Grok、DeepSeek，保存到你指定的文件夹（如 Obsidian 库），带 YAML 属性，图片和上传文件放在同目录，公式保留为 LaTeX；继续对话时更新同一个文件，不会产生重复副本。对话只在浏览器内读取并写入本地，不经过开发者服务器。 | [URL](https://chattomarkdown.com) [Chrome 应用商店](https://chromewebstore.google.com/detail/chat-to-markdown-auto-sav/omghghflcjkgoeilaljlomahdjdjgijo) | 免费/付费 |
 
 ### 办公协作 CLI / MCP
 | 名称 | 说明 | 链接 | 费用 |
