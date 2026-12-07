@@ -245,6 +245,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Kortix | 开源 AI 管理系统——用智能体、技能、记忆和 3000+ 连接器以文件形式管理整个公司的智能体劳动力，全部保存在你拥有的一个 git 仓库中；每个会话启动一台隔离的 Linux 机器，工作成果通过人工审查的变更请求落地。支持自托管或托管云，自带 Key 接入任意模型。 | [GitHub](https://github.com/kortix-ai/suna) ![GitHub Repo stars](https://img.shields.io/github/stars/kortix-ai/suna?style=social) | 免费 |
 | Orchestrator | 开源（Apache-2.0）桌面应用，用于并行运行多个编程智能体。由编排智能体拆分任务并分派给多个 worker，每个 worker 在独立的 git worktree 中运行 38 种受支持的智能体之一（Claude Code、Codex、Cursor、Gemini CLI、Aider 等）。看板跟踪每个 PR 的 CI 与评审状态，失败的检查和评审意见会自动回传给负责该分支的智能体。<br>支持 macOS、Windows、Linux，并提供 iOS 与 Android 应用用于远程会话。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1635) | [Website](https://orchestrator.inc) [GitHub](https://github.com/OrchestratorInc/agent-orchestrator) ![GitHub Repo stars](https://img.shields.io/github/stars/OrchestratorInc/agent-orchestrator?style=social) | 免费 |
 | Raven | 🌱 开源（Apache-2.0）宿主智能体：把任务规划成 DAG，并将每一步交给最合适的智能体执行——内置研究、编码、设计和值守智能体，也可通过 ACP、MCP、A2A 调度 Claude Code、Codex 等第三方 CLI 智能体。提供 WebUI、终端界面、跨会话记忆，以及一个实验性的自进化循环（只有在验证通过后才安装改动）。 | [Website](https://raven.evermind.ai) [GitHub](https://github.com/EverMind-AI/Raven) ![GitHub Repo stars](https://img.shields.io/github/stars/EverMind-AI/Raven?style=social) | 免费 |
+| Cocobox | 桌面应用（macOS、Linux），可并排运行 Claude Code、Codex、Copilot、Gemini、OpenCode 等 ACP 智能体，每个智能体在独立的 git 分支和 worktree 中工作，智能体之间还可以相互开启和协调。安全约束由应用本身强制执行而非依赖提示词：审批、只读数据库连接、每个智能体独立的数据库副本、检查点，以及由其他厂商的智能体进行交叉评审。闭源，需注册免费账号。 | [官网](https://cocobox.io) [文档](https://cocobox.io/docs/) | 免费；可选付费套餐 |
 
 ### Agent 开发框架与运行时
 
