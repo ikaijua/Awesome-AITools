@@ -443,6 +443,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
 |System Prompts and Models of AI Tools|目前最全面的主流 AI 工具（Cursor, Claude Code, Windsurf, Trae, v0 等）系统提示词、工具定义和模型配置集合。是研究提示词工程（Prompt Engineering）和 AI Agent 架构设计的终极参考。|[GitHub](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) ![GitHub Repo stars](https://img.shields.io/github/stars/x1xhlol/system-prompts-and-models-of-ai-tools?style=social)|免费|
+| XYUtil AI 工具箱 | 25+ 纯前端浏览器本地运行的 LLM 与 Prompt 工程实用工具集（含 Token 计数、GPT/Claude/Gemini/DeepSeek API 成本对比计算器、Prompt 模板、JSON Schema 构建器及交互式双语《AI Agent 原理与实战指南》），免登录且不上传任何数据。 | [官网](https://www.xyutil.com/ai-tools/zh/) | 免费 |
 
 ### 大语言模型训练与评估平台
 | 名称 | 说明 | 链接 | 费用 |
