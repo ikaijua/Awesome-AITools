@@ -3,6 +3,14 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added MAI-Transcribe to Speech Recognition & Subtitles.
+- Replaced remove.bg with goodbye.bg in AI Image Creation and UI Design: remove.bg closed on 1 December 2026 (both EN/CN)
+- Added Open WebUI and Langfuse to General LLM Applications
+- Added Unsloth to LLM training platform: open-source fast LLM fine-tuning library, replacing the removed FastChat
+- Removed ChatGLM2-6B from Open Source LLMs (CN only): unmaintained since June 2024, superseded by GLM-5.3-Flash
+- Removed lm-sys/FastChat from LLM training platform: no releases since February 2024
+- Removed ChatTTS from Text to Speech (TTS): unmaintained, superseded by IndexTTS
+- Removed Seamless from Speech Processing & Translation: official development stopped in November 2024
 - Added GravityBox to Code Review & Development Utilities (both EN/CN)
 - Added TestMu AI Test Manager to Code Review & Development Utilities
 - Removed dbForge AI Assistant from Code Review & Development Utilities
