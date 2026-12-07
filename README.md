@@ -471,6 +471,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
+| MAI-Transcribe | Microsoft AI's cloud speech-to-text model for multilingual transcription, speaker diarization and terminology hints. Available through Azure Speech in Microsoft Foundry and other providers. [More Info](https://github.com/ikaijua/Awesome-AITools/discussions/1920) | [Microsoft](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746) | Paid |
 | whisper | OpenAPI open source robust speech recognition model through large-scale weak supervision | [GitHub](https://github.com/openai/whisper) <br> ![GitHub Repo stars](https://img.shields.io/github/stars/openai/whisper?style=social)| Free |
 | whisper.cpp | Port of OpenAI's Whisper model in C/C++|[GitHub](https://github.com/ggml-org/whisper.cpp) <br> ![GitHub Repo stars](https://img.shields.io/github/stars/ggml-org/whisper.cpp?style=social)|Free|
 | buzz | Open-source offline transcription and translation app for Windows, macOS (Apple Silicon), and Linux. Transcribes audio/video files, YouTube links, and live microphone input; supports GPU acceleration through multiple Whisper backends, speaker identification, and TXT/SRT/VTT export. Includes a transcript viewer and watch-folder automation. | [GitHub](https://github.com/chidiwilliams/buzz) ![GitHub Repo stars](https://img.shields.io/github/stars/chidiwilliams/buzz?style=social) | Free |
