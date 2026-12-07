@@ -392,6 +392,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | firefly |Adobe 的AI图片处理网站|[URL](https://firefly.adobe.com/)|免费/付费|
 | Topaz Photo AI | 面向摄影师的AI图像增强套件，集成图像放大、降噪、锐化、人脸修复等功能，本地桌面端运行 |[URL](https://www.topazlabs.com/topaz-photo-ai)|付费/试用|
 | Nero AI | AI图片放大、修复划痕、AI图片上色、AI图片去噪、AI一键抠图换背景、AI神奇擦除笔、AI写真；[介绍](https://github.com/ikaijua/Awesome-AITools/issues/100)。API文档：https://ai.nero.com/ai-api/docs/|[URL]( https://ai.nero.com/)|免费/付费|
+| Upsampler | 浏览器本地运行的 AI 图片与 MP4 视频 2 倍超分工具，基于 WebGPU 与 WebCodecs 在本机 GPU 完成推理与编码，不上传服务器、免注册、无水印。内置 9 套针对写实照片、动漫线条与 3D 渲染调优的 Anime4K CNN 模型，支持导出前实时分屏与 2x 像素放大镜预览，并保留 MP4 原声。闭源 Web 工具，需支持 WebGPU 的桌面浏览器，不提供云端 API 或生成式补全。 | [URL](https://www.upsampler.app/) | 免费 |
 | goodbye.bg | 在浏览器里运行的开源抠图工具：用 WebGPU 或 WebAssembly 运行 BiRefNet 和 ISNet，照片在本机处理，不上传服务器。输出高分辨率透明 PNG，一次最多 100 张并打包下载，支持 HEIC、相机 RAW 和动图 GIF；无需账号，无水印。没有 API，不能换背景。remove.bg 已于 2026 年 12 月 1 日关闭（网站现跳转到 Canva），可作替代。 | [URL](https://goodbye.bg/) <br> [GitHub](https://github.com/kevinebaugh/goodbye.bg) ![GitHub Repo stars](https://img.shields.io/github/stars/kevinebaugh/goodbye.bg?style=social) | 免费 |
 | clipdrop | clipdrop（2024 年 2 月起归 Jasper 所有，原 Stability AI 旗下）的图像处理网站，基于 Stability AI 的图像模型（官方未公开具体版本），包含文生图、AI 扩图、图生图、去除背景等功能。 | [URL](https://clipdrop.co/) | 免费/付费 |
 | Skybox AI | 输入文字生成360度全景图片 | [URL](https://www.blockadelabs.com/)| 免费/ 付费|
