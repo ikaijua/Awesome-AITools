@@ -184,6 +184,8 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | MiniMax Agent|Minimax的 Agent 助手 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1474) |[URL](https://agent.minimaxi.com/)|免费/付费|
 |CLI-Anything|香港大学开发的开源框架，让所有软件都能原生支持 AI 代理 —— 通过 7 阶段流水线为任意应用自动生成生产级 CLI，使 AI 代理能够控制任何桌面软件。支持 Claude Code、OpenClaw、Codex 等 16+ AI 代理平台，并包含 CLI-Hub 用于社区 CLI 发现和安装。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1458) |[GitHub](https://github.com/HKUDS/CLI-Anything) ![GitHub Repo stars](https://img.shields.io/github/stars/HKUDS/CLI-Anything?style=social)|免费|
 
+| Teammates.ai | 一句话启动 AI 运营企业（AI-Run Business），或在共享企业记忆库上部署多位自主 AI 同事：Raya（24/7 电话/WhatsApp/邮件/网页客服）、Adam（B2B 销售外联）、Sara（语音面试招聘）、AI Engineer（全栈建站与托管）及 AI Co-Founder。支持 54+ 语言（含 19 种阿拉伯语方言）、5 级权限与一键审批，并通过 OAuth 2.1 远程 MCP 接入 Claude、ChatGPT、Cursor 与 Codex。 | [URL](https://teammates.ai) [Benchmarks](https://teammates.ai/benchmarks) [GitHub](https://github.com/Teammates-AI/ai-teammates) | 免费/付费 |
+
 ### 编程 Agent
 
 以编程编辑器、IDE 和应用构建为主要入口，支持代码补全、智能体编程和项目开发。

@@ -188,6 +188,8 @@ API prices in USD per million input tokens; output free. Checked 2026-11-15; see
 |potpie-ai/potpie|Open Source AI Agents for your codebase in minutes. Use pre-built agents for Q&A, Testing, Debugging and System Design or create your own purpose-built agents. [More Info](https://github.com/ikaijua/Awesome-AITools/discussions/1463) |[URL](https://potpie.ai) , [GitHub](https://github.com/potpie-ai/potpie) ![GitHub Repo stars](https://img.shields.io/github/stars/potpie-ai/potpie?style=social)|Free Trial|
 |CLI-Anything|An open-source framework that makes all software agent-native — auto-generates production-ready CLIs for any application via a 7-phase pipeline, enabling AI agents to control any desktop software. Supports 16+ AI agent platforms including Claude Code, OpenClaw, Codex and includes CLI-Hub for community CLI discovery. [More Info](https://github.com/ikaijua/Awesome-AITools/discussions/1459) |[GitHub](https://github.com/HKUDS/CLI-Anything) ![GitHub Repo stars](https://img.shields.io/github/stars/HKUDS/CLI-Anything?style=social)|Free|
 
+| Teammates.ai | Launch an AI-Run Business from one sentence or deploy autonomous AI teammates across customer support (Raya), B2B sales (Adam), recruiting (Sara), full-stack websites (AI Engineer), and executive ops (AI Co-Founder) on one shared company brain across 54+ languages (19 Arabic dialects), with 5 permission modes, one-tap approvals, and OAuth 2.1 remote MCP. | [URL](https://teammates.ai) [Benchmarks](https://teammates.ai/benchmarks) [GitHub](https://github.com/Teammates-AI/ai-teammates) | Free/Paid |
+
 ### Coding Agents
 
 Coding editors, IDEs, and app builders with AI assistance and agentic development workflows.
