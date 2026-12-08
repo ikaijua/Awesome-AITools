@@ -526,6 +526,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
 | Claude Video | Open-source tool that lets AI agents watch and summarize videos. Extracts frames, transcripts/captions from YouTube, TikTok, or local files and answers questions grounded in both visual and audio content. Works with Claude Code and 50+ agent hosts. | [GitHub](https://github.com/bradautomates/claude-video) ![GitHub Repo stars](https://img.shields.io/github/stars/bradautomates/claude-video?style=social) | Free |
+| Unsaid | Chrome and Firefox extension that shows next to a YouTube video what it claims, whether each claim is backed by a source, and the interests at play. AI analysis based on the captions. Closed source. | [URL](https://unsaid.click/go/awesome-aitools/) | Free/Paid |
 
 ### Academic research
 | Name | Description | Links | Fees |
