@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added DeepTranslate to Translation: bilingual AI browser extension and web studios with layout-preserving LaTeX PDFs, local browser-RAM DOCX/Markdown/EPUB processing, free BYOK, and local Ollama (both EN/CN)
 - Added Raven to Agent Workspaces & Collaboration: open-source host agent that plans a task as a DAG and dispatches steps to built-in and third-party agents (both EN/CN)
 - Added MAI-Transcribe to Speech Recognition & Subtitles.
 - Replaced remove.bg with goodbye.bg in AI Image Creation and UI Design: remove.bg closed on 1 December 2026 (both EN/CN)
