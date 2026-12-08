@@ -409,7 +409,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | 豆包 | 字节跳动旗下的AI视频创作助手，支持文生视频、图生视频、数字人视频等多种功能 |[URL](https://www.doubao.com/) |免费/付费|
 | 即梦AI|字节跳动旗下的文生图、AI视频生成和AI图片编辑应用|[URL](https://jimeng.jianying.com/ai-tool/home)|免费/付费|
 | 剪映 |字幕生成语音、语音生成字幕、字幕翻译、一键图文成片，还有很便捷、强大的视频剪辑功能<br>识别字幕是vip功能|[URL](https://www.capcut.cn/)|免费/付费|
-| 通义万相 Wan 3.0 | 阿里通义万相全能参考视频生成模型，支持文本、图片、视频、音频、文档、PPT、网页等多模态参考输入，最高 20 个素材参考，单次直出最长 30 秒视频，具备像素级一致性保持和精准视频编辑能力 | [URL](https://tongyi.aliyun.com/wanxiang/videoCreation) | 免费/付费 |
+| 通义万相 Wan / HappyWan | 阿里视频生成模型系列，包括 Wan 3.0 和 HappyWan，支持文本及多模态参考的视频生成与编辑。 | [官网](https://tongyi.aliyun.com/wanxiang/videoCreation) [模型文档](https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference) | 免费/付费 |
 | 海螺AI | MiniMax 的 AI 视频生成平台，当前基于 **MiniMax H3 / Hailuo 3**，以接近真人自然的动态质感著称。 | [URL](https://hailuoai.com/video) | 免费/付费 |
 | 快手可灵 | 快手 AI 视频创作平台——国产视频模型中的画质标杆。**Kling 4.0**（2026 年 9 月开启内测）：单次原生生成最长 30 秒、4K/1080p 10-bit HDR、最多 15 项多模态参考与 10 张关键帧；上一代 **Kling 3.0** 仍可用。支持文生视频、图生视频、首尾帧、动作控制。 | [URL](https://kling.kuaishou.com/) | 免费/付费 |
 | PixVerse | 利用文本和照片创建令人惊叹的人工智能视频 |[URL](https://app.pixverse.ai/)|付费/试用|
