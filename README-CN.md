@@ -403,13 +403,13 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
 | Seedance | 🌟 字节跳动的视频生成模型系列。**Seedance 2.5** 驱动即梦 / 小云雀等产品：支持 30 秒单次生成，原生 480p/720p/1080p（默认 720p；4K 由 Seedance 2.0 提供），最多 50 个多模态参考输入、文生视频、图生视频、首尾帧条件控制与局部编辑。人物动作一致性与镜头语言表现突出，适合短视频与广告内容生产。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1111) · [Skills](https://github.com/ikaijua/Awesome-AITools/discussions/1111#discussioncomment-18726373) · [实测对比](https://github.com/ikaijua/Awesome-AITools/discussions/1124) | [URL](https://dreamina.capcut.com/) | 免费/付费 |
+| 通义万相 Wan / HappyWan | 🌱 阿里视频生成模型系列，包括 Wan 3.0 和 HappyWan，支持文本及多模态参考的视频生成与编辑。 | [官网](https://tongyi.aliyun.com/wanxiang/videoCreation) [模型文档](https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference) [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1933) | 免费/付费 |
 | MiniMax H3 | 🌱 MiniMax 开源的通用多模态生成系统，支持文生视频、图生视频、首尾帧生视频、文生音视频等，可通过 SGLang、vLLM、diffusers、ComfyUI 本地部署。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1114) | [GitHub](https://github.com/MiniMax-AI/MiniMax-H3) ![GitHub Repo stars](https://img.shields.io/github/stars/MiniMax-AI/MiniMax-H3?style=social), [HuggingFace](https://huggingface.co/MiniMaxAI/MiniMax-H3) | 免费 |
 | Gemini Omni | Google DeepMind 的视频生成模型系列，主打对话式多镜头创作：可从文本、图片或单张风格图出片，再用多轮对话持续精修同一片段，具备电影级运镜控制与较强的参考素材忠实度，360p/720p 草稿可放大到 1080p/4K。覆盖 Gemini API、Google AI Studio、Google Cloud，并进入 Google Flow、Vids、Ads 等产品。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1591) | [URL](https://deepmind.google/models/gemini-omni/) | 免费/付费 |
 | 小云雀 |小云雀app是由字节跳动旗下剪映推出的AI视频和图片创作助手,支持AI智能成片、数字人视频、AI设计、AI换背景等多种功能，可以免费试用 Seedance 2.5, [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1111) |[URL](https://xyq.jianying.com/) |免费/付费|
 | 豆包 | 字节跳动旗下的AI视频创作助手，支持文生视频、图生视频、数字人视频等多种功能 |[URL](https://www.doubao.com/) |免费/付费|
 | 即梦AI|字节跳动旗下的文生图、AI视频生成和AI图片编辑应用|[URL](https://jimeng.jianying.com/ai-tool/home)|免费/付费|
 | 剪映 |字幕生成语音、语音生成字幕、字幕翻译、一键图文成片，还有很便捷、强大的视频剪辑功能<br>识别字幕是vip功能|[URL](https://www.capcut.cn/)|免费/付费|
-| 通义万相 Wan / HappyWan | 阿里视频生成模型系列，包括 Wan 3.0 和 HappyWan，支持文本及多模态参考的视频生成与编辑。 | [官网](https://tongyi.aliyun.com/wanxiang/videoCreation) [模型文档](https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference) | 免费/付费 |
 | 海螺AI | MiniMax 的 AI 视频生成平台，当前基于 **MiniMax H3 / Hailuo 3**，以接近真人自然的动态质感著称。 | [URL](https://hailuoai.com/video) | 免费/付费 |
 | 快手可灵 | 快手 AI 视频创作平台——国产视频模型中的画质标杆。**Kling 4.0**（2026 年 9 月开启内测）：单次原生生成最长 30 秒、4K/1080p 10-bit HDR、最多 15 项多模态参考与 10 张关键帧；上一代 **Kling 3.0** 仍可用。支持文生视频、图生视频、首尾帧、动作控制。 | [URL](https://kling.kuaishou.com/) | 免费/付费 |
 | PixVerse | 利用文本和照片创建令人惊叹的人工智能视频 |[URL](https://app.pixverse.ai/)|付费/试用|
