@@ -398,6 +398,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Skybox AI | 输入文字生成360度全景图片 | [URL](https://www.blockadelabs.com/)| 免费/ 付费|
 | Stitch | Google Labs 推出的 AI 驱动 UI 设计工具，主打“氛围设计（vibe design）”。支持通过文字提示、草图或语音生成高保真多屏原型、设计系统和前端代码，可导出到 Figma 或 Google AI Studio，并提供 MCP Server 与 SDK 供编码代理调用。 | [官网](https://stitch.withgoogle.com/) | 免费 |
 | Anatomy | Claude Code / Codex / OpenCode / Antigravity 的 Agent Skill，能把技术概念解释成可交互的等距 SVG 图解。它不画普通框图，而是先「发明」一个工作原理就是该概念的实物——比如把令牌桶限流器变成弹子锁、把 GPU 上下文共享变成龙门绘图仪——再用自研 kit 渲染为 SVG、SVG+WebGL 着色器或真 3D。输出可为独立 HTML、单张 SVG 或 React/Next.js 组件，并自带几何审计和无头 Chrome 校验。 | [GitHub](https://github.com/wheresryan22/anatomy) ![GitHub Repo stars](https://img.shields.io/github/stars/wheresryan22/anatomy?style=social) | 免费 |
+| Shopix AI | 专注电商上架的 AI 商品视觉工作台：上传商品实拍图即可生成白底主图、生活场景图、整套详情页长图与商品短视频，适配淘宝、京东、拼多多、抖音、Amazon、Shopify、Coupang 等平台规格。配套免登录纯浏览器免费工具箱（白底主图体检、详情页切片、批量裁图）与远程 MCP Server（`https://shopix-ai.company/api/mcp`）。只做电商商品图，不适合通用插画或二次元绘画。 | [大陆站](https://shopixai.cn) <br> [国际站](https://shopix-ai.company) <br> [MCP](https://github.com/oscar-47/shopix-ai-mcp) | 免费/付费 |
 
 ### AI 视频创作
 | 名称 | 说明 | 链接 | 费用 |
