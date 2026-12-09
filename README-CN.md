@@ -101,7 +101,6 @@ Zapply 提供：
 
 
 ### AI 助手与专有模型
-- [llms-txt-aeo-checker](https://github.com/ectoplasma44-beep/llms-txt-aeo-checker) - 一条命令审计网站对 AI 爬虫的可读性：robots.txt、8 个 AI 爬虫的策略、sitemap.xml、llms.txt 与 JSON-LD，带确定性 0-100 评分。Python 3.9+ 纯标准库，MIT。
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
 | ChatGPT | 🌟 OpenAI 的 AI 助手，当前最强模型：**GPT-6 Astra，用来处理复杂推理**；搭配 Sol、Terra 等模型兼顾日常任务的速度与成本。<br>**核心优势：**<br>1. **旗舰模型能力在第一梯队，图像生成模型行业最强。**<br>2. 持久记忆和用户画像——跨会话记住偏好、续聊最自然。<br>3. 通用能力最均衡，适合日常、编程和创意写作。<br>4. 相比 Claude，对特定区域用户的风控没那么严格。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1079)<br>[开通 ChatGPT 订阅经验](https://github.com/ikaijua/Awesome-AITools/discussions/1025) | 1. [URL](https://chatgpt.com)<br>2. [API](https://platform.openai.com/) | 免费/付费 |
@@ -328,6 +327,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Codex Security | OpenAI 开源的 CLI 与 TypeScript SDK（命令别名 `cs`），用于发现、验证并修复代码中的安全漏洞。可扫描整个仓库、指定路径或 Git 差异，深度扫描会并行启动多个发现 worker；发现之后会验证候选漏洞、生成补丁并复检既有修复。此外还能起草 SECURITY.md 策略、按自定义严重度标准对漏洞去重与评级（并依据 Git 历史推荐负责人）、导入 GitHub 代码扫描告警、导出 SARIF/JSON/CSV 或推送到 Linear。支持跨仓库、CI 与容器内的自动化扫描，整体定位是让扫描、验证、修复到跟踪形成完整闭环。免费；需要 OpenAI API Key 或登录。 | [GitHub](https://github.com/openai/codex-security) ![GitHub Repo stars](https://img.shields.io/github/stars/openai/codex-security?style=social) | 免费 |
 
 ### 通用 LLM 应用
+- [llms-txt-aeo-checker](https://github.com/ectoplasma44-beep/llms-txt-aeo-checker) - 一条命令审计网站对 AI 爬虫的可读性：robots.txt、8 个 AI 爬虫的策略、sitemap.xml、llms.txt 与 JSON-LD，带确定性 0-100 评分。Python 3.9+ 纯标准库，MIT。
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
 | Google AI Studio | Google 的 Gemini 模型网页开发工作台，支持 **Gemini 4 Argon** 等模型，可调试提示词与多模态输入，并创建 API Key 接入应用。模型访问、额度与 API 计费取决于所选模型和账号，工作台可使用不代表所有模型调用免费。[可用的国家和地区](https://ai.google.dev/gemini-api/docs/available-regions#available_regions) | [URL](https://aistudio.google.com/) | 免费/付费 |
