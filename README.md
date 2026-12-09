@@ -541,6 +541,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 |Umi-OCR|Comes with a highly efficient offline OCR engine. As long as the computer performance is sufficient, it can be faster than online OCR services.|[GitHub](https://github.com/hiroi-sora/Umi-OCR) ![GitHub Repo stars](https://img.shields.io/github/stars/hiroi-sora/Umi-OCR?style=social)|Free|
 |light-ocr|Fast, offline OCR for Node.js and C++ with bundled PP-OCRv6 models and cross-platform runtimes.|[GitHub](https://github.com/arcships/light-ocr) ![GitHub Repo stars](https://img.shields.io/github/stars/arcships/light-ocr?style=social)|Free|
 |allenai/olmocr|A toolkit for training language models to work with PDF documents in the wild. Online demo: https://olmocr.allenai.org/|[GitHub](https://github.com/allenai/olmocr) ![GitHub Repo stars](https://img.shields.io/github/stars/allenai/olmocr?style=social)|Free|
+| 500Toolbox OCR | Free browser OCR that extracts printed English text from JPG, PNG and WEBP images up to 20 MB on the user's device, with image enhancement, line-break control and editable output. No signup and nothing is uploaded; the first use downloads a cached OCR engine of about 7 MB. Part of 500Toolbox, a free collection of 500+ online tools. | [URL](https://www.500toolbox.com/tools/document/ocr-image-to-text) | Free |
 
 ### AI Detection
 | Name | Description | Links | Fees |
