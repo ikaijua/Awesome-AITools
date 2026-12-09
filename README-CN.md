@@ -101,6 +101,7 @@ Zapply 提供：
 
 
 ### AI 助手与专有模型
+- [llms-txt-aeo-checker](https://github.com/ectoplasma44-beep/llms-txt-aeo-checker) - 一条命令审计网站对 AI 爬虫的可读性：robots.txt、8 个 AI 爬虫的策略、sitemap.xml、llms.txt 与 JSON-LD，带确定性 0-100 评分。Python 3.9+ 纯标准库，MIT。
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
 | ChatGPT | 🌟 OpenAI 的 AI 助手，当前最强模型：**GPT-6 Astra，用来处理复杂推理**；搭配 Sol、Terra 等模型兼顾日常任务的速度与成本。<br>**核心优势：**<br>1. **旗舰模型能力在第一梯队，图像生成模型行业最强。**<br>2. 持久记忆和用户画像——跨会话记住偏好、续聊最自然。<br>3. 通用能力最均衡，适合日常、编程和创意写作。<br>4. 相比 Claude，对特定区域用户的风控没那么严格。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1079)<br>[开通 ChatGPT 订阅经验](https://github.com/ikaijua/Awesome-AITools/discussions/1025) | 1. [URL](https://chatgpt.com)<br>2. [API](https://platform.openai.com/) | 免费/付费 |
