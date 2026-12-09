@@ -528,6 +528,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Claude Video | Open-source tool that lets AI agents watch and summarize videos. Extracts frames, transcripts/captions from YouTube, TikTok, or local files and answers questions grounded in both visual and audio content. Works with Claude Code and 50+ agent hosts. | [GitHub](https://github.com/bradautomates/claude-video) ![GitHub Repo stars](https://img.shields.io/github/stars/bradautomates/claude-video?style=social) | Free |
 
 ### Academic research
+- [llms-txt-aeo-checker](https://github.com/ectoplasma44-beep/llms-txt-aeo-checker) - One-command audit of a site's AI-crawler readiness: robots.txt, explicit policy for 8 AI crawlers (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, Applebot-Extended, CCBot, Bytespider), sitemap.xml, llms.txt and JSON-LD, with a deterministic 0-100 score and blocking errors. Python 3.9+ stdlib only, MIT.
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
 | Lean 4 | An interactive theorem prover and functional programming language, serving as the core infrastructure for formal AI research and automated theorem proving (e.g., AlphaProof, DeepSeek-Prover). | [GitHub](https://github.com/leanprover/lean4) ![GitHub Repo stars](https://img.shields.io/github/stars/leanprover/lean4?style=social) | Free |
