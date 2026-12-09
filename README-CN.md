@@ -61,8 +61,8 @@ Zapply 提供：
 
 ## 全部分类
 - [AI 助手与专有模型](#ai-助手与专有模型)
-- [决策模型](#决策模型)
 - [开源大语言模型](#开源大语言模型)
+- [决策模型](#决策模型)
 - [大语言模型排行榜](#大语言模型排行榜)
 - [AI Agent](#ai-agent)
 - [编程 Agent](#编程-agent)
@@ -116,19 +116,6 @@ Zapply 提供：
 | Grok | SpaceXAI（原 xAI）的 AI 助手，当前最强模型：**Grok 4.7**（2026 年 9 月 21 日发布；主打编程与知识工作，500K 上下文，支持文本与图像输入）。**核心差异：** 实时 X 数据访问 —— 可直接调用 X 帖子作为信息源，实时新闻和事件跟踪能力强。 | 1. [URL](https://x.com/i/grok)<br>2. [API](https://console.x.ai/) | 免费/付费 |
 | Meta Muse | 🌱 Meta 的个人 AI 智能体，可代办差旅、购物、表单和邮件日历任务，在隔离虚拟机中执行，敏感操作需用户确认。**Muse Wonder** 计划优先向 Muse 订阅用户推出；开发者已可通过 Meta Model API、Muse Code 使用 Wonder，Wonder Full 则面向 Muse Code 订阅用户。服务按地区向成年人开放，提供免费和付费方案，具体可用范围以官网为准。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1010) | [URL](https://muse.ai/) | 免费/付费 |
 
-### 决策模型
-
-API 价格单位：美元/百万输入 token，输出免费。核对日期：2026-11-15；详细规则见定价链接。
-
-| 名称 | 说明 | 链接 | 费用 |
-| --- | --- | --- | --- |
-| Jev | TypeSafe AI 的决策模型，不生成文本，返回类型化答案与校准概率，适用于路由、分类和 Agent 检查。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/996) | [官网](https://typesafe.ai/) [价格说明](https://help.typesafe.ai/articles/5187202169-how-much-does-jev-cost) | 付费：$0.042 |
-| SemIf（原名 OpenJev） | MIT 许可的独立开源项目，与 Jev / TypeSafe 无关联。直接读取冻结开放模型的选项概率，无需生成文本或微调；支持 GPU、Apple Silicon、CPU 本地推理，也提供浏览器 WebGPU Demo。 | [GitHub](https://github.com/TheoLeeCJ/SemIf-OpenJev)<br>![GitHub Repo stars](https://img.shields.io/github/stars/TheoLeeCJ/SemIf-OpenJev?style=social)<br>[官网/Demo](https://openjev.com/) | 代码免费，算力自备 |
-| OpenAI Decisions API | 专用决策端点，返回是非条件概率、多选结果和标准评分，适用于路由、筛选及工作流检查，无需生成开放式文本。 | [API 文档及定价](https://developers.openai.com/api/docs/guides/decisions#pricing-and-availability) | 付费：$0.10（未缓存） |
-| Gemini Decisions API | Google 的多模态决策 API，返回是非、多选、标准评分及概率、置信度。可对同一份文本、图像、音频、视频或 PDF 同时评估多个问题，适用于 Agent 路由、规则检查及内容评分。 | [官方介绍及定价](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/) [API 文档](https://ai.google.dev/gemini-api/docs/decisions) | $0.10；有免费额度 |
-| Microsoft-Decision-1 | 微软的决策打分模型，不生成文本，直接返回固定选项的校准概率。通过 Microsoft Foundry 与 OpenRouter 提供分类、路由、优先级排序及验证能力。 | [Foundry](https://azure.microsoft.com/en-us/products/ai-foundry) [OpenRouter 及定价](https://openrouter.ai/microsoft/microsoft-decision-1) | OpenRouter：$0.042 |
-| Cloudflare Clef | Workers AI 上的决策模型族，返回类型化判断与选项概率。提供多模态评估及低延迟 Flash 版本，适合与 Cloudflare 托管工作流集成。 | [Workers AI](https://developers.cloudflare.com/workers-ai/models/clef/) [定价](https://developers.cloudflare.com/workers-ai/platform/pricing/) | $0.038–0.24（按型号）；有免费额度 |
-
 ### 开源大语言模型
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
@@ -141,6 +128,19 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Llama 4 | Meta 开源多模态模型系列——生态与部署支持最成熟的选择。MoE 版本从 Scout（1000 万 token 上下文）到 Maverick（400B 总参 / 17B 激活）；支持文本与图像输入。 |[GitHub](https://github.com/meta-llama/llama-models) ![GitHub Repo stars](https://img.shields.io/github/stars/meta-llama/llama-models?style=social)| 免费 |
 | Qwen3 / Qwen3.8 | 阿里云通义千问开源 LLM/VLM 系列——目前最完整的开源模型谱系，编码、多语言和智能体场景全面。Qwen3.8 新增稠密视觉语言模型（图像/视频输入）和低成本高吞吐的 **Qwen3.8-Flash-Next**。 | [GitHub](https://github.com/QwenLM/Qwen3) ![GitHub Repo stars](https://img.shields.io/github/stars/QwenLM/Qwen3?style=social) [Hugging Face](https://huggingface.co/Qwen/Qwen3.8-27B) | 免费 |
 | Phi-4 | 微软开源的小型语言模型（SLM）系列——以小体积、高效部署见长，覆盖端侧与云端场景。包含通用、推理、多模态和视觉版本（如 Phi-4-mini、Phi-4、Phi-4-multimodal、Phi-4-reasoning-vision）。 | [GitHub](https://github.com/microsoft/PhiCookBook) ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/PhiCookBook?style=social) | 免费 |
+
+### 决策模型
+
+API 价格单位：美元/百万输入 token，输出免费。核对日期：2026-11-15；详细规则见定价链接。
+
+| 名称 | 说明 | 链接 | 费用 |
+| --- | --- | --- | --- |
+| Jev | TypeSafe AI 的决策模型，不生成文本，返回类型化答案与校准概率，适用于路由、分类和 Agent 检查。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/996) | [官网](https://typesafe.ai/) [价格说明](https://help.typesafe.ai/articles/5187202169-how-much-does-jev-cost) | 付费：$0.042 |
+| SemIf（原名 OpenJev） | MIT 许可的独立开源项目，与 Jev / TypeSafe 无关联。直接读取冻结开放模型的选项概率，无需生成文本或微调；支持 GPU、Apple Silicon、CPU 本地推理，也提供浏览器 WebGPU Demo。 | [GitHub](https://github.com/TheoLeeCJ/SemIf-OpenJev)<br>![GitHub Repo stars](https://img.shields.io/github/stars/TheoLeeCJ/SemIf-OpenJev?style=social)<br>[官网/Demo](https://openjev.com/) | 代码免费，算力自备 |
+| OpenAI Decisions API | 专用决策端点，返回是非条件概率、多选结果和标准评分，适用于路由、筛选及工作流检查，无需生成开放式文本。 | [API 文档及定价](https://developers.openai.com/api/docs/guides/decisions#pricing-and-availability) | 付费：$0.10（未缓存） |
+| Gemini Decisions API | Google 的多模态决策 API，返回是非、多选、标准评分及概率、置信度。可对同一份文本、图像、音频、视频或 PDF 同时评估多个问题，适用于 Agent 路由、规则检查及内容评分。 | [官方介绍及定价](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/) [API 文档](https://ai.google.dev/gemini-api/docs/decisions) | $0.10；有免费额度 |
+| Microsoft-Decision-1 | 微软的决策打分模型，不生成文本，直接返回固定选项的校准概率。通过 Microsoft Foundry 与 OpenRouter 提供分类、路由、优先级排序及验证能力。 | [Foundry](https://azure.microsoft.com/en-us/products/ai-foundry) [OpenRouter 及定价](https://openrouter.ai/microsoft/microsoft-decision-1) | OpenRouter：$0.042 |
+| Cloudflare Clef | Workers AI 上的决策模型族，返回类型化判断与选项概率。提供多模态评估及低延迟 Flash 版本，适合与 Cloudflare 托管工作流集成。 | [Workers AI](https://developers.cloudflare.com/workers-ai/models/clef/) [定价](https://developers.cloudflare.com/workers-ai/platform/pricing/) | $0.038–0.24（按型号）；有免费额度 |
 
 ### 大语言模型排行榜
 | 名称 | 说明 | 链接 | 费用 |

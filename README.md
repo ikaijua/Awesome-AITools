@@ -70,8 +70,8 @@ Experience an advanced career journey with us! 🚀
 
 ## All Categories
   - [AI Assistants & Proprietary Models](#ai-assistants--proprietary-models)
-  - [Decision Models](#decision-models)
   - [Open Source LLMs](#open-source-llms)
+  - [Decision Models](#decision-models)
   - [LLM Leaderboard](#llm-leaderboard)
   - [AI Agent](#ai-agent)
   - [Coding Agents](#coding-agents)
@@ -122,19 +122,6 @@ Experience an advanced career journey with us! 🚀
 | Dola | ByteDance's AI assistant. Current flagship: **Doubao-Seed-2.1 Pro**. **Differentiation:** clean, intuitive UI with strong general capabilities — straightforward chat experience for everyday tasks. | 1. [URL](https://www.dola.com/)<br>2. [API](https://www.volcengine.com/product/ark) | Free |
 | Meta Muse | 🌱 Meta's personal AI agent for booking travel, shopping, forms, and email/calendar work. It runs tasks in an isolated VM and requests approval for sensitive actions. **Muse Wonder** is planned for subscriber-first rollout in Muse; Wonder is already available through the Meta Model API and Muse Code, while Wonder Full is offered to Muse Code subscribers. Regional rollout for adults, with free and paid plans; check the official site for current access.<br>[More Info](https://github.com/ikaijua/Awesome-AITools/discussions/1011) | [URL](https://muse.ai/) | Free/Paid |
 
-### Decision Models
-
-API prices in USD per million input tokens; output free. Checked 2026-11-15; see linked pricing for details.
-
-| Name | Description | Links | Fees |
-| --- | --- | --- | --- |
-| Jev | TypeSafe AI's decision model returns typed answers and calibrated probabilities instead of generating text. Suited to routing, classification, and agent checks. [More Info](https://github.com/ikaijua/Awesome-AITools/discussions/1012) | [URL](https://typesafe.ai/) [Pricing](https://help.typesafe.ai/articles/5187202169-how-much-does-jev-cost) | Paid: $0.042 |
-| SemIf (formerly OpenJev) | Independent MIT-licensed project, unaffiliated with Jev or TypeSafe. Reads typed option probabilities from frozen open models without generating text or requiring fine-tuning. Supports local inference on GPU, Apple Silicon, and CPU, plus a browser WebGPU demo. | [GitHub](https://github.com/TheoLeeCJ/SemIf-OpenJev)<br>![GitHub Repo stars](https://img.shields.io/github/stars/TheoLeeCJ/SemIf-OpenJev?style=social)<br>[Site/Demo](https://openjev.com/) | Free code; bring your own compute |
-| OpenAI Decisions API | Dedicated decision endpoint returning predicate probabilities, multiple-choice selections, and rubric scores. Useful for routing, filtering, and workflow checks without open-ended text generation. | [API Docs & Pricing](https://developers.openai.com/api/docs/guides/decisions#pricing-and-availability) | Paid: $0.10 (uncached) |
-| Gemini Decisions API | Google's multimodal decision API returns yes/no judgments, multiple-choice answers, and rubric scores with probabilities and confidence. Evaluates multiple questions against shared text, image, audio, video, or PDF input, suited to routing, policy checks, and content grading. | [Official overview & pricing](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/) [API Docs](https://ai.google.dev/gemini-api/docs/decisions) | $0.10; free tier available |
-| Microsoft-Decision-1 | Microsoft's decision-scoring model returns calibrated probabilities over fixed answer options instead of generating text. Supports classification, routing, prioritization, and verification through Microsoft Foundry and OpenRouter. | [Foundry](https://azure.microsoft.com/en-us/products/ai-foundry) [OpenRouter & Pricing](https://openrouter.ai/microsoft/microsoft-decision-1) | $0.042 on OpenRouter |
-| Cloudflare Clef | Workers AI decision-model family for typed judgments and option probabilities. Offers multimodal evaluation and a Flash variant for low-latency scoring, integrating with Cloudflare-hosted workflows. | [Workers AI](https://developers.cloudflare.com/workers-ai/models/clef/) [Pricing](https://developers.cloudflare.com/workers-ai/platform/pricing/) | $0.038–0.24 by model; free allowance available |
-
 ### Open Source LLMs
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
@@ -147,6 +134,19 @@ API prices in USD per million input tokens; output free. Checked 2026-11-15; see
 | Muse Spark Open | Meta's open-weight multimodal model for coding and long-running agent tasks, with a 1M-token context. Runs locally through supported inference engines, including MLX on two 512GB M5 Ultra Mac Studios; substantial memory is still required. Uses the **Muse Model License with limited commercial terms**, not MIT or Apache-2.0: some commercial API resale requires a separate agreement. Hosted APIs are available from partner providers. | [Hugging Face](https://huggingface.co/collections/meta-models/muse-spark-open)<br>[Official overview](https://research.meta.ai/blog/muse-spark-open) | Free weights / Paid API; license restrictions |
 | Llama 4 | Meta's open-weight multimodal model family — the safest choice for ecosystem and deployment support. MoE variants range from Scout (10M-token context) to Maverick (400B total / 17B active); supports text and image input. |[GitHub](https://github.com/meta-llama/llama-models) ![GitHub Repo stars](https://img.shields.io/github/stars/meta-llama/llama-models?style=social)| Free |
 | Phi-4 | Microsoft's open-weight small language model (SLM) family — efficient small models for on-device and cloud deployment. Includes general, reasoning, multimodal, and vision variants (e.g., Phi-4-mini, Phi-4, Phi-4-multimodal, Phi-4-reasoning-vision). | [GitHub](https://github.com/microsoft/PhiCookBook) ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/PhiCookBook?style=social) | Free |
+
+### Decision Models
+
+API prices in USD per million input tokens; output free. Checked 2026-11-15; see linked pricing for details.
+
+| Name | Description | Links | Fees |
+| --- | --- | --- | --- |
+| Jev | TypeSafe AI's decision model returns typed answers and calibrated probabilities instead of generating text. Suited to routing, classification, and agent checks. [More Info](https://github.com/ikaijua/Awesome-AITools/discussions/1012) | [URL](https://typesafe.ai/) [Pricing](https://help.typesafe.ai/articles/5187202169-how-much-does-jev-cost) | Paid: $0.042 |
+| SemIf (formerly OpenJev) | Independent MIT-licensed project, unaffiliated with Jev or TypeSafe. Reads typed option probabilities from frozen open models without generating text or requiring fine-tuning. Supports local inference on GPU, Apple Silicon, and CPU, plus a browser WebGPU demo. | [GitHub](https://github.com/TheoLeeCJ/SemIf-OpenJev)<br>![GitHub Repo stars](https://img.shields.io/github/stars/TheoLeeCJ/SemIf-OpenJev?style=social)<br>[Site/Demo](https://openjev.com/) | Free code; bring your own compute |
+| OpenAI Decisions API | Dedicated decision endpoint returning predicate probabilities, multiple-choice selections, and rubric scores. Useful for routing, filtering, and workflow checks without open-ended text generation. | [API Docs & Pricing](https://developers.openai.com/api/docs/guides/decisions#pricing-and-availability) | Paid: $0.10 (uncached) |
+| Gemini Decisions API | Google's multimodal decision API returns yes/no judgments, multiple-choice answers, and rubric scores with probabilities and confidence. Evaluates multiple questions against shared text, image, audio, video, or PDF input, suited to routing, policy checks, and content grading. | [Official overview & pricing](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/) [API Docs](https://ai.google.dev/gemini-api/docs/decisions) | $0.10; free tier available |
+| Microsoft-Decision-1 | Microsoft's decision-scoring model returns calibrated probabilities over fixed answer options instead of generating text. Supports classification, routing, prioritization, and verification through Microsoft Foundry and OpenRouter. | [Foundry](https://azure.microsoft.com/en-us/products/ai-foundry) [OpenRouter & Pricing](https://openrouter.ai/microsoft/microsoft-decision-1) | $0.042 on OpenRouter |
+| Cloudflare Clef | Workers AI decision-model family for typed judgments and option probabilities. Offers multimodal evaluation and a Flash variant for low-latency scoring, integrating with Cloudflare-hosted workflows. | [Workers AI](https://developers.cloudflare.com/workers-ai/models/clef/) [Pricing](https://developers.cloudflare.com/workers-ai/platform/pricing/) | $0.038–0.24 by model; free allowance available |
 
 ### LLM Leaderboard
 | Name | Description | Links | Fees |
