@@ -306,6 +306,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | last30days-skill | AI 智能体技能，可跨 Reddit、X、YouTube、Hacker News、Polymarket、GitHub、arXiv 和全网研究任意话题，并根据真实互动（点赞、转发、投注等）评分后合成带引用的总结。支持 Claude Code、Codex、Cursor、Gemini CLI 等 50+ Agent Skills 宿主。 | [GitHub](https://github.com/mvanhorn/last30days-skill) ![GitHub Repo stars](https://img.shields.io/github/stars/mvanhorn/last30days-skill?style=social) | 免费 |
 | BrowserAct Skills | 可复用的 AI 智能体技能与浏览器自动化工作流目录，覆盖研究、电商、社交/搜索提取、视频平台、地图和运营自动化等场景。 | [网站](https://skills.browseract.com/) | 免费 |
 | webcmd | 面向 AI 智能体的浏览器技能：学会一次网站的导航方式，即编译为确定性的站点专属 CLI 命令。通过 `webcmd skills add` 安装到 Claude Code、Codex 等宿主。 | [GitHub](https://github.com/agentrhq/webcmd) ![GitHub Repo stars](https://img.shields.io/github/stars/agentrhq/webcmd?style=social) | 免费 |
+| 字帖库（Zitieku Print） | 开源中英文练字 Agent Skill（v0.5.9，MIT-0，纯 Python 3 标准库零依赖）及免费免鉴权远程 MCP 服务（`https://www.zitieku.com/mcp`）。支持姓名、拼音田字格/米字格、累积笔顺认字卡、基础笔画、控笔、数字、古诗及英文四线三格/三线格/双线格/单横线等 24 种模板，一句话规划练法并在官网免费预览与 300 dpi A4 打印。 | 1. [GitHub](https://github.com/bryancat/zitieku-print) ![GitHub Repo stars](https://img.shields.io/github/stars/bryancat/zitieku-print?style=social)<br>2. [官网](https://www.zitieku.com/ai-zitie.html)<br>3. [MCP 文档](https://www.zitieku.com/developers/) | 免费 |
 
 ### AI 新闻与资讯
 | 名称 | 说明 | 链接 | 费用 |
