@@ -565,6 +565,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 |Umi-OCR|开源、免费的离线OCR软件。支持截屏/粘贴/批量导入图片，段落排版/排除水印，扫描/生成二维码。内置多国语言库。|[GitHub](https://github.com/hiroi-sora/Umi-OCR) ![GitHub Repo stars](https://img.shields.io/github/stars/hiroi-sora/Umi-OCR?style=social)|免费|
 |light-ocr|面向 Node.js 和 C++ 的快速离线 OCR，内置 PP-OCRv6 模型和跨平台运行时。|[GitHub](https://github.com/arcships/light-ocr) ![GitHub Repo stars](https://img.shields.io/github/stars/arcships/light-ocr?style=social)|免费|
 |allenai/olmocr|一个用于训练语言模型以处理实际PDF文档的工具包。Demo网址: https://olmocr.allenai.org/|[GitHub](https://github.com/allenai/olmocr) ![GitHub Repo stars](https://img.shields.io/github/stars/allenai/olmocr?style=social)|免费|
+| 500Toolbox OCR | 免费的浏览器 OCR 工具，可在用户设备上从最大 20 MB 的 JPG、PNG 和 WEBP 图片中提取印刷体英文文本，支持图片增强、换行控制和可编辑输出。无需注册，不上传文件；首次使用会下载约 7 MB 的 OCR 引擎并缓存。它是 500Toolbox 的一部分，该站提供 500+ 免费在线工具。 | [URL](https://www.500toolbox.com/tools/document/ocr-image-to-text) | 免费 |
 
 ### 视频内容总结
 | 名称 | 说明 | 链接 | 费用 |
