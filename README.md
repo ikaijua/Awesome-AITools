@@ -425,6 +425,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Google Colab | Google's hosted Jupyter notebook environment — the de facto standard free GPU runtime for ML/AI work: the free tier includes GPU (T4-class) and TPU access with zero setup, Google Drive/GitHub integration, and shareable notebooks. Free-tier limits: ~15–30 dynamic GPU hours/week, sessions up to ~12 hours, 90-minute idle timeout, no availability guarantee. Paid Pro/Pro+ tiers unlock stronger GPUs and longer sessions. The first choice for running, fine-tuning and demoing models when you don't own hardware. | [URL](https://colab.research.google.com/) | Free/Paid |
 | Kaggle | Google-owned ML competition and data platform: Kaggle Notebooks come with ~30 hours/week of free GPU quota, 200K+ public datasets, and a competition community that produced many of the field's classic benchmarks. The standard venue for learning applied ML and stress-testing models against real baselines. | [URL](https://www.kaggle.com/) | Free/Paid |
 |together.ai|The AI Acceleration Cloud. Train, fine-tune-and run inference on AI models blazing fast, at low cost, and at production scale.|[URL](https://www.together.ai/) |Free/Paid|
+| Cingsi API | Chinese API relay (辞思 API) for domestic Chinese models — DeepSeek, GLM, Kimi and MiniMax at 10% of official price, pay-as-you-go, OpenAI-compatible API, works with Cursor, Cherry Studio and ChatBox; supports image input. | [URL](https://api.cingsi.xyz) | Pay-as-you-go |
 
 ### GPU Programming
 | Name | Description | Links | Fees |
