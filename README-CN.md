@@ -306,6 +306,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | last30days-skill | AI 智能体技能，可跨 Reddit、X、YouTube、Hacker News、Polymarket、GitHub、arXiv 和全网研究任意话题，并根据真实互动（点赞、转发、投注等）评分后合成带引用的总结。支持 Claude Code、Codex、Cursor、Gemini CLI 等 50+ Agent Skills 宿主。 | [GitHub](https://github.com/mvanhorn/last30days-skill) ![GitHub Repo stars](https://img.shields.io/github/stars/mvanhorn/last30days-skill?style=social) | 免费 |
 | BrowserAct Skills | 可复用的 AI 智能体技能与浏览器自动化工作流目录，覆盖研究、电商、社交/搜索提取、视频平台、地图和运营自动化等场景。 | [网站](https://skills.browseract.com/) | 免费 |
 | webcmd | 面向 AI 智能体的浏览器技能：学会一次网站的导航方式，即编译为确定性的站点专属 CLI 命令。通过 `webcmd skills add` 安装到 Claude Code、Codex 等宿主。 | [GitHub](https://github.com/agentrhq/webcmd) ![GitHub Repo stars](https://img.shields.io/github/stars/agentrhq/webcmd?style=social) | 免费 |
+| A7s Analytics | 专为 AI Agent 时代打造的网站与 AI 流量分析官方 MIT 开源技能与插件（`npx skills add A7s-AI/a7s`），配套 41 工具远程 Streamable HTTP MCP 服务（`https://a7s.ai/mcp`，官方 MCP Registry `ai.a7s/a7s`）。支持让编程 Agent 自动安装 `< 2 KB` 埋点、从 GA4 / Plausible / Umami / Fathom / Matomo / 百度统计执行两阶段安全迁移与一键历史导入，并直接结合代码库审计真人访客、AI 爬虫、GSC SEO 机会雷达、Cloudflare `4xx`/`5xx` 边缘错误与支付收入归因；提供全中文文档与免登录实时演示站。 | [网站](https://a7s.ai) [GitHub](https://github.com/A7s-AI/a7s) ![GitHub Repo stars](https://img.shields.io/github/stars/A7s-AI/a7s?style=social) | 免费/付费 |
 
 ### AI 新闻与资讯
 | 名称 | 说明 | 链接 | 费用 |
