@@ -538,6 +538,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Grok Voice 3.0 | xAI 的实时语音到语音模型，面向语音智能体与客服通话。支持多语言对话、自然轮次切换、打断处理和工具驱动的任务流程，官方称首段音频延迟低于 1 秒。可通过 Voice Agent API 使用，`grok-voice-latest` 指向当前版本；按 **0.08 美元／分钟**计费，具体效果与单任务费用取决于工作负载。 | [官方介绍](https://x.ai/news/grok-voice-3)<br>[API 文档](https://docs.x.ai/developers/model-capabilities/audio/voice) | 付费 |
 |vocalremover|分离人声和伴奏|[URL](https://vocalremover.org/)|免费/付费|
 |lala.ai|从任何音频和视频中提取人声、伴奏和各种乐器|[URL](https://www.lalal.ai/)|免费/付费|
+| YTVT | 面向 Chrome 与 Edge 的实时语音同声传译（配音）与同步双语字幕扩展，支持任意非 DRM 网页标签页（YouTube、直播、在线课程、网页播客）。基于 MV3 `tabCapture` 与双隔离 WebAudio 上下文（16 kHz 采集 / 24 kHz 译音回放），无需静音原 `<video>` 也无需 `<all_urls>` 全站权限；接入 4 个云端实时语音翻译引擎（Qwen 3.8、Soniox Realtime、Gemini Live Translate、GPT-Realtime-Translate），并附带免费 20 语种本地网页文本翻译。局限：仅支持桌面端 Chrome 116+ / Edge 117+，不支持 DRM 加密视频流（如 Netflix / Disney+）。 | [官网](https://ytvt.app)<br>[Chrome 商店](https://chromewebstore.google.com/detail/ytvt-real-time-audio-vide/dnfbcednhljbicgidnbbgmdilhaepbfj)<br>[Edge 商店](https://microsoftedge.microsoft.com/addons/detail/hbncjbkfaicplhbboofodbcgakdoficg) | 免费/付费 |
 
 ### AI 生成音乐与音效
 | 名称 | 说明 | 链接 | 费用 |
