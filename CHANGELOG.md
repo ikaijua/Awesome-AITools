@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added Voicefinder to Text to Speech (TTS): TTS studio, API and remote MCP server with its own Voyager 1 model, 55+ languages, AI watermark and C2PA (both EN/CN)
 - Added Strata to LLM Inference & Deployment: local MoE inference engine with desktop app and coding-tool integration
 - Updated the Wan video model entry to include HappyWan.
 - Updated the MiniMax assistant to M4 and ElevenLabs voice models to Eleven v4.
