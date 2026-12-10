@@ -14,6 +14,7 @@ All notable changes to the Awesome AI Tools list will be documented in this file
 - Removed lm-sys/FastChat from LLM training platform: no releases since February 2024
 - Removed ChatTTS from Text to Speech (TTS): unmaintained, superseded by IndexTTS
 - Removed Seamless from Speech Processing & Translation: official development stopped in November 2024
+- Added AI News MCP to AI News & Information: zero-auth remote MCP endpoint for real-time bilingual AI news, hot-topic clusters, and daily/weekly/monthly reports (both EN/CN)
 - Added TestMu AI Test Manager to Code Review & Development Utilities
 - Removed dbForge AI Assistant from Code Review & Development Utilities
 
