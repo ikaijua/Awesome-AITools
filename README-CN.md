@@ -444,6 +444,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
 |System Prompts and Models of AI Tools|目前最全面的主流 AI 工具（Cursor, Claude Code, Windsurf, Trae, v0 等）系统提示词、工具定义和模型配置集合。是研究提示词工程（Prompt Engineering）和 AI Agent 架构设计的终极参考。|[GitHub](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) ![GitHub Repo stars](https://img.shields.io/github/stars/x1xhlol/system-prompts-and-models-of-ai-tools?style=social)|免费|
+|Vibe Gaming Handbook|开源的 3D 网页游戏六阶段提示词包与工作流指南，面向 Claude Code、Codex、Cursor 等编程 Agent 结合 AI 3D 资产从空目录构建 Three.js 可玩游戏，附带三个完整源码与在线可玩示例。|[GitHub](https://github.com/TripoGrowthLab/vibe-gaming-interactive-playbook) ![GitHub Repo stars](https://img.shields.io/github/stars/TripoGrowthLab/vibe-gaming-interactive-playbook?style=social) [URL](https://www.tripo3d.ai/tutorials/vibe-gaming)|免费|
 
 ### 大语言模型训练与评估平台
 | 名称 | 说明 | 链接 | 费用 |

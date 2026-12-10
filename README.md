@@ -436,6 +436,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
 |System Prompts and Models of AI Tools|The most comprehensive collection of system prompts, tool definitions, and model configurations for mainstream AI tools (Cursor, Claude Code, Windsurf, Trae, v0, etc.). Essential for studying Prompt Engineering and AI Agent architectures.|[GitHub](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) ![GitHub Repo stars](https://img.shields.io/github/stars/x1xhlol/system-prompts-and-models-of-ai-tools?style=social)|Free|
+|Vibe Gaming Handbook|Open-source six-stage prompt pack and workflow for building playable browser 3D games (Three.js) from an empty folder with coding agents (Claude Code, Codex, Cursor) and AI 3D assets, backed by three playable example games with full source code.|[GitHub](https://github.com/TripoGrowthLab/vibe-gaming-interactive-playbook) ![GitHub Repo stars](https://img.shields.io/github/stars/TripoGrowthLab/vibe-gaming-interactive-playbook?style=social) [URL](https://www.tripo3d.ai/tutorials/vibe-gaming)|Free|
 
 ### LLM training platform
 | Name | Description | Links | Fees |
