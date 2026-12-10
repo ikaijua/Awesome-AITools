@@ -515,6 +515,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 |QwenAudio/CosyVoice|阿里开源的TTS模型|[GitHub](https://github.com/QwenAudio/CosyVoice) ![GitHub Repo stars](https://img.shields.io/github/stars/QwenAudio/CosyVoice?style=social)|免费|
 | fish-speech | 输入 10 到 30 秒声音样本即可生成高质量 TTS 输出。已归入 Fish Audio 品牌线：开源主线 Fish Audio S2 / S2-Pro，云端 API 旗舰 S2.1 Pro（83 语种）；旧 Fish Speech 1.5 已停止演进。 | [GitHub](https://github.com/fishaudio/fish-speech) ![GitHub Repo stars](https://img.shields.io/github/stars/fishaudio/fish-speech?style=social) | 免费 |
 | open-mmlab/Amphion | 开源音频、音乐和语音生成工具包， 在线使用：https://huggingface.co/amphion<br> 文章介绍：机器之心：[霉霉演唱《稻香》，国内团队的Amphion音频生成火了](https://mp.weixin.qq.com/s/2oR7tu-ltnXnZqNCi-unlA) | [GitHub](https://github.com/open-mmlab/Amphion) ![GitHub Repo stars](https://img.shields.io/github/stars/open-mmlab/Amphion?style=social) | 免费 |
+| Voicefinder | 西班牙团队的语音合成工作室与 API，使用自研模型 **Voyager 1**：800+ 逼真音色、55+ 种语言，含西班牙各地口音及加泰罗尼亚语、加利西亚语、巴斯克语母语音色。可用情感标签或方括号内的自由文字像导演一样指导朗读，支持多角色脚本、音效与背景音乐、视频配音，声音克隆须经本人同意。输出 48 kHz，所有音频带 AI 水印（AudioSeal）与 C2PA 凭证。提供 REST API、OpenAPI 文档及远程 MCP 服务（可在 ChatGPT、Claude 等助手中使用）。免费版仅限个人非商业用途。 | [URL](https://voicefinder.io/) [API](https://voicefinder.io/en/developers/docs) [MCP](https://voicefinder.io/en/mcp) | 免费/付费 |
 
 ### 声音克隆与变声
 
