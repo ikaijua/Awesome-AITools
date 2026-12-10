@@ -393,7 +393,8 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | firefly |Adobe 的AI图片处理网站|[URL](https://firefly.adobe.com/)|免费/付费|
 | Topaz Photo AI | 面向摄影师的AI图像增强套件，集成图像放大、降噪、锐化、人脸修复等功能，本地桌面端运行 |[URL](https://www.topazlabs.com/topaz-photo-ai)|付费/试用|
 | Nero AI | AI图片放大、修复划痕、AI图片上色、AI图片去噪、AI一键抠图换背景、AI神奇擦除笔、AI写真；[介绍](https://github.com/ikaijua/Awesome-AITools/issues/100)。API文档：https://ai.nero.com/ai-api/docs/|[URL]( https://ai.nero.com/)|免费/付费|
-| goodbye.bg | 在浏览器里运行的开源抠图工具：用 WebGPU 或 WebAssembly 运行 BiRefNet 和 ISNet，照片在本机处理，不上传服务器。输出高分辨率透明 PNG，一次最多 100 张并打包下载，支持 HEIC、相机 RAW 和动图 GIF；无需账号，无水印。没有 API，不能换背景。remove.bg 已于 2026 年 12 月 1 日关闭（网站现跳转到 Canva），可作替代。 | [URL](https://goodbye.bg/) <br> [GitHub](https://github.com/kevinebaugh/goodbye.bg) ![GitHub Repo stars](https://img.shields.io/github/stars/kevinebaugh/goodbye.bg?style=social) | 免费 |
+| goodbye.bg | 在浏览器里运行的开源抠图工具：用 WebGPU 或 WebAssembly 运行 BiRefNet 和 ISNet，照片在本机处理，不上传服务器。输出高分辨率透明 PNG，一次最多 100 张并打包下载，支持 HEIC、相机 RAW 和动
+| FreeAIGenerator.ai | 浏览器内运行的免费 AI 生图工具，无需注册：文生图，图生图上传上限 10 MiB，另外可在本机裁剪 MP4，视频不上传服务器。免费额度是每个浏览器每 30 天 1 张；邮箱验证后可领 30 点试用额度，7 天有效，不自动续费。 | [URL](https://freeaigenerator.ai/ai-image-generator/) | 免费/付费 |图 GIF；无需账号，无水印。没有 API，不能换背景。remove.bg 已于 2026 年 12 月 1 日关闭（网站现跳转到 Canva），可作替代。 | [URL](https://goodbye.bg/) <br> [GitHub](https://github.com/kevinebaugh/goodbye.bg) ![GitHub Repo stars](https://img.shields.io/github/stars/kevinebaugh/goodbye.bg?style=social) | 免费 |
 | clipdrop | clipdrop（2024 年 2 月起归 Jasper 所有，原 Stability AI 旗下）的图像处理网站，基于 Stability AI 的图像模型（官方未公开具体版本），包含文生图、AI 扩图、图生图、去除背景等功能。 | [URL](https://clipdrop.co/) | 免费/付费 |
 | Skybox AI | 输入文字生成360度全景图片 | [URL](https://www.blockadelabs.com/)| 免费/ 付费|
 | Stitch | Google Labs 推出的 AI 驱动 UI 设计工具，主打“氛围设计（vibe design）”。支持通过文字提示、草图或语音生成高保真多屏原型、设计系统和前端代码，可导出到 Figma 或 Google AI Studio，并提供 MCP Server 与 SDK 供编码代理调用。 | [官网](https://stitch.withgoogle.com/) | 免费 |
