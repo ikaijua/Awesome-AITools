@@ -3,7 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
-- Added A7s Analytics to Agent Skills: MIT-licensed Agent Skill, cross-client plugin, and 41-tool remote MCP for web/AI traffic, GSC SEO radars, Cloudflare edge errors, and revenue attribution (both EN/CN)
+- Added A7s Analytics to Agent Skills.
 - Added Strata to LLM Inference & Deployment: local MoE inference engine with desktop app and coding-tool integration
 - Updated the Wan video model entry to include HappyWan.
 - Updated the MiniMax assistant to M4 and ElevenLabs voice models to Eleven v4.
