@@ -489,6 +489,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Azure Text to speech| Microsoft's cloud text-to-speech service (now Azure Speech in Foundry Tools, part of Azure AI Foundry)| [URL](https://speech.microsoft.com/portal/voicegallery) |Paid / 500,000 characters per month free|
 | Hailuo AI Text to Speech | Offer over 300 voices in 17 languages and multiple accents, covering a wide range of styles and age groups to provide the voice effects you need.|[URL](https://www.hailuo.ai/audio)|Limited-time Free|
 | elevenlabs | Multilingual text-to-speech service. Its flagship **Eleven v4** supports expressive speech and multi-speaker dialogue. | [URL](https://elevenlabs.io/) | Free/Paid |
+| Qwen3 TTS | Browser-based low-latency multilingual AI text-to-speech studio powered by Qwen3-TTS (97ms streaming latency, multi-language and dialect synthesis). | [URL](https://qwen3tts.com/) | Free/Paid |
 
 ### Voice Cloning & Conversion
 
