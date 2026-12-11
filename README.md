@@ -536,6 +536,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Lean 4 | An interactive theorem prover and functional programming language, serving as the core infrastructure for formal AI research and automated theorem proving (e.g., AlphaProof, DeepSeek-Prover). | [GitHub](https://github.com/leanprover/lean4) ![GitHub Repo stars](https://img.shields.io/github/stars/leanprover/lean4?style=social) | Free |
 | AMiner | AI-powered academic research and tech intelligence platform providing paper search, patent search, literature tracking, and scholar profiling | [URL](https://www.aminer.cn/)| Free |
 | alphaxiv | An open academic discussion community based on the arXiv platform that allows users to comment line-by-line, ask questions, and interact in real-time by replacing the paper's linking domain (arxiv.org for alphaxiv.org) directly on the paper's page. And provides AI features such as Ask AI and AI-generated article blogs | [URL](https://www.alphaxiv.org/)| Free |
+| DataLumio | AI data analyst for researchers and students that covers both halves of a study in one browser tool: plain-English requests run descriptive statistics, ANOVA, chi-square and regression on CSV/Excel data, and interview transcripts or open-ended survey answers are coded into themes with supporting quotes and sentiment. Results come with charts and export to PDF or Excel. It is a hosted web app, not open source. | [URL](https://datalumio.co/) | Free/Paid |
 
 
 ### OCR
