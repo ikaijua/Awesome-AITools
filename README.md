@@ -527,6 +527,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
 | Claude Video | Open-source tool that lets AI agents watch and summarize videos. Extracts frames, transcripts/captions from YouTube, TikTok, or local files and answers questions grounded in both visual and audio content. Works with Claude Code and 50+ agent hosts. | [GitHub](https://github.com/bradautomates/claude-video) ![GitHub Repo stars](https://img.shields.io/github/stars/bradautomates/claude-video?style=social) | Free |
+| CleanTranscript | Free, zero-login YouTube transcript generator & AI study workspace. Strips timestamps to save 11%–14% LLM tokens, exports browser-locally to TXT, Obsidian YAML Markdown, SRT, WebVTT, CSV, Word, and PDF, and ships official zero-tracking Chrome/Edge extensions plus a stateless Remote MCP server (`https://cleantranscript.com/mcp`) and MIT CLI. | [Website](https://cleantranscript.com/) <br> [GitHub](https://github.com/zhaolinnan12/youtube-transcript-toolkit) ![GitHub Repo stars](https://img.shields.io/github/stars/zhaolinnan12/youtube-transcript-toolkit?style=social) | Free |
 
 ### Academic research
 | Name | Description | Links | Fees |
