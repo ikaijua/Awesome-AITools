@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added Panes to Browser & Computer Automation: persistent Windows 11 VMs with native Microsoft Office, desktop UI automation, live browser takeover, and remote Streamable HTTP MCP (both EN/CN)
 - Added Strata to LLM Inference & Deployment: local MoE inference engine with desktop app and coding-tool integration
 - Updated the Wan video model entry to include HappyWan.
 - Updated the MiniMax assistant to M4 and ElevenLabs voice models to Eleven v4.
