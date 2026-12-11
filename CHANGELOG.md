@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added EU B2B Compliance MCP to Office Collaboration CLI / MCP: hosted Streamable HTTP MCP server for Factur-X PDF/A-3, live OpenPeppol, EU VAT/VIES, and SEPA XML
 - Added AutoDL to AI Infrastructure Platform: hourly GPU compute rental with pre-built ML images
 - Added Featherless.ai to AI Infrastructure Platform: serverless open-model inference via an OpenAI-compatible API
 - Added Strata to LLM Inference & Deployment: local MoE inference engine with desktop app and coding-tool integration
