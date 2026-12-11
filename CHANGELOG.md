@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added CalcTokens (llm-api-pricing-2027) to Code Review & Development Utilities: open 2026–2027 LLM API pricing dataset, Python CLI spend guard, and client-side GPU/VRAM calculator (both EN/CN)
 - Added AutoDL to AI Infrastructure Platform: hourly GPU compute rental with pre-built ML images
 - Added Featherless.ai to AI Infrastructure Platform: serverless open-model inference via an OpenAI-compatible API
 - Added Strata to LLM Inference & Deployment: local MoE inference engine with desktop app and coding-tool integration
