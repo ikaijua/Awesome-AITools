@@ -440,6 +440,7 @@ This repo collects awesome AI tools. Welcome everyone to recommend more awesome 
 |AI Detect Lab|Professional AI image and Deepfake detection tool optimized for Midjourney v7 and Flux, offering high-precision identification services.|[URL](https://www.aidetectlab.com/)|Free|
 
 ### Humanoid Robots
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
 |Figure 03|Figure AI's third-generation humanoid robot, powered by the in-house Helix vision-language-action model. The company raised over $1B in Series C funding in 2025 at a $39B valuation; F.03 is ramping into mass production and deployed at BMW factories.|[URL](https://www.figure.ai/)|
