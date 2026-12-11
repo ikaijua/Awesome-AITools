@@ -527,6 +527,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
 | Claude Video | Open-source tool that lets AI agents watch and summarize videos. Extracts frames, transcripts/captions from YouTube, TikTok, or local files and answers questions grounded in both visual and audio content. Works with Claude Code and 50+ agent hosts. | [GitHub](https://github.com/bradautomates/claude-video) ![GitHub Repo stars](https://img.shields.io/github/stars/bradautomates/claude-video?style=social) | Free |
+| Cutline Drops | Free browser-based 1080p 9:16 viral clip remixer (auto dead-air cutting, viral moment detection, SRT/VTT captions, zero upload or watermark), live TikTok/Reels/Shorts view verifier, and remote MCP + Base x402 API for social clip audits. | [Website](https://cutlinedrops.com) / [GitHub](https://github.com/Robocular/cutline-mcp) | Free (Browser Remixer & MCP) / $99/mo Agency Pro |
 
 ### Academic research
 | Name | Description | Links | Fees |
