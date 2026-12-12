@@ -544,6 +544,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 |Umi-OCR|Comes with a highly efficient offline OCR engine. As long as the computer performance is sufficient, it can be faster than online OCR services.|[GitHub](https://github.com/hiroi-sora/Umi-OCR) ![GitHub Repo stars](https://img.shields.io/github/stars/hiroi-sora/Umi-OCR?style=social)|Free|
 |light-ocr|Fast, offline OCR for Node.js and C++ with bundled PP-OCRv6 models and cross-platform runtimes.|[GitHub](https://github.com/arcships/light-ocr) ![GitHub Repo stars](https://img.shields.io/github/stars/arcships/light-ocr?style=social)|Free|
 |allenai/olmocr|A toolkit for training language models to work with PDF documents in the wild. Online demo: https://olmocr.allenai.org/|[GitHub](https://github.com/allenai/olmocr) ![GitHub Repo stars](https://img.shields.io/github/stars/allenai/olmocr?style=social)|Free|
+| Encria | Handwriting to text app for iPhone and iPad. Converts photographed notebook pages, meeting notes, journals, letters and tables (including cursive) into editable text, underlines uncertain words under the original photo for fast checking, and remembers your corrections across future pages. No account needed; library stays on device. | [Website](https://encria.app)<br>[App Store](https://apps.apple.com/app/encria/id6796822973) | Freemium |
 
 ### AI Detection
 | Name | Description | Links | Fees |
