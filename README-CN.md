@@ -574,6 +574,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | --- | --- | --- | --- |
 | BibiGPT | 音视频内容 AI 一键总结：哔哩哔哩、YouTube、网页、播客、会议、本地文件等。注意：产品主体已转为商业 SaaS（bibigpt.co，订阅制），开源仓库仅保留 v1 历史代码| [GitHub](https://github.com/JimmyLv/BibiGPT-v1) ![GitHub Repo stars](https://img.shields.io/github/stars/JimmyLv/BibiGPT-v1?style=social)|免费试用/付费|
 | Claude Video | 开源工具，让 AI 智能体能够"观看"并总结视频：从 YouTube、TikTok 或本地文件中提取关键帧、字幕/转录文本，并基于画面和音频内容回答问题。支持 Claude Code 及 50+ 智能体宿主。 | [GitHub](https://github.com/bradautomates/claude-video) ![GitHub Repo stars](https://img.shields.io/github/stars/bradautomates/claude-video?style=social) | 免费 |
+| VideoNote | 在线音视频转结构化笔记工具：支持 YouTube、B站、TikTok、X、Instagram、Facebook 及本地 MP4/MOV 视频，一键生成带时间戳的章节笔记、完整逐字稿与交互式思维导图（每月 30 分钟免费额度，免绑卡），支持中英双语输出、Markdown/Notion 导出及分享长图卡片。 | [URL](https://vidtonote.com/) | 免费试用/付费 |
 
 ### AI 检测器
 | 名称 | 说明 | 链接 | 费用 |

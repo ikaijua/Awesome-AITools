@@ -529,6 +529,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
 | Claude Video | Open-source tool that lets AI agents watch and summarize videos. Extracts frames, transcripts/captions from YouTube, TikTok, or local files and answers questions grounded in both visual and audio content. Works with Claude Code and 50+ agent hosts. | [GitHub](https://github.com/bradautomates/claude-video) ![GitHub Repo stars](https://img.shields.io/github/stars/bradautomates/claude-video?style=social) | Free |
+| VideoNote | Web app that turns YouTube, Bilibili, TikTok, X, Instagram, Facebook, and local MP4/MOV videos into structured timestamped notes, chapter outlines, interactive mind maps, and full transcripts (30 free mins/mo, no card required). Supports bilingual EN/ZH output, Markdown/Notion export, and shareable note cards. | [URL](https://vidtonote.com/) | Free/Paid |
 
 ### Academic research
 | Name | Description | Links | Fees |
