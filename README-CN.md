@@ -306,7 +306,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | last30days-skill | AI 智能体技能，可跨 Reddit、X、YouTube、Hacker News、Polymarket、GitHub、arXiv 和全网研究任意话题，并根据真实互动（点赞、转发、投注等）评分后合成带引用的总结。支持 Claude Code、Codex、Cursor、Gemini CLI 等 50+ Agent Skills 宿主。 | [GitHub](https://github.com/mvanhorn/last30days-skill) ![GitHub Repo stars](https://img.shields.io/github/stars/mvanhorn/last30days-skill?style=social) | 免费 |
 | BrowserAct Skills | 可复用的 AI 智能体技能与浏览器自动化工作流目录，覆盖研究、电商、社交/搜索提取、视频平台、地图和运营自动化等场景。 | [网站](https://skills.browseract.com/) | 免费 |
 | webcmd | 面向 AI 智能体的浏览器技能：学会一次网站的导航方式，即编译为确定性的站点专属 CLI 命令。通过 `webcmd skills add` 安装到 Claude Code、Codex 等宿主。 | [GitHub](https://github.com/agentrhq/webcmd) ![GitHub Repo stars](https://img.shields.io/github/stars/agentrhq/webcmd?style=social) | 免费 |
-| A7s Analytics | 专为 AI Agent 时代打造的网站与 AI 流量分析官方 MIT 开源技能与插件（`npx skills add A7s-AI/a7s`），配套 41 工具远程 Streamable HTTP MCP 服务（`https://a7s.ai/mcp`，官方 MCP Registry `ai.a7s/a7s`）。支持让编程 Agent 自动安装 `< 2 KB` 埋点、从 GA4 / Plausible / Umami / Fathom / Matomo / 百度统计执行两阶段安全迁移与一键历史导入，并直接结合代码库审计真人访客、AI 爬虫、GSC SEO 机会雷达、Cloudflare `4xx`/`5xx` 边缘错误与支付收入归因；提供全中文文档与免登录实时演示站。 | [网站](https://a7s.ai) [GitHub](https://github.com/A7s-AI/a7s) ![GitHub Repo stars](https://img.shields.io/github/stars/A7s-AI/a7s?style=social) | 免费/付费 |
+| A7s Analytics | MIT 开源的智能体技能，用于盘点网站已有的分析 SDK 和事件，并规划到 A7s 的两阶段迁移。编程智能体可通过 A7s MCP 服务对比双轨采集期间的实时流量，再移除旧埋点。 | [网站](https://a7s.ai) [GitHub](https://github.com/A7s-AI/a7s) ![GitHub Repo stars](https://img.shields.io/github/stars/A7s-AI/a7s?style=social) | 免费/付费 |
 
 ### AI 新闻与资讯
 | 名称 | 说明 | 链接 | 费用 |
@@ -433,7 +433,9 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Hugging Face | 🌟 领先的开源 AI 平台与社区。托管 300 万+ 模型、50 万+ 数据集和 100 万+ Spaces 演示（2026 年 9 月英伟达收购公告口径）；通过 Hub、Transformers、Diffusers、Accelerate 等生态支持模型发现、推理、微调和部署。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1109) | [官网](https://huggingface.co/) [GitHub](https://github.com/huggingface) ![GitHub Repo stars](https://img.shields.io/github/stars/huggingface/transformers?style=social) | 免费/付费 |
 | Google Colab | Google 的托管 Jupyter 笔记本环境——AI/ML 领域事实标准的免费 GPU 运行时：免费档即可使用 GPU（T4 级）与 TPU，零配置、Google Drive/GitHub 集成、Notebook 可直接分享。免费档限制：每周约 15–30 GPU 小时动态额度（不保证可用）、单次会话最长约 12 小时、闲置 90 分钟断开；付费 Pro/Pro+ 解锁更强 GPU 与更长会话。没有本地硬件时运行、微调和演示模型的首选。 | [URL](https://colab.research.google.com/) | 免费/付费 |
 | Kaggle | Google 旗下的机器学习竞赛与数据平台：Notebooks 每周约 30 小时免费 GPU 配额，20 万+公开数据集，以及孕育了众多经典基准的竞赛社区。学习应用机器学习、用真实基线检验模型的标准场所。 | [URL](https://www.kaggle.com/) | 免费/付费 |
+| AutoDL | 国内 GPU 算力租赁云：按小时租 NVIDIA 或国产加速卡，预置 PyTorch、CUDA、LLaMA-Factory、ComfyUI 等镜像，支持网页 JupyterLab、SSH 与远程 IDE，数据集可跨实例挂载。适合学生、个人开发者和小团队低成本做训练、微调或 AIGC 出图，学生认证可享会员折扣；站点与计费面向国内。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1997) | [官网](https://www.autodl.com/) | 付费（按量） |
 | Together AI | 专为生成式 AI 设计的云平台，聚焦开源生成式模型的推理、微调与 GPU 集群部署，比传统云更灵活、可定制；支持 LLaMA、Falcon、FLUX1 等开源模型，可直接调用或上传数据微调。 文章介绍:<br> [Together AI是一个生成式AI服务平台](https://mp.weixin.qq.com/s/qyFPqlotBayTDHaZSmSogw) | [URL](https://www.together.ai/) | 免费/付费 |
+| Featherless.ai | 开源模型无服务器推理平台：一个 OpenAI 兼容 API Key 即可调用 5 万+ 开源模型，无需备卡或下载权重，热门模型无冷启动、上下文最高 256K。提供包月私密聊天档和面向应用 / Agent 的按量预付费档；自述为 Hugging Face 官方推理服务商。无免费档。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1999) | [官网](https://featherless.ai/) | 付费（订阅或预付费） |
 
 ### GPU 编程
 | 名称 | 说明 | 链接 | 费用 |
