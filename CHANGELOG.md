@@ -5,6 +5,7 @@ All notable changes to the Awesome AI Tools list will be documented in this file
 ## December 2026
 - Added AutoDL to AI Infrastructure Platform: hourly GPU compute rental with pre-built ML images
 - Added Featherless.ai to AI Infrastructure Platform: serverless open-model inference via an OpenAI-compatible API
+- Added A7s Analytics to Agent Skills.
 - Added Strata to LLM Inference & Deployment: local MoE inference engine with desktop app and coding-tool integration
 - Updated the Wan video model entry to include HappyWan.
 - Updated the MiniMax assistant to M4 and ElevenLabs voice models to Eleven v4.
