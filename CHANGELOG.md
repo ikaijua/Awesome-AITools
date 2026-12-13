@@ -3,7 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
-- Added Holosol to AI Infrastructure Platform: zero-signup 14-chain x402 v2 SuperRPC gateway with MCP and A2A discovery (both EN/CN)
+- Added Holosol to AI Infrastructure Platform
 - Added AutoDL to AI Infrastructure Platform: hourly GPU compute rental with pre-built ML images
 - Added Featherless.ai to AI Infrastructure Platform: serverless open-model inference via an OpenAI-compatible API
 - Added Strata to LLM Inference & Deployment: local MoE inference engine with desktop app and coding-tool integration
