@@ -183,6 +183,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 |potpie-ai/potpie|几分钟内为代码库构建开源 AI 智能体。内置 Q&A、测试、调试和系统设计等预构建智能体，也可创建自定义智能体。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1462) |[URL](https://potpie.ai) , [GitHub](https://github.com/potpie-ai/potpie) ![GitHub Repo stars](https://img.shields.io/github/stars/potpie-ai/potpie?style=social)|免费试用|
 | MiniMax Agent|Minimax的 Agent 助手 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1474) |[URL](https://agent.minimaxi.com/)|免费/付费|
 |CLI-Anything|香港大学开发的开源框架，让所有软件都能原生支持 AI 代理 —— 通过 7 阶段流水线为任意应用自动生成生产级 CLI，使 AI 代理能够控制任何桌面软件。支持 Claude Code、OpenClaw、Codex 等 16+ AI 代理平台，并包含 CLI-Hub 用于社区 CLI 发现和安装。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1458) |[GitHub](https://github.com/HKUDS/CLI-Anything) ![GitHub Repo stars](https://img.shields.io/github/stars/HKUDS/CLI-Anything?style=social)|免费|
+| Incredible | 面向企业运营的 macOS 与 Windows 桌面 AI 智能体平台，可直接操作浏览器（Chrome/Edge）、本地文件、3,000+ 商业应用及自定义 MCP 工具服务器。公司知识以纯 Markdown 文件保存在本地磁盘，支持定时例程，并在发送邮件、提交表单、付款或删除前暂停等待人工确认。通过 SOC 2 Type 2 审计并符合 GDPR。 | [URL](https://www.incredible.one) | 免费试用/付费 |
 
 ### 编程 Agent
 
