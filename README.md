@@ -467,6 +467,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
 | Google Translate|Support text, picture, document and URL|[URL](https://translate.google.com/)|Free|
+| GuruTrans | AI translation and text tools in your browser: language translation, style rewriting, and Morse, ASCII or binary converters. - GuruTrans | [URL](https://gurutrans.app/) | Free/Paid |
 | Deep L | Accurate and instant translation tool, supporting 30+ languages for text and speech, and 100+ languages for document translation | [URL](https://www.deepl.com/translator) | Free/Paid|
 | immersive-translate | Open source project. Immersive bilingual web translation extension | [GitHub](https://github.com/immersive-translate/immersive-translate/) <br> ![GitHub Repo stars](https://img.shields.io/github/stars/immersive-translate/immersive-translate?style=social)| Free |
 | openai-translator | Open source project. Crossword translation browser plugin and cross-platform desktop application based on ChatGPT API | [GitHub](https://github.com/nextai-translator/nextai-translator) <br> ![GitHub Repo stars](https://img.shields.io/github/stars/nextai-translator/nextai-translator?style=social)| Free, requires OpenAI API key |

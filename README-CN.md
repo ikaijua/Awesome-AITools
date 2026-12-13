@@ -479,6 +479,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
 | Google 翻译|支持不同的格式，包括文本、图片、文档和网址|[URL](https://translate.google.com/)|免费|
+| GuruTrans | 浏览器里的 AI 翻译和文本工具：多语言互译、换语气改写文字，还能把文本转成摩斯码、ASCII 或二进制。GuruTrans | [URL](https://gurutrans.app/) | 免费/付费 |
 | Deep L | 准确即时的翻译工具，文本与语音翻译支持 30+ 种语言，文档翻译支持 100+ 种语言并保留原格式 | [URL](https://www.deepl.com/translator) | 免费/付费|
 | immersive-translate | 开源的，沉浸式双语网页翻译扩展 | [GitHub](https://github.com/immersive-translate/immersive-translate/) ![GitHub Repo stars](https://img.shields.io/github/stars/immersive-translate/immersive-translate?style=social) | 免费 |
 | openai-translator | 开源项目。基于 ChatGPT API 的划词翻译浏览器插件与跨平台桌面应用 | [GitHub](https://github.com/nextai-translator/nextai-translator) ![GitHub Repo stars](https://img.shields.io/github/stars/nextai-translator/nextai-translator?style=social) | 免费，需要 OpenAI API Key |
