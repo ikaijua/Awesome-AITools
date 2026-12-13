@@ -198,6 +198,8 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Qoder | 阿里云推出的 AI 智能编程助手与智能体产品族，主打“自主编程新范式”。通过多智能体协同、长时委派执行、记忆与知识引擎，与代码库和工具链深度连接，围绕真实任务持续完成理解、规划、执行、验证与迭代。<br>产品包括 Qoder Desktop（自主开发工作台）、QoderWork（本地 AI 工作搭子）、QoderWake（数字员工）、Qoder CLI（终端原生编程搭档/智能体引擎）以及面向企业的 Cloud Agents 云端托管平台。 [对比](https://github.com/ikaijua/Awesome-AITools/discussions/1117) [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1475) | [URL](https://qoder.com.cn/) | 免费/付费 |
 | Bolt.new | StackBlitz 推出的浏览器端 AI 全栈应用构建工具——用自然语言描述需求，AI 智能体直接在浏览器内脚手架、运行并部署完整应用。基于 WebContainers 在浏览器中运行真实 Node.js，无需本地环境或云虚拟机。免费档 / Pro $25 每月 / Teams $30 每人每月 / Enterprise 定制；开源姊妹版 bolt.diy 支持自带 API Key。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1470) | [URL](https://bolt.new/) | 免费/付费 |
 
+| Mergehand | 人工把关的任务到合并请求工作流与私有草稿 AI 代码评审工具：在用户自有 Docker 或 CI 流水线运行器上运行原生 Claude Code、Google Antigravity CLI 或 Cursor CLI，打通 GitHub、GitLab、Bitbucket Cloud、Forgejo 与 Jira、YouTrack、Trello，支持方案审批与独立评审，自带 AI 密钥且零 Token 加价。 | [URL](https://mergehand.com) | 付费/免费试用 |
+
 ### 代码审查与开发辅助
 
 代码审查、调试优化、开发规范、配置管理与配套工具。
