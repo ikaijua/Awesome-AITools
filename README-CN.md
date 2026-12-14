@@ -115,7 +115,7 @@ Zapply 提供：
 | Minimax | MiniMax 的 AI 助手与模型服务，旗舰模型 **MiniMax M4** 面向多模态理解、长程编程和智能体任务；可用性因产品与套餐而异。 | 1. [URL](https://www.minimax.io/)<br>2. [API](https://platform.minimaxi.com/) | 免费/付费 |
 | Grok | SpaceXAI（原 xAI）的 AI 助手，当前最强模型：**Grok 4.7**（2026 年 9 月 21 日发布；主打编程与知识工作，500K 上下文，支持文本与图像输入）。**核心差异：** 实时 X 数据访问 —— 可直接调用 X 帖子作为信息源，实时新闻和事件跟踪能力强。 | 1. [URL](https://x.com/i/grok)<br>2. [API](https://console.x.ai/) | 免费/付费 |
 | Meta Muse | 🌱 Meta 的个人 AI 智能体，可代办差旅、购物、表单和邮件日历任务，在隔离虚拟机中执行，敏感操作需用户确认。**Muse Wonder** 计划优先向 Muse 订阅用户推出；开发者已可通过 Meta Model API、Muse Code 使用 Wonder，Wonder Full 则面向 Muse Code 订阅用户。服务按地区向成年人开放，提供免费和付费方案，具体可用范围以官网为准。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1010) | [URL](https://muse.ai/) | 免费/付费 |
-| Pickle | 🌱 Pickle, Inc. 的移动个人 AI 智能体，在韩国广受欢迎。可定时执行任务（最短 5 分钟一次轻量检查，仅在有变化时唤醒），能携带 Bearer 令牌调用任意 HTTP API，令牌保存在加密保险库中、不进入对话记录；经用户预先授权可代为回复。不支持自定义 MCP 连接器注册与入站 Webhook。 | [URL](https://pickle.com/) | 免费 |
+| Pickle | 🌱 “Pickle, your AI agent that gets things done for you”——Pickle, Inc. 的个人 AI 智能体，在韩国广受欢迎。官方应用支持 iOS、Android、Mac（Apple Silicon，macOS 15+）与 Windows 11；无网页版。支持韩语、英语与日语。核心功能之一是代用户拨打真实电话（餐厅预订、诊所咨询、客服通话等）。可连接 Gmail、Google 日历/云端硬盘、Outlook、OneDrive、Slack、Notion 与 GitHub。可定时执行任务（最短 5 分钟一次轻量检查，仅在有变化时唤醒），能携带 Bearer 令牌调用任意 HTTP API，令牌保存在加密保险库中、不进入对话记录；经用户预先授权可代为回复。不支持自定义 MCP 连接器注册与入站 Webhook。每日使用额度于凌晨 4 点重置。 | [URL](https://pickle.com/) | 免费 |
 
 ### 开源大语言模型
 | 名称 | 说明 | 链接 | 费用 |
