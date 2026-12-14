@@ -397,6 +397,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | clipdrop | clipdrop（2024 年 2 月起归 Jasper 所有，原 Stability AI 旗下）的图像处理网站，基于 Stability AI 的图像模型（官方未公开具体版本），包含文生图、AI 扩图、图生图、去除背景等功能。 | [URL](https://clipdrop.co/) | 免费/付费 |
 | Skybox AI | 输入文字生成360度全景图片 | [URL](https://www.blockadelabs.com/)| 免费/ 付费|
 | Stitch | Google Labs 推出的 AI 驱动 UI 设计工具，主打“氛围设计（vibe design）”。支持通过文字提示、草图或语音生成高保真多屏原型、设计系统和前端代码，可导出到 Figma 或 Google AI Studio，并提供 MCP Server 与 SDK 供编码代理调用。 | [官网](https://stitch.withgoogle.com/) | 免费 |
+| HiDesign | 面向产品、设计与前端团队的开源本地优先产品原型工作台（Apache-2.0）。在同一套可自托管环境中打通三个阶段：（1）结构化需求梳理与自定义 Design System 设计规范，（2）内置 Excalidraw 多屏线框图与页面跳转流，以及（3）可点击交互的多页面 HTML 原型——既支持对话迭代，也支持直接点选拖拽修改 DOM/CSS、画布圈选箭头批注改稿、版本树分屏/卷帘视觉对比与多人工作空间评论，支持自带 API Key（OpenAI、Anthropic、Gemini、OpenRouter 或本地兼容端点），Node.js 或 Docker 一行命令即可运行。定位于产品交互原型与跨职能设计对齐，输出独立可交互 HTML/CSS/JS 原型，不生成后端数据库业务代码，也不直接导出 Figma `.fig` 源文件。 | [GitHub](https://github.com/YujxZJCN/HiDesign) ![GitHub Repo stars](https://img.shields.io/github/stars/YujxZJCN/HiDesign?style=social) | 免费 |
 | Anatomy | Claude Code / Codex / OpenCode / Antigravity 的 Agent Skill，能把技术概念解释成可交互的等距 SVG 图解。它不画普通框图，而是先「发明」一个工作原理就是该概念的实物——比如把令牌桶限流器变成弹子锁、把 GPU 上下文共享变成龙门绘图仪——再用自研 kit 渲染为 SVG、SVG+WebGL 着色器或真 3D。输出可为独立 HTML、单张 SVG 或 React/Next.js 组件，并自带几何审计和无头 Chrome 校验。 | [GitHub](https://github.com/wheresryan22/anatomy) ![GitHub Repo stars](https://img.shields.io/github/stars/wheresryan22/anatomy?style=social) | 免费 |
 
 ### AI 视频创作
