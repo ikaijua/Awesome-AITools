@@ -581,6 +581,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | --- | --- | --- | --- |
 | SynthID Detector | Google DeepMind 官方的 AI 媒体验证门户——2026 年 10 月与 OpenAI、NVIDIA、Kakao 组成跨厂商内容溯源联盟（Apple 即将加入）。上传图像、音频、视频或文本即可检测 SynthID 隐形水印，部分匹配时标出水印区域。水印直接嵌入像素/声波而非文件元数据，可经受截图、压缩与裁剪。仅检测带水印的内容，非通用 AI 检测器。免费，全球英文界面可用。 | [URL](https://synthid.com/) | 免费 |
 | Content Credentials Verify | Content Authenticity Initiative 提供的免费 C2PA 内容溯源检查工具。可查看媒体文件附带的已签名内容凭证，包括可用的创作者、生成或编辑工具、编辑记录和 AI 生成声明，并检查凭证的验证情况。结果取决于文件是否包含相应凭证：没有凭证无法判断内容由人还是 AI 生成，凭证有效也不代表画面或叙述真实。 | [检查工具](https://verify.contentauthenticity.org/)<br>[原理说明](https://contentauthenticity.org/how-it-works) | 免费 |
+| AI Code Detector | 检测代码是否由 AI 生成的在线工具：支持 ZIP 批量上传（最多 50 个文件），逐文件给出 AI 生成可能性评分，可导出 PDF/CSV 报告；面向批改学生代码作业的教师。单文件免费检测，批量扫描 Pro 版 9 美元/月。 | [URL](https://ai-code-detector.com/for-teachers) | 免费/付费 |
 
 ### 人形机器人
 | 名称 | 说明 | 链接 | 费用 |
