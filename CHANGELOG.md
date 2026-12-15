@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added SeeingML LLM Rig Lab to LLM Inference & Deployment: free browser simulator for 150+ local LLMs, 125 GPUs/Macs, mixed multi-GPU splits, 11 inference engines, and VPS vs. Buy math (both EN/CN)
 - Added llama.cpp to LLM Inference & Deployment: foundational C/C++ inference engine and creator of the GGUF format
 - Added AutoDL to AI Infrastructure Platform: hourly GPU compute rental with pre-built ML images
 - Added Featherless.ai to AI Infrastructure Platform: serverless open-model inference via an OpenAI-compatible API
