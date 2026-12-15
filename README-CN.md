@@ -398,6 +398,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Skybox AI | 输入文字生成360度全景图片 | [URL](https://www.blockadelabs.com/)| 免费/ 付费|
 | Stitch | Google Labs 推出的 AI 驱动 UI 设计工具，主打“氛围设计（vibe design）”。支持通过文字提示、草图或语音生成高保真多屏原型、设计系统和前端代码，可导出到 Figma 或 Google AI Studio，并提供 MCP Server 与 SDK 供编码代理调用。 | [官网](https://stitch.withgoogle.com/) | 免费 |
 | Anatomy | Claude Code / Codex / OpenCode / Antigravity 的 Agent Skill，能把技术概念解释成可交互的等距 SVG 图解。它不画普通框图，而是先「发明」一个工作原理就是该概念的实物——比如把令牌桶限流器变成弹子锁、把 GPU 上下文共享变成龙门绘图仪——再用自研 kit 渲染为 SVG、SVG+WebGL 着色器或真 3D。输出可为独立 HTML、单张 SVG 或 React/Next.js 组件，并自带几何审计和无头 Chrome 校验。 | [GitHub](https://github.com/wheresryan22/anatomy) ![GitHub Repo stars](https://img.shields.io/github/stars/wheresryan22/anatomy?style=social) | 免费 |
+| Zenvasko 图片工作台 | 免登录即可试用的在线 AI 修图、透明抠图与多图合成工作台（自有节点推理与审核，不向第三方 API 发送用户图片）。支持自然语言改色换背景、局部涂抹重绘（保留选区外像素与透明通道）、一键抠图透明 PNG、2–10 张批量出图 ZIP 打包以及最多 5 图参考融合与编辑链对比；配套浏览器本地商品图批量补白工具（最多 700 张 `800×800` / `1200×1200` 不裁切并核对重名 SKU）。局限：单并发队列，访客输出长边上限 1600 px（注册 2048 px），不适合离线 RAW 或印刷 CMYK 工作流。 | [中文工作台](https://draw.zenvasko.ai/) <br> [商品图批量补白](https://zenvasko.ai/tools/product-photos/) | 免费/付费（批量 ZIP 导出 $5 一次） |
 
 ### AI 视频创作
 | 名称 | 说明 | 链接 | 费用 |
