@@ -484,6 +484,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | immersive-translate | 开源的，沉浸式双语网页翻译扩展 | [GitHub](https://github.com/immersive-translate/immersive-translate/) ![GitHub Repo stars](https://img.shields.io/github/stars/immersive-translate/immersive-translate?style=social) | 免费 |
 | openai-translator | 开源项目。基于 ChatGPT API 的划词翻译浏览器插件与跨平台桌面应用 | [GitHub](https://github.com/nextai-translator/nextai-translator) ![GitHub Repo stars](https://img.shields.io/github/stars/nextai-translator/nextai-translator?style=social) | 免费，需要 OpenAI API Key |
 |RTranslator | RTranslator 是一款开源、免费的安卓离线**实时**翻译应用程序。|[GitHub](https://github.com/niedev/RTranslator) <br> ![GitHub Repo stars](https://img.shields.io/github/stars/niedev/RTranslator?style=social)|免费|
+| SelectTranslate（精挑翻译） | 无广告 AI 双语翻译浏览器扩展（支持 Chrome、Edge、Firefox、Safari），内置 20+ 主流大模型并支持自定义模型，覆盖双语网页翻译、悬停翻译、PDF Plus 公式表格解析与双语阅读、100+ 平台视频与会议字幕、网页图片及漫画批量翻译。 | [URL](https://selecttranslate.com/zhHans) | 免费/付费 |
 
 ### 语音识别与字幕
 
