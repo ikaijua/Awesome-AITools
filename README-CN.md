@@ -354,6 +354,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Jev 聊天助手 | 开源安卓聊天辅助决策工具。回复前先读当前聊天、判断对方意图和风险，起草候选回复并一键填进输入框，发不发由你。国内版支持 QQ、飞书、X、WhatsApp；同仓库另有英文海外版。与上述聊天 App 无官方关联。MIT。 | [GitHub](https://github.com/jev-chat/jev-chat-jarvis) ![GitHub Repo stars](https://img.shields.io/github/stars/jev-chat/jev-chat-jarvis?style=social) | 免费，需自备 API Key |
 | Open WebUI | 流行的开源自托管 AI 界面，可对接 Ollama 及 OpenAI 兼容后端。功能丰富：RAG 文档对话、联网搜索、语音/视频通话、图像生成、Pipeline 扩展，以及带角色权限的多用户管理。 | [GitHub](https://github.com/open-webui/open-webui) ![GitHub Repo stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social) | 免费 |
 | Langfuse | 开源 LLM 工程平台，用于追踪、评估和调试 AI 应用，在可观测性之上提供提示词管理、数据集与评估工作流。可自托管，也可使用托管云服务。 | [GitHub](https://github.com/langfuse/langfuse) ![GitHub Repo stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social) [URL](https://langfuse.com/) | 免费/付费 |
+| Wombow | 面向 Windows 与 iPhone 的陪伴向游戏 AI 搭子，实时看画面并用语音聊天，并在激战或过场时保持安静；支持可选悬浮袋熊、自定义性格文本、自备语音密钥（ElevenLabs 或 OpenAI 兼容接口）；Windows 云端每周含免费时长，也可切本地显卡模式不限时运行。 | [官网](https://wombow.com) [iOS](https://apps.apple.com/app/id6774246247) | 免费/付费 |
 
 ### 办公协作 CLI / MCP
 | 名称 | 说明 | 链接 | 费用 |
