@@ -590,3 +590,5 @@ Interested in sponsoring this project? Feel free to reach out!
 ---
 
 This list is licensed under [CC BY 4.0](LICENSE) — free to share, translate, and reuse it with attribution.
+
+- [Zeitgeist AI RAG & B2B Data Suite](https://rapidapi.com/ZayneY0UNG/api/zeitgeist-ai-rag-and-b2b-data-suite) - 10-in-1 OpenAPI 3.0 REST gateway & open-source [MCP Server](https://github.com/yy3350008-lgtm/apify-b2b-rag-mcp-server) for sub-second SEC EDGAR XBRL financial extraction, ArXiv/PubMed research RAG chunks, AI Search (GEO) audits, and B2B buying-intent data.
