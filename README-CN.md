@@ -501,6 +501,8 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | 通义听悟 | 阿里旗下的语音转录应用 | [URL](https://tingwu.aliyun.com/) | 免费/付费 |
 |阿里云智能语音交互-语音识别API|试用版3个月免费试用期，录音文件识别免费额度:2小时/日|[URL](https://ai.aliyun.com/nls)|免费/付费|
 
+| AngleCue | 免注册在线语音转文字与短视频字幕工具：支持公开 TikTok / Instagram Reels / YouTube Shorts 链接字幕提取，以及本地 MP3/MP4/M4A/WAV 音视频内存直转（不落盘存储），支持导出 TXT/SRT/VTT/Markdown、17 种语言双语 SRT 翻译与托管 MCP 服务。免费档按日限量（10 条链接/天、3 个音频文件/天，单文件 ≤3 分钟）；不支持私密视频与说话人分离。 | [官网](https://anglecue.app/audio-to-text) [短视频字幕](https://anglecue.app/tiktok-transcript-extractor) [MCP 文档](https://anglecue.app/developers) | 免费增值 |
+
 ### 语音合成（TTS）
 
 | 名称 | 说明 | 链接 | 费用 |
