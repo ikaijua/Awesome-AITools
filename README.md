@@ -462,6 +462,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Notion AI | AI-assisted note-taking software | [URL](https://www.notion.so)| with certain free AI trials, AI features $10/month |
 | Obsidian | Powerful local-first markdown note-taking tool with extensive AI plugin ecosystem - supports AI summarization, RAG, and intelligent note processing via community plugins | [URL](https://obsidian.md/) | Free/Paid|
 | Deep L Write | English and German writing tools to fix writing errors and rewrite sentences promptly. | [URL](https://www.deepl.com/write) | Free version to use with text word limit / paid upgrade available |
+| AIPPT.org | AI presentation maker that turns a prompt, pasted text or a PDF into an editable PPTX deck. Its merge and compress tools run locally in the browser (no upload, no watermark, unlimited), and it publishes a same-brief benchmark of AI presentation tools — including a test of whether tools invent numbers that were not in the brief. Generation is free to preview; downloading a generated deck costs credits. | [URL](https://aippt.org) | Free/Paid |
 
 
 ### Translation
