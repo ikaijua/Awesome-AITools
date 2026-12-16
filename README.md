@@ -484,6 +484,8 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | whisperX | WhisperX: Automatic Speech Recognition with Word-level Timestamps (& Diarization)| [whisperX](https://github.com/m-bain/whisperX) ![GitHub Repo stars](https://img.shields.io/github/stars/m-bain/whisperX?style=social) |Free|
 | whisper-ctranslate2 | Free, open-source local transcription CLI powered by faster-whisper/CTranslate2. Compatible with OpenAI Whisper CLI workflows; adds batched inference, live microphone transcription, subtitle export, and optional speaker diarization. Basic transcription does not require PyTorch. | [GitHub](https://github.com/Softcatala/whisper-ctranslate2) ![GitHub Repo stars](https://img.shields.io/github/stars/Softcatala/whisper-ctranslate2?style=social) | Free |
 
+| AngleCue | Free no-signup web toolkit for extracting transcripts from public TikTok, Instagram Reels & YouTube Shorts links and transcribing local MP3/MP4/M4A/WAV files in memory (never stored) via Whisper, with TXT/SRT/VTT/Markdown export, 17-language bilingual SRT translation, and a hosted MCP server. Free daily limits apply (10 links/day; 3 audio files/day up to 3 min); no private videos or speaker diarization. | [Website](https://anglecue.app/audio-to-text) [TikTok Transcript](https://anglecue.app/tiktok-transcript-extractor) [MCP Docs](https://anglecue.app/developers) | Freemium |
+
 ### Text to Speech (TTS)
 
 | Name | Description | Links | Fees |
