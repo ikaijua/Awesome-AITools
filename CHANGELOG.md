@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added IncoDesk MCP to Office Collaboration CLI / MCP: deterministic trade-compliance MCP server and local-first desktop workstation for HS code lookup, China USCC verification, and landed-cost calculation (both EN/CN)
 - Added llama.cpp to LLM Inference & Deployment: foundational C/C++ inference engine and creator of the GGUF format
 - Added AutoDL to AI Infrastructure Platform: hourly GPU compute rental with pre-built ML images
 - Added Featherless.ai to AI Infrastructure Platform: serverless open-model inference via an OpenAI-compatible API
