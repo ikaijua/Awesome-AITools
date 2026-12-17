@@ -395,6 +395,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Skybox AI | 输入文字生成360度全景图片 | [URL](https://www.blockadelabs.com/)| 免费/ 付费|
 | Stitch | Google Labs 推出的 AI 驱动 UI 设计工具，主打“氛围设计（vibe design）”。支持通过文字提示、草图或语音生成高保真多屏原型、设计系统和前端代码，可导出到 Figma 或 Google AI Studio，并提供 MCP Server 与 SDK 供编码代理调用。 | [官网](https://stitch.withgoogle.com/) | 免费 |
 | Anatomy | Claude Code / Codex / OpenCode / Antigravity 的 Agent Skill，能把技术概念解释成可交互的等距 SVG 图解。它不画普通框图，而是先「发明」一个工作原理就是该概念的实物——比如把令牌桶限流器变成弹子锁、把 GPU 上下文共享变成龙门绘图仪——再用自研 kit 渲染为 SVG、SVG+WebGL 着色器或真 3D。输出可为独立 HTML、单张 SVG 或 React/Next.js 组件，并自带几何审计和无头 Chrome 校验。 | [GitHub](https://github.com/wheresryan22/anatomy) ![GitHub Repo stars](https://img.shields.io/github/stars/wheresryan22/anatomy?style=social) | 免费 |
+| 3D Room Floor Plan AI | 浏览器端 2D 转 3D 剖面户型渲染工具：上传平面草图或输入英尺/米尺寸，即可生成等距或俯视 3D 建筑剖面效果图，并尽量保持墙体、门窗与空间比例一致。附带免费免登录的房间尺寸换算器（网页版 + 离线 Chrome 扩展），上传的户型图 24 小时后自动删除；面向概念与家具布局可视化，不替代工程 CAD 施工图。 | [官网](https://3droomfloorplan.com/) <br> [Chrome 扩展](https://chromewebstore.google.com/detail/room-size-converter-floor/fmaabpihoipifjaldiekelndkdljambb) | 免费/付费 |
 
 ### AI 视频创作
 | 名称 | 说明 | 链接 | 费用 |
