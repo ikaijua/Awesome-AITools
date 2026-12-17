@@ -179,6 +179,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 |potpie-ai/potpie|几分钟内为代码库构建开源 AI 智能体。内置 Q&A、测试、调试和系统设计等预构建智能体，也可创建自定义智能体。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1462) |[URL](https://potpie.ai) , [GitHub](https://github.com/potpie-ai/potpie) ![GitHub Repo stars](https://img.shields.io/github/stars/potpie-ai/potpie?style=social)|免费试用|
 | MiniMax Agent|Minimax的 Agent 助手 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1474) |[URL](https://agent.minimaxi.com/)|免费/付费|
 |CLI-Anything|香港大学开发的开源框架，让所有软件都能原生支持 AI 代理 —— 通过 7 阶段流水线为任意应用自动生成生产级 CLI，使 AI 代理能够控制任何桌面软件。支持 Claude Code、OpenClaw、Codex 等 16+ AI 代理平台，并包含 CLI-Hub 用于社区 CLI 发现和安装。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1458) |[GitHub](https://github.com/HKUDS/CLI-Anything) ![GitHub Repo stars](https://img.shields.io/github/stars/HKUDS/CLI-Anything?style=social)|免费|
+| Sprites | AI 广告智能体，可在 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple Ads 上制作并投放广告，并提供 AI 视频广告（Director）以及 SEO 与 AI 可见度内容。每项改动上线前都会先交给你审批。同时提供托管的远程 MCP 服务器（OAuth），支持 Claude、ChatGPT、Cursor、Codex 和 Gemini CLI。用户超过 1 万；客户包括 Snapchat、ElevenLabs 和 Gameloft。YC W22。 | [官网](https://www.sprites.ai) [Ads MCP](https://www.sprites.ai/mcp) | 付费，$29/月起；7 天试用 $1 |
 
 ### 编程 Agent
 
