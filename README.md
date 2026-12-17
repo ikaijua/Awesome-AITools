@@ -349,6 +349,8 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Open WebUI | Popular open-source, self-hosted AI interface for Ollama and OpenAI-compatible backends. Feature-rich: RAG document chat, web search, voice/video calls, image generation, pipelines, and multi-user admin with role permissions. | [GitHub](https://github.com/open-webui/open-webui) ![GitHub Repo stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social) | Free |
 | Langfuse | Open-source LLM engineering platform for tracing, evaluating, and debugging AI applications, with prompt management, datasets, and evaluation workflows on top of observability. Self-hostable or managed cloud. | [GitHub](https://github.com/langfuse/langfuse) ![GitHub Repo stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social) [URL](https://langfuse.com/) | Free/Paid |
 
+| ConvoExport | Microsoft Edge extension that exports one ChatGPT, Claude or Gemini conversation to clean Markdown, plain text, Word (DOCX) or PDF (via print). Fully local: no account, no API key, no network requests, nothing uploaded — the export is generated in the browser from the open conversation. Edge-only for now; it exports a single open conversation, not bulk account history. | [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle) | Free (3 exports/day); Pro one-time ¥19.9 |
+
 ### Office Collaboration CLI / MCP
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |

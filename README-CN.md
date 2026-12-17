@@ -351,6 +351,8 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Open WebUI | 流行的开源自托管 AI 界面，可对接 Ollama 及 OpenAI 兼容后端。功能丰富：RAG 文档对话、联网搜索、语音/视频通话、图像生成、Pipeline 扩展，以及带角色权限的多用户管理。 | [GitHub](https://github.com/open-webui/open-webui) ![GitHub Repo stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social) | 免费 |
 | Langfuse | 开源 LLM 工程平台，用于追踪、评估和调试 AI 应用，在可观测性之上提供提示词管理、数据集与评估工作流。可自托管，也可使用托管云服务。 | [GitHub](https://github.com/langfuse/langfuse) ![GitHub Repo stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social) [URL](https://langfuse.com/) | 免费/付费 |
 
+| ConvoExport | Microsoft Edge 扩展，把单个 ChatGPT、Claude 或 Gemini 对话导出为干净的 Markdown、纯文本、Word（DOCX）或 PDF（经打印）。完全本地处理：无账号、无 API Key、无网络请求、不上传任何内容，导出在浏览器内基于当前打开的对话生成。目前仅支持 Edge；只导出单个已打开对话，不做账号历史批量导出。 | [Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle) | 免费（每天 3 次）；Pro 一次性 ¥19.9 |
+
 ### 办公协作 CLI / MCP
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
