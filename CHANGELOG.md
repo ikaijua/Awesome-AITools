@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added AI Panel to General LLM Applications: self-hosted AI API gateway with upstream key pooling and prepaid billing
 - Refreshed flagship and everyday models across ChatGPT, Gemini, GLM, Qwen, DeepSeek, and Hunyuan; removed references to deprecated Argon and stale preview/deprecation dates
 - Updated image and video model entries to GPT Image 2.6, Nano Banana 3, FLUX 3.1, Midjourney V9, Seedance 2.6, and Kling 4.5 Preview
 - Added Modern Web Guidance to Agent Skills: cross-browser web best-practice skills with live Baseline compatibility data
