@@ -488,6 +488,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Azure Text to speech| Microsoft's cloud text-to-speech service (now Azure Speech in Foundry Tools, part of Azure AI Foundry)| [URL](https://speech.microsoft.com/portal/voicegallery) |Paid / 500,000 characters per month free|
 | Hailuo AI Text to Speech | Offer over 300 voices in 17 languages and multiple accents, covering a wide range of styles and age groups to provide the voice effects you need.|[URL](https://www.hailuo.ai/audio)|Limited-time Free|
 | elevenlabs | Multilingual text-to-speech service. Its flagship **Eleven v4** supports expressive speech and multi-speaker dialogue. | [URL](https://elevenlabs.io/) | Free/Paid |
+| B2B Podcast & AI Narration TCO Calculator | Interactive client-side FinOps calculator comparing 1-year and 3-year total cost of ownership across B2B AI voiceover & podcast production stacks (ElevenLabs Studio + Descript Business, Riverside Teams, Murf.ai, OpusClip, Pictory, AI-Writer) by episodes/month, audio minutes, short clips, and producer seats—no account required. | [URL](https://useaitools.me/tools/b2b-podcast-narration-tco-calculator/) | Free |
 
 ### Voice Cloning & Conversion
 
