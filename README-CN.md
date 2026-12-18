@@ -303,6 +303,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | BrowserAct Skills | 可复用的 AI 智能体技能与浏览器自动化工作流目录，覆盖研究、电商、社交/搜索提取、视频平台、地图和运营自动化等场景。 | [网站](https://skills.browseract.com/) | 免费 |
 | webcmd | 面向 AI 智能体的浏览器技能：学会一次网站的导航方式，即编译为确定性的站点专属 CLI 命令。通过 `webcmd skills add` 安装到 Claude Code、Codex 等宿主。 | [GitHub](https://github.com/agentrhq/webcmd) ![GitHub Repo stars](https://img.shields.io/github/stars/agentrhq/webcmd?style=social) | 免费 |
 | Modern Web Guidance | Chrome 团队联合 Edge、Firefox 与 MDN 维护的 Web 开发智能体技能库（Apache-2.0）。把 250+ 现代 Web 特性、200+ 真实开发用例与 Baseline 浏览器兼容数据注入编码智能体，避免凭过时记忆生成废弃写法；不绑定模型或框架，一行 npx 命令即可安装，也可扫描旧代码库做现代化改造。 | [GitHub](https://github.com/GoogleChrome/modern-web-guidance) ![GitHub Repo stars](https://img.shields.io/github/stars/GoogleChrome/modern-web-guidance?style=social) [官网](https://developer.chrome.com/blog/modern-web-guidance-v1) | 免费 |
+| TencentEdgeOne/edgeone-makers-tools | EdgeOne Makers 官方 Agent Skills 包（MIT），单个路由 SKILL.md 按需加载 11 类能力参考，覆盖框架适配、AI Agent、边缘/云函数、KV/Blob 存储、中间件、CLI、迁移与部署，兼容 Claude Code、Codex、Cursor、CodeBuddy。 | [GitHub](https://github.com/TencentEdgeOne/edgeone-makers-tools) ![GitHub Repo stars](https://img.shields.io/github/stars/TencentEdgeOne/edgeone-makers-tools?style=social) [官网](https://pages.edgeone.ai) | 免费 |
 
 ### AI 新闻与资讯
 | 名称 | 说明 | 链接 | 费用 |
