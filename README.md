@@ -461,6 +461,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Notion AI | AI-assisted note-taking software | [URL](https://www.notion.so)| with certain free AI trials, AI features $10/month |
 | Obsidian | Powerful local-first markdown note-taking tool with extensive AI plugin ecosystem - supports AI summarization, RAG, and intelligent note processing via community plugins | [URL](https://obsidian.md/) | Free/Paid|
 | Deep L Write | English and German writing tools to fix writing errors and rewrite sentences promptly. | [URL](https://www.deepl.com/write) | Free version to use with text word limit / paid upgrade available |
+| Unlect | AI text humanizer and AI content detector for English prose (up to 2,500 words per pass) with word-level side-by-side diffs, link/code/formatting preservation, Chrome extension, and a Streamable HTTP remote MCP server (`https://unlect.xyz/mcp`) for Claude Code, Cursor, and Codex. | [URL](https://unlect.xyz)<br>[MCP Docs](https://unlect.xyz/developers) | Free/Paid (1,000 free words/day × 14d, then 500/day; Starter from $50/yr or $5/mo) |
 
 
 ### Translation
