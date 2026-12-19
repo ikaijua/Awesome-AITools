@@ -8,6 +8,7 @@ All notable changes to the Awesome AI Tools list will be documented in this file
 - Updated image and video model entries to GPT Image 2.6, Nano Banana 3, FLUX 3.1, Midjourney V9, Seedance 2.6, and Kling 4.5 Preview
 - Added Modern Web Guidance to Agent Skills: cross-browser web best-practice skills with live Baseline compatibility data
 - Added llama.cpp to LLM Inference & Deployment: foundational C/C++ inference engine and creator of the GGUF format
+- Added Holosol to AI Infrastructure Platform
 - Added AutoDL to AI Infrastructure Platform: hourly GPU compute rental with pre-built ML images
 - Added Featherless.ai to AI Infrastructure Platform: serverless open-model inference via an OpenAI-compatible API
 - Added Strata to LLM Inference & Deployment: local MoE inference engine with desktop app and coding-tool integration
