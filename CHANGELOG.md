@@ -3,7 +3,18 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
-- Added TheoremOS to Agent Workspaces & Collaboration: open-source human-in-the-loop Lean 4 research workbench & M1–M5 harness (both EN/CN)
+- Added TheoremOS to Agent Workspaces & Collaboration
+- Refreshed flagship and everyday models across ChatGPT, Gemini, GLM, Qwen, DeepSeek, and Hunyuan; removed references to deprecated Argon and stale preview/deprecation dates
+- Updated image and video model entries to GPT Image 2.6, Nano Banana 3, FLUX 3.1, Midjourney V9, Seedance 2.6, and Kling 4.5 Preview
+- Added Modern Web Guidance to Agent Skills: cross-browser web best-practice skills with live Baseline compatibility data
+- Added llama.cpp to LLM Inference & Deployment: foundational C/C++ inference engine and creator of the GGUF format
+- Added AutoDL to AI Infrastructure Platform: hourly GPU compute rental with pre-built ML images
+- Added Featherless.ai to AI Infrastructure Platform: serverless open-model inference via an OpenAI-compatible API
+- Added Strata to LLM Inference & Deployment: local MoE inference engine with desktop app and coding-tool integration
+- Updated the Wan video model entry to include HappyWan.
+- Updated the MiniMax assistant to M4 and ElevenLabs voice models to Eleven v4.
+- Added Raven to Agent Workspaces & Collaboration: open-source host agent that plans a task as a DAG and dispatches steps to built-in and third-party agents (both EN/CN)
+- Added MAI-Transcribe to Speech Recognition & Subtitles.
 - Replaced remove.bg with goodbye.bg in AI Image Creation and UI Design: remove.bg closed on 1 December 2026 (both EN/CN)
 - Added Open WebUI and Langfuse to General LLM Applications
 - Added Unsloth to LLM training platform: open-source fast LLM fine-tuning library, replacing the removed FastChat
