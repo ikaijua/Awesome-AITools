@@ -194,6 +194,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Qoder | 阿里云推出的 AI 智能编程助手与智能体产品族，主打“自主编程新范式”。通过多智能体协同、长时委派执行、记忆与知识引擎，与代码库和工具链深度连接，围绕真实任务持续完成理解、规划、执行、验证与迭代。<br>产品包括 Qoder Desktop（自主开发工作台）、QoderWork（本地 AI 工作搭子）、QoderWake（数字员工）、Qoder CLI（终端原生编程搭档/智能体引擎）以及面向企业的 Cloud Agents 云端托管平台。 [对比](https://github.com/ikaijua/Awesome-AITools/discussions/1117) [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1475) | [URL](https://qoder.com.cn/) | 免费/付费 |
 | Bolt.new | StackBlitz 推出的浏览器端 AI 全栈应用构建工具——用自然语言描述需求，AI 智能体直接在浏览器内脚手架、运行并部署完整应用。基于 WebContainers 在浏览器中运行真实 Node.js，无需本地环境或云虚拟机。免费档 / Pro $25 每月 / Teams $30 每人每月 / Enterprise 定制；开源姊妹版 bolt.diy 支持自带 API Key。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1470) | [URL](https://bolt.new/) | 免费/付费 |
 
+| teamlead | 把一句话目标拆成有依赖关系的并行任务线，调用本机已登录的 Claude Code / Codex / OpenCode 执行；每条任务线完成前核对声明的产物，状态落盘可断点续跑，最后合并成一份报告。也可作为 MCP server 接入宿主。 | [GitHub](https://github.com/LittleChenLiya/teamlead) [npm](https://www.npmjs.com/package/@xiangyixie/teamlead) | 免费 |
 ### 代码审查与开发辅助
 
 代码审查、调试优化、开发规范、配置管理与配套工具。
