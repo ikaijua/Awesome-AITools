@@ -499,6 +499,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | 飞书妙记 | 上传视频或音频即可转录为文字（官方名「妙记」，非「秒记」），可一键导出到飞书文档。处理速度很快：近 2 小时的视频约 6 分钟完成。 | [URL](https://www.feishu.cn/product/minutes) | 免费，有企业付费版 |
 | 通义听悟 | 阿里旗下的语音转录应用 | [URL](https://tingwu.aliyun.com/) | 免费/付费 |
 |阿里云智能语音交互-语音识别API|试用版3个月免费试用期，录音文件识别免费额度:2小时/日|[URL](https://ai.aliyun.com/nls)|免费/付费|
+| NexQ | 开源（MIT）桌面会议助手，实时转写通话双方的声音，并基于你自己的笔记作答。新安装默认在本机转写（双方均使用 Parakeet），除非你自己选择在线服务，否则不会向其发送任何内容；AI 回答可用本地模型（Ollama、LM Studio）或你自己的 AI 服务商。没有机器人加入通话。支持 Windows、macOS（Apple Silicon，测试版）和 Linux（x86_64，测试版）。 | [GitHub](https://github.com/naxhq/NexQ) ![GitHub Repo stars](https://img.shields.io/github/stars/naxhq/NexQ?style=social), [URL](https://getnexq.com/) | 免费 |
 
 ### 语音合成（TTS）
 
