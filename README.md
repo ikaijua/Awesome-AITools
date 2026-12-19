@@ -102,6 +102,7 @@ Experience an advanced career journey with us! 🚀
   - [AI Detection](#ai-detection)
   - [Humanoid Robots](#humanoid-robots)
   - [Embodied AI & Simulation](#embodied-ai--simulation)
+  - [AI Tool Directories](#ai-tool-directories)
 
 ### AI Assistants & Proprietary Models
 | Name | Description | Links | Fees |
@@ -569,6 +570,11 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
 | Genesis World | Now renamed Genesis World (v1.0 released May 2026, maintained by Genesis AI). High-performance simulation platform for general-purpose robotics and embodied AI: a unified multi-physics engine, the Nyx photo-realistic renderer and the Quadrants compiler for training AI agents in complex physical worlds. | [GitHub](https://github.com/Genesis-Embodied-AI/genesis-world) ![GitHub Repo stars](https://img.shields.io/github/stars/Genesis-Embodied-AI/genesis-world?style=social) | Free |
+
+### AI Tool Directories
+| Name | Description | Links | Fees |
+| --- | --- | --- | --- |
+| AI Catly | Bilingual (EN/ZH) AI tools directory with 5,193+ tools organized into 210 task scenarios, including pricing and pros/cons for each entry. | [Website](https://aicatly.com) | Free |
 
 ### Become Sponsors
 
