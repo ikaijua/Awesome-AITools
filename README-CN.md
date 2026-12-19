@@ -395,6 +395,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Skybox AI | 输入文字生成360度全景图片 | [URL](https://www.blockadelabs.com/)| 免费/ 付费|
 | Stitch | Google Labs 推出的 AI 驱动 UI 设计工具，主打“氛围设计（vibe design）”。支持通过文字提示、草图或语音生成高保真多屏原型、设计系统和前端代码，可导出到 Figma 或 Google AI Studio，并提供 MCP Server 与 SDK 供编码代理调用。 | [官网](https://stitch.withgoogle.com/) | 免费 |
 | Anatomy | Claude Code / Codex / OpenCode / Antigravity 的 Agent Skill，能把技术概念解释成可交互的等距 SVG 图解。它不画普通框图，而是先「发明」一个工作原理就是该概念的实物——比如把令牌桶限流器变成弹子锁、把 GPU 上下文共享变成龙门绘图仪——再用自研 kit 渲染为 SVG、SVG+WebGL 着色器或真 3D。输出可为独立 HTML、单张 SVG 或 React/Next.js 组件，并自带几何审计和无头 Chrome 校验。 | [GitHub](https://github.com/wheresryan22/anatomy) ![GitHub Repo stars](https://img.shields.io/github/stars/wheresryan22/anatomy?style=social) | 免费 |
+| Image to Image Studio | 保留原图主体与构图的双语 AI 图生图工具，支持零积分免登录的浏览器本地 HTML5 Canvas 即时预览，以及基于 `flux-3-klein` 的 1K/2K 云端风格重绘（6 种内置预设 + 自定义提示词），采用无订阅的一次性积分包计费（365 天有效）。单次单图输出，仅支持 6 种固定画幅（不支持自定义像素尺寸或批量队列）。 | [官网](https://imagetoimage.cc/) | 免费本地预览 / 一次性积分包 |
 
 ### AI 视频创作
 | 名称 | 说明 | 链接 | 费用 |
