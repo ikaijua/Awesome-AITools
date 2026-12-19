@@ -152,6 +152,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 |llmrun|llmrun 是一个免费网站，可查看你的显卡、Mac 或迷你主机能跑哪些开源大模型：各量化所需显存与预估速度（tok/s），并提供基于公开基准（Epoch AI、LiveBench、SWE-bench、MMLU-Pro）、用 2PL IRT 拟合的综合评分，方法论公开。|[URL](https://llmrun.dev/)|免费|
 |The Aggregate|独立、免费的大模型排行榜：把公开基准测试排行榜整合为每日更新的统一排名，用稳健的 IRT 模型将所有模型放在同一 Elo 刻度上并给出标准误；每个分数都链接到原始榜单，可对任意两个模型做头对头对比，并提供无需密钥的免费 MCP 服务器。|[URL](https://theaggregate.ai/)|免费|
 | Jev Decision Index | Hugging Face Space，跟踪 TypeSafe Jev（System One / RLCD）的开源复现与替代方案。包含 Decision Index 排行榜（按结构化决策基准给模型打分）和 News 面板（汇总解码技巧、扩散式方法和训练决策头等实现）。 | [Hugging Face](https://huggingface.co/spaces/multimodalart/jev-decision-index) | 免费 |
+| XChips | 开源（MIT）端侧 AI 芯片大模型推理速度与能效基准平台，覆盖 82 款端侧 SoC、NPU 与迷你主机及 15 款模型（Qwen3.5 Hybrid GatedDeltaNet、Gemma 4 E2B、35B MoE 等），基于实测板卡校准的 Roofline 模型（MAPE 2.00%）并标注 NPU/CPU 回退矩阵，提供中/英/日/韩四语界面。 | [URL](https://xchips.org/zh/) [GitHub](https://github.com/Shiyao-Huang/hardware-arena)<br>![GitHub Repo stars](https://img.shields.io/github/stars/Shiyao-Huang/hardware-arena?style=social) | 免费 |
 
 ### AI Agent
 | 名称 | 说明 | 链接 | 费用 |
