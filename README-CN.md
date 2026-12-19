@@ -111,6 +111,7 @@ Zapply 提供：
 | Minimax | MiniMax 的 AI 助手与模型服务，旗舰模型 **MiniMax M4** 面向多模态理解、长程编程和智能体任务；可用性因产品与套餐而异。 | 1. [URL](https://www.minimax.io/)<br>2. [API](https://platform.minimaxi.com/) | 免费/付费 |
 | Grok | SpaceXAI（原 xAI）的 AI 助手，当前最强模型：**Grok 4.7**（主打编程与知识工作，500K 上下文，支持文本与图像输入）。**核心差异：** 实时 X 数据访问 —— 可直接调用 X 帖子作为信息源，实时新闻和事件跟踪能力强。 | 1. [URL](https://x.com/i/grok)<br>2. [API](https://console.x.ai/) | 免费/付费 |
 | Meta Muse | 🌱 Meta 的个人 AI 智能体，可代办差旅、购物、表单和邮件日历任务，在隔离虚拟机中执行，敏感操作需用户确认。**Muse Wonder** 计划优先向 Muse 订阅用户推出；开发者已可通过 Meta Model API、Muse Code 使用 Wonder，Wonder Full 则面向 Muse Code 订阅用户。服务按地区向成年人开放，提供免费和付费方案，具体可用范围以官网为准。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1010) | [URL](https://muse.ai/) | 免费/付费 |
+| Jivam AI | 面向印度用户的桌面 AI 应用，基于印度前沿大模型构建（Ola Krutrim Cloud 上的 Sarvam-105B）。支持 22 种印度语言，以桌面应用形式本地运行，使用自己的 API 密钥即可免费使用。 | 1. [URL](https://jivamai.com)<br>2. [npm](https://www.npmjs.com/package/jivamai) | 免费 |
 
 ### 开源大语言模型
 | 名称 | 说明 | 链接 | 费用 |
