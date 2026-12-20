@@ -472,6 +472,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Notion AI | AI辅助笔记软件，支持AI写作、总结、头脑风暴等功能 | [URL](https://www.notion.so)| 提供一定的免费AI试用额度，AI功能每月$10 |
 | Obsidian | 强大的本地优先 markdown 笔记工具，拥有丰富的 AI 插件生态 - 通过社区插件支持 AI 总结、RAG、智能笔记处理等功能 | [URL](https://obsidian.md/) | 免费/付费|
 | Deep L Write | 英文、德文写作工具，可以及時修正写作錯誤、改写句子。 | [URL](https://www.deepl.com/write) | 免費版本使用有文字字数限制/有付费升级版 |
+| BookTemplatesPro | 11 款 LaTeX 书籍设计，配 AI 提示词将稿件切分排版为 Amazon KDP 平装书内页与封面；附免费书脊计算器 | [URL](https://www.booktemplatespro.com/) | 付费，$29/模板 |
 
 ### 翻译工具
 | 名称 | 说明 | 链接 | 费用 |
