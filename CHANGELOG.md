@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added Mind Forge AI to Video Creation: browser multi-model AI video workspace with no-sign-up 5s watermark-free native-audio preview lane and open-source 15-model per-clip cost benchmark (both EN/CN)
 - Added Archify to Agent Skills: open-source interactive diagramming skill with 10 diagram types, offline Direct Edit, `.excalidraw`/`.pptx` export, and PR drift guard
 - Added Phosphene to Video Creation: open-source native Apple Silicon MLX offline video, image, speech, and music studio with local MCP server (both EN/CN)
 - Refreshed flagship and everyday models across ChatGPT, Gemini, GLM, Qwen, DeepSeek, and Hunyuan; removed references to deprecated Argon and stale preview/deprecation dates
