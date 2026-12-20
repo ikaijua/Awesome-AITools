@@ -544,6 +544,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 |Umi-OCR|Comes with a highly efficient offline OCR engine. As long as the computer performance is sufficient, it can be faster than online OCR services.|[GitHub](https://github.com/hiroi-sora/Umi-OCR) ![GitHub Repo stars](https://img.shields.io/github/stars/hiroi-sora/Umi-OCR?style=social)|Free|
 |light-ocr|Fast, offline OCR for Node.js and C++ with bundled PP-OCRv6 models and cross-platform runtimes.|[GitHub](https://github.com/arcships/light-ocr) ![GitHub Repo stars](https://img.shields.io/github/stars/arcships/light-ocr?style=social)|Free|
 |allenai/olmocr|A toolkit for training language models to work with PDF documents in the wild. Online demo: https://olmocr.allenai.org/|[GitHub](https://github.com/allenai/olmocr) ![GitHub Repo stars](https://img.shields.io/github/stars/allenai/olmocr?style=social)|Free|
+|ReadHandwriting|Batch handwriting-to-Word (.docx) converter for 10–100 page manuscripts, cursive notes, and scanned PDFs. Splits PDFs locally, flags illegible words as `[unclear]` instead of guessing, supports side-by-side verification, and deletes edge uploads within 24 hours.|[URL](https://readhandwriting.com/)|Free/Paid (1 preview/day free; $9.90/100 pages pay-once)|
 
 ### AI Detection
 | Name | Description | Links | Fees |

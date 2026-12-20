@@ -568,6 +568,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 |Umi-OCR|开源、免费的离线OCR软件。支持截屏/粘贴/批量导入图片，段落排版/排除水印，扫描/生成二维码。内置多国语言库。|[GitHub](https://github.com/hiroi-sora/Umi-OCR) ![GitHub Repo stars](https://img.shields.io/github/stars/hiroi-sora/Umi-OCR?style=social)|免费|
 |light-ocr|面向 Node.js 和 C++ 的快速离线 OCR，内置 PP-OCRv6 模型和跨平台运行时。|[GitHub](https://github.com/arcships/light-ocr) ![GitHub Repo stars](https://img.shields.io/github/stars/arcships/light-ocr?style=social)|免费|
 |allenai/olmocr|一个用于训练语言模型以处理实际PDF文档的工具包。Demo网址: https://olmocr.allenai.org/|[GitHub](https://github.com/allenai/olmocr) ![GitHub Repo stars](https://img.shields.io/github/stars/allenai/olmocr?style=social)|免费|
+|ReadHandwriting|面向 10–100 页手写草稿、连笔书信与扫描 PDF 的批量转可编辑 Word（.docx）工具。浏览器本地分页、潦草词显式标注 `[unclear]` 防胡编、对照原图校对，边缘图片 24 小时删除。|[官网](https://readhandwriting.com/)|免费试用/付费（每日 1 页免费预览；$9.90/100 页买断无订阅）|
 
 ### 视频内容总结
 | 名称 | 说明 | 链接 | 费用 |
