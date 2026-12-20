@@ -524,6 +524,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Stable Audio | AI music and sound-effect generation by Stability AI — full-length tracks and SFX from text prompts. Current generation **Stable Audio 3.0** (released May 20, 2026). | [URL](https://www.stableaudio.com/) | Free/Paid |
 | OptimizerAI | Sound effect generation. [Official Introduction](https://twitter.com/OptimizerAI/status/1779881263358419243) | [URL](https://www.optimizerai.xyz/) | Free/Paid |
 | SFX Engine | AI Sound effect generation. | [URL](https://sfxengine.com/) | Free/Paid |
+| Make AI Song | Turns lyrics you write yourself (up to 6,000 characters) into a full song with AI vocals, aimed at personalized gift songs such as birthdays, anniversaries and Christmas. Free on-site preview of up to 60 seconds; one song MP3 download is $3.99 one-time, with no subscription required. It does not write lyrics from scratch. | [URL](https://makeaisong.ai/?utm_source=grok&utm_medium=github&utm_campaign=awesome_list) | Free/Paid |
 
 ### Video Content Summary
 | Name | Description | Links | Fees |
