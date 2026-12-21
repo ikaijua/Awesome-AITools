@@ -396,6 +396,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Skybox AI | 输入文字生成360度全景图片 | [URL](https://www.blockadelabs.com/)| 免费/ 付费|
 | Stitch | Google Labs 推出的 AI 驱动 UI 设计工具，主打“氛围设计（vibe design）”。支持通过文字提示、草图或语音生成高保真多屏原型、设计系统和前端代码，可导出到 Figma 或 Google AI Studio，并提供 MCP Server 与 SDK 供编码代理调用。 | [官网](https://stitch.withgoogle.com/) | 免费 |
 | Anatomy | Claude Code / Codex / OpenCode / Antigravity 的 Agent Skill，能把技术概念解释成可交互的等距 SVG 图解。它不画普通框图，而是先「发明」一个工作原理就是该概念的实物——比如把令牌桶限流器变成弹子锁、把 GPU 上下文共享变成龙门绘图仪——再用自研 kit 渲染为 SVG、SVG+WebGL 着色器或真 3D。输出可为独立 HTML、单张 SVG 或 React/Next.js 组件，并自带几何审计和无头 Chrome 校验。 | [GitHub](https://github.com/wheresryan22/anatomy) ![GitHub Repo stars](https://img.shields.io/github/stars/wheresryan22/anatomy?style=social) | 免费 |
+| EditTextImage | 针对已栅格化成图（PNG/JPEG/WebP/HEIC）的 AI 图内文字编辑器：无需原字体或 `.psd` 源文件即可修改、翻译、去模糊或消除文字，并匹配原图字体、光影与材质；提供局部框选 Fix Mode（2,048 px 内框外像素字节级一致）、Pro 原生 4K 模式、App Store Fastlane ZIP 本地化导出，以及 100% 浏览器本地离线 HTML5 Canvas 打码/马赛克/加字工具（零上传、内置 Safari 16.7 MP 防护）。非 Photoshop/Figma 多图层设计替代品，不导出可安装字体文件，严格禁止证件/票据/第三方去水印用途。Web、Chrome 侧边栏扩展、iOS 与 Android 四端共享额度；首次 AI 改字免费无水印，后续按 $14.90/40 积分不过期积分包计费。 | [URL](https://edittextimage.com/) <br> [Specs](https://edittextimage.com/ai-info) | 免费/付费 |
 
 ### AI 视频创作
 | 名称 | 说明 | 链接 | 费用 |
