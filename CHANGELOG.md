@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added StaticBox to Browser & Computer Automation: persistent real desktop Chrome browser on a fixed US residential IP for AI agents and staging QA with MCP, REST, and CDP support (both EN/CN)
 - Added Archify to Agent Skills: open-source interactive diagramming skill with 10 diagram types, offline Direct Edit, `.excalidraw`/`.pptx` export, and PR drift guard
 - Added Phosphene to Video Creation: open-source native Apple Silicon MLX offline video, image, speech, and music studio with local MCP server (both EN/CN)
 - Refreshed flagship and everyday models across ChatGPT, Gemini, GLM, Qwen, DeepSeek, and Hunyuan; removed references to deprecated Argon and stale preview/deprecation dates
