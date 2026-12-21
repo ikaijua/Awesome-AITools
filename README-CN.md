@@ -434,6 +434,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | AutoDL | 国内 GPU 算力租赁云：按小时租 NVIDIA 或国产加速卡，预置 PyTorch、CUDA、LLaMA-Factory、ComfyUI 等镜像，支持网页 JupyterLab、SSH 与远程 IDE，数据集可跨实例挂载。适合学生、个人开发者和小团队低成本做训练、微调或 AIGC 出图，学生认证可享会员折扣；站点与计费面向国内。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1997) | [官网](https://www.autodl.com/) | 付费（按量） |
 | Together AI | 专为生成式 AI 设计的云平台，聚焦开源生成式模型的推理、微调与 GPU 集群部署，比传统云更灵活、可定制；支持 LLaMA、Falcon、FLUX1 等开源模型，可直接调用或上传数据微调。 文章介绍:<br> [Together AI是一个生成式AI服务平台](https://mp.weixin.qq.com/s/qyFPqlotBayTDHaZSmSogw) | [URL](https://www.together.ai/) | 免费/付费 |
 | Featherless.ai | 开源模型无服务器推理平台：一个 OpenAI 兼容 API Key 即可调用 5 万+ 开源模型，无需备卡或下载权重，热门模型无冷启动、上下文最高 256K。提供包月私密聊天档和面向应用 / Agent 的按量预付费档；自述为 Hugging Face 官方推理服务商。无免费档。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1999) | [官网](https://featherless.ai/) | 付费（订阅或预付费） |
+| WoofAPI | OpenAI 兼容的一站式多模型 AI API 网关（`https://api.woofapi.com/v1`），单接口统一路由 GPT、Claude、Gemini、DeepSeek、Qwen、GLM 等 300+ 模型。支持为 Cursor、Claude Code、Cline、n8n 等按项目/工具创建独立硬限额子密钥（随时一键冻结/吊销，防止本地 `.env` 泄露或 Agent 死循环刷爆账单），提供公开实时通道状态监控、MIT 开源多模型容灾模板及零服务器一键白标分站。纯按量计费，$1（或 ¥1）起充，零月租。 | [网站](https://woofapi.com/)<br>[GitHub](https://github.com/zcl97630815-cpu/woofapi-openai-compatible-starter) | 付费（按量计费，$1 起充） |
 
 ### GPU 编程
 | 名称 | 说明 | 链接 | 费用 |
