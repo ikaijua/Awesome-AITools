@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added beBee Jobs & Salaries MCP to Office Collaboration CLI / MCP: free no-auth read-only remote MCP server (13 tools, 99 countries, 41 languages) with OpenAPI 3.1 and CC BY 4.0 datasets (both EN/CN)
 - Added Archify to Agent Skills: open-source interactive diagramming skill with 10 diagram types, offline Direct Edit, `.excalidraw`/`.pptx` export, and PR drift guard
 - Added Phosphene to Video Creation: open-source native Apple Silicon MLX offline video, image, speech, and music studio with local MCP server (both EN/CN)
 - Refreshed flagship and everyday models across ChatGPT, Gemini, GLM, Qwen, DeepSeek, and Hunyuan; removed references to deprecated Argon and stale preview/deprecation dates
