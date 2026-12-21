@@ -553,6 +553,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Stable Audio | Stability AI 旗下的 AI 音乐、音效生成应用：从文本提示词生成完整曲目与音效。当前版本 **Stable Audio 3.0**（2026 年 5 月 20 日发布）。 | [URL](https://www.stableaudio.com/) | 免费/付费 |
 |OptimizerAI|音效生成|[URL](https://www.optimizerai.xyz/) [官方推文介绍](https://twitter.com/OptimizerAI/status/1779881263358419243)|免费/付费|
 | SFX Engine | AI 音效生成工具。 | [URL](https://sfxengine.com/) | 免费/付费 |
+| Music AI Analyzer | 在线音频分析与提示词反推工作台：浏览器端 Web Audio 本地免费无限检测 BPM 与调性（免登录、不上传音频），并支持 AI 深度拆解乐器、人声、Camelot 调性与段落结构，一键生成适配 ACE Music v1 Flash（含 `acemusic run` CLI）、Suno、Udio 等其他开源 AI 音乐模型的提示词。 | [URL](https://musicaianalyzer.com/) | 免费/付费 |
 
 ### 学术科研
 | 名称 | 说明 | 链接 | 费用 |

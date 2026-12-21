@@ -524,6 +524,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Stable Audio | AI music and sound-effect generation by Stability AI — full-length tracks and SFX from text prompts. Current generation **Stable Audio 3.0** (released May 20, 2026). | [URL](https://www.stableaudio.com/) | Free/Paid |
 | OptimizerAI | Sound effect generation. [Official Introduction](https://twitter.com/OptimizerAI/status/1779881263358419243) | [URL](https://www.optimizerai.xyz/) | Free/Paid |
 | SFX Engine | AI Sound effect generation. | [URL](https://sfxengine.com/) | Free/Paid |
+| Music AI Analyzer | Browser-based audio analyzer with unlimited free local Web Audio BPM & key detection (no sign-up), plus AI style breakdown generating copy-ready prompts and inline arrangement scripts for ACE Music v1 Flash (`acemusic run` CLI), Suno, Udio, and other open-source AI music models. | [URL](https://musicaianalyzer.com/) | Free/Paid |
 
 ### Video Content Summary
 | Name | Description | Links | Fees |
