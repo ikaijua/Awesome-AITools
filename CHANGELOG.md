@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added SellVivid to AI Image Creation and UI Design: e-commerce AI product photography and local browser-based marketplace image compliance toolkit (both EN/CN)
 - Updated the Claude entry to Opus 5.6 and Sonnet 5.6
 - Removed AgentsMesh and WFGY ProblemMap: repository links no longer available
 - Added Archify to Agent Skills: open-source interactive diagramming skill with 10 diagram types, offline Direct Edit, `.excalidraw`/`.pptx` export, and PR drift guard
