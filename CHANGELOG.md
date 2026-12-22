@@ -3,6 +3,23 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Removed audiocraft from AI Music & Sound Effects: unmaintained since early 2025
+- Removed Udio from AI Music & Sound Effects: music downloads disabled since the Oct 2025 settlement; pivoted to a licensed remix community
+- Removed Stable Diffusion webui from AI Image Creation and UI Design: unmaintained since 2024; ComfyUI added as the modern replacement
+- Added ComfyUI to AI Image Creation and UI Design: open-source node-based workflow engine for image and video generation
+- Added OpenHands to AI Agent: open-source autonomous software-engineering agent
+- Added LM Studio to LLM Inference & Deployment: desktop GUI for running local LLMs
+- Added n8n to Agent Frameworks & Runtimes: self-hostable visual workflow-automation platform with AI-agent and LLM-chain nodes
+- Added mem0 to Agent Memory & Context: open-source memory layer for production agents
+- Added Crawl4AI to Browser & Computer Automation: open-source LLM-friendly web crawler
+- Added PaddleOCR to OCR: open-source OCR toolkit from Baidu PaddlePaddle
+- Added GPT-SoVITS to Voice Cloning & Conversion: open-source few-shot voice-cloning toolchain
+- Added Gamma to General LLM Applications: AI-native presentation and document generator
+- Added Granola to General LLM Applications: bot-free AI meeting notepad
+- Added krea.ai to Video Creation in the English README to match the Chinese version
+- Renamed Topaz Photo AI to Topaz Photo and Topaz Video AI to Topaz Video: legacy perpetual-license apps discontinued in Sept 2025
+- Repointed the Morphik.ai link to its GitHub repository (morphik-core)
+- Polished descriptions of Claude, Kimi Chat, Perplexity, Phosphene, vLLM, Manus, Bolt.new, Grok Voice 3.0, and Devin for lasting differentiators over version/price announcements
 - Updated the Text to Speech section: marked SeedTTS and ElevenLabs as top picks and expanded their descriptions
 - Updated the Claude entry to Opus 5.6 and Sonnet 5.6
 - Removed AgentsMesh and WFGY ProblemMap: repository links no longer available
