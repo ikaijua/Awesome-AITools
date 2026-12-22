@@ -502,8 +502,8 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
-| 🌟 SeedTTS（豆包语音合成） | 字节跳动火山引擎的语音合成大模型，2026 年 12 月发布 **3.0**：千种音色、上百语种与方言，支持情感控制、声音复刻（含方言克隆）与指令式配音；2.0 在 SuperCLUE 语音合成竞技场排名第一，中文韵律与情感表达业界领先。网页即开即用并提供 API（含免费试用额度），适合短视频配音、有声书与语音 Agent。 | [URL](https://www.volcengine.com/product/tts) | 免费额度/付费 |
-| 🌟 elevenlabs | 多语言文字转语音服务的标杆，旗舰 **Eleven v4**（90+ 语言）能从文本语境理解语调、节奏与情感，支持 [whispers] 等内联音频标签与多角色对话；**v4 Turbo** 约 100ms 延迟面向实时对话；另有专业音色克隆、视频配音（Dubbing v2）、Voice Design 文字生成音色与 Lipsync，Artificial Analysis TTS 榜排名第一。 | [URL](https://elevenlabs.io/) | 免费/付费 |
+| 🌟 SeedTTS（豆包语音合成） | 字节跳动火山引擎的语音合成大模型，2026 年 12 月发布 **3.0**：千种音色、上百语种与方言，支持情感控制、声音复刻（含方言克隆）与指令式配音；2.0 在 SuperCLUE 语音合成竞技场排名第一，中文韵律与情感表达业界领先。网页即开即用并提供 API（含免费试用额度），适合短视频配音、有声书与语音 Agent。 | [URL](https://www.volcengine.com/product/tts) [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/2200) | 免费额度/付费 |
+| 🌟 elevenlabs | 多语言文字转语音服务的标杆，旗舰 **Eleven v4**（90+ 语言）能从文本语境理解语调、节奏与情感，支持 [whispers] 等内联音频标签与多角色对话；**v4 Turbo** 约 100ms 延迟面向实时对话；另有专业音色克隆、视频配音（Dubbing v2）、Voice Design 文字生成音色与 Lipsync，Artificial Analysis TTS 榜排名第一。 | [URL](https://elevenlabs.io/) [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/2201) | 免费/付费 |
 | 豆包工作 | 字节跳动的办公 Agent，本身不是专门的配音工具，但能直接把讲稿、文档转成配音：做 PPT 或讲解视频时按脚本分段合成旁白、导出音频文件（如 voiceover.wav / mp3），配音与字幕、画面一次对齐，省掉另找 TTS 工具这一步。音色取决于它调用的语音模型，官网功能页未单独列出该能力。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/944) | [URL](https://www.doubao.com/work) | 免费/付费 |
 | 海螺语音 | 提供 17 种语言、多种口音的 300 多种声音，涵盖多种风格和年龄段|[URL](https://hailuoai.com/audio)|免费/付费|
 | 剪映 |文本朗读有很多的音色选择|[URL](https://www.capcut.cn/)|免费/付费|
