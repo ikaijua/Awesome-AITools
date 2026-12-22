@@ -502,6 +502,8 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
+| 🌟 SeedTTS（豆包语音合成） | 字节跳动火山引擎的语音合成大模型，2026 年 12 月发布 **3.0**：千种音色、上百语种与方言，支持情感控制、声音复刻（含方言克隆）与指令式配音；2.0 在 SuperCLUE 语音合成竞技场排名第一，中文韵律与情感表达业界领先。网页即开即用并提供 API（含免费试用额度），适合短视频配音、有声书与语音 Agent。 | [URL](https://www.volcengine.com/product/tts) | 免费额度/付费 |
+| 🌟 elevenlabs | 多语言文字转语音服务的标杆，旗舰 **Eleven v4**（90+ 语言）能从文本语境理解语调、节奏与情感，支持 [whispers] 等内联音频标签与多角色对话；**v4 Turbo** 约 100ms 延迟面向实时对话；另有专业音色克隆、视频配音（Dubbing v2）、Voice Design 文字生成音色与 Lipsync，Artificial Analysis TTS 榜排名第一。 | [URL](https://elevenlabs.io/) | 免费/付费 |
 | 豆包工作 | 字节跳动的办公 Agent，本身不是专门的配音工具，但能直接把讲稿、文档转成配音：做 PPT 或讲解视频时按脚本分段合成旁白、导出音频文件（如 voiceover.wav / mp3），配音与字幕、画面一次对齐，省掉另找 TTS 工具这一步。音色取决于它调用的语音模型，官网功能页未单独列出该能力。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/944) | [URL](https://www.doubao.com/work) | 免费/付费 |
 | 海螺语音 | 提供 17 种语言、多种口音的 300 多种声音，涵盖多种风格和年龄段|[URL](https://hailuoai.com/audio)|免费/付费|
 | 剪映 |文本朗读有很多的音色选择|[URL](https://www.capcut.cn/)|免费/付费|
@@ -509,9 +511,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | 微软Azure 文本转语音| 微软的云端语音合成服务（现官方名 Azure Speech in Foundry Tools，已并入 Azure AI Foundry），仍是中文配音最常用的选择之一，包括自媒体配音最常见的云希和晓晓的声音；<br>效果演示：[痕继痕迹:啊？这是AI合成的？- 盘点那些超逼真的AI语音！](https://www.bilibili.com/video/BV1DC411G7Av/)| [URL](https://speech.microsoft.com/portal/voicegallery) |免费/付费|
 | FireRedTTS‑2 |FireRedTTS‑2 是一种用于多说话人对话生成的长格式流式 TTS 系统，可提供稳定、自然的语音，具有可靠的说话人切换和上下文感知的韵律。小红书开源的。|[URL](https://github.com/FireRedTeam/FireRedTTS2)|免费|
 | TTS-Online | 提供超过160种声音选项 美真人配音选择，包含主流的小帅 小美 微软的一些语音，如果你是二次元游戏迷之类网站还提供超过1000+的动漫游戏角色的声音。网站可以提供api。分享者：[issue](https://github.com/ikaijua/Awesome-AITools/issues/31) | [URL](https://www.ttson.cn/)|免费 |
-| 火山引擎TTS| 火山引擎的语音合成| [URL](https://www.volcengine.com/product/tts)|付费|
 | 配音神器 | 有网页端、windows客户端工具，使用比较方便 |[URL](https://peiyinshenqi.club/)|免费/付费|
-| elevenlabs | 多语言文字转语音服务，旗舰 **Eleven v4** 支持表现力语音合成与多角色对话。 | [URL](https://elevenlabs.io/) | 免费/付费 |
 |QwenAudio/CosyVoice|阿里开源的TTS模型|[GitHub](https://github.com/QwenAudio/CosyVoice) ![GitHub Repo stars](https://img.shields.io/github/stars/QwenAudio/CosyVoice?style=social)|免费|
 | fish-speech | 输入 10 到 30 秒声音样本即可生成高质量 TTS 输出。已归入 Fish Audio 品牌线：开源主线 Fish Audio S2 / S2-Pro，云端 API 旗舰 S2.1 Pro（83 语种）；旧 Fish Speech 1.5 已停止演进。 | [GitHub](https://github.com/fishaudio/fish-speech) ![GitHub Repo stars](https://img.shields.io/github/stars/fishaudio/fish-speech?style=social) | 免费 |
 | open-mmlab/Amphion | 开源音频、音乐和语音生成工具包， 在线使用：https://huggingface.co/amphion<br> 文章介绍：机器之心：[霉霉演唱《稻香》，国内团队的Amphion音频生成火了](https://mp.weixin.qq.com/s/2oR7tu-ltnXnZqNCi-unlA) | [GitHub](https://github.com/open-mmlab/Amphion) ![GitHub Repo stars](https://img.shields.io/github/stars/open-mmlab/Amphion?style=social) | 免费 |

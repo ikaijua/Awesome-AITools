@@ -485,10 +485,11 @@ Store and retrieve historical memory, and build context from codebases and knowl
 
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
+| 🌟 SeedTTS (Volcano Engine) | ByteDance Volcano Engine's speech-synthesis model family. **SeedTTS 3.0** (Dec 2026) offers thousands of voices across 100+ languages and dialects, with emotion control, voice cloning (including dialect cloning), and instruction-driven delivery; SeedTTS 2.0 ranks #1 on the SuperCLUE TTS arena, leading in Chinese prosody and emotional expression. Web playground plus API with free trial quota; suits short-video narration, audiobooks, and voice agents. | [URL](https://www.volcengine.com/product/tts) | Free quota/Paid |
+| 🌟 elevenlabs | The benchmark for multilingual text-to-speech. Its flagship **Eleven v4** (90+ languages) reads tone, pacing, and emotion from context, follows inline audio tags like [whispers], and handles multi-speaker dialogue; **v4 Turbo** (~100 ms) targets real-time agents. Professional voice cloning, Dubbing v2, Voice Design text-to-voice, and Lipsync round out a one-stop spoken-audio stack; #1 on the Artificial Analysis TTS ranking. | [URL](https://elevenlabs.io/) | Free/Paid |
 | IndexTTS | Bilibili's open-source industrial-grade controllable zero-shot text-to-speech system. Current flagship: **IndexTTS-2.5** supports Chinese, English, Japanese, Spanish, and Arabic with emotion control, speaking-speed control, and Pinyin/CMU/Japanese-Kana pronunciation control. Faster inference than 2.0; deployable via vLLM.<br>Online Demo: https://huggingface.co/spaces/IndexTeam/IndexTTS-2.5-Demo<br>Paper: https://arxiv.org/abs/2601.03888 | [GitHub](https://github.com/index-tts/index-tts) ![GitHub Repo stars](https://img.shields.io/github/stars/index-tts/index-tts?style=social) | Free |
 | Azure Text to speech| Microsoft's cloud text-to-speech service (now Azure Speech in Foundry Tools, part of Azure AI Foundry)| [URL](https://speech.microsoft.com/portal/voicegallery) |Paid / 500,000 characters per month free|
 | Hailuo AI Text to Speech | Offer over 300 voices in 17 languages and multiple accents, covering a wide range of styles and age groups to provide the voice effects you need.|[URL](https://www.hailuo.ai/audio)|Limited-time Free|
-| elevenlabs | Multilingual text-to-speech service. Its flagship **Eleven v4** supports expressive speech and multi-speaker dialogue. | [URL](https://elevenlabs.io/) | Free/Paid |
 
 ### Voice Cloning & Conversion
 
