@@ -3,6 +3,23 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added Zed to Coding Agents: open-source GPU-rendered Rust editor with a native agent and ACP support for external agents (Claude Code, Codex)
+- Added gptme to AI Agent: terminal personal agent with local tools, cross-harness memory and sandboxed execution
+- Added CodeRabbit to Code Review & Development Utilities: category-leading AI PR review extended to agentic change management
+- Added OpenAI Agents SDK and smolagents to Agent Frameworks & Runtimes: minimal code-first frameworks (smolagents ships a sandboxed-execution note)
+- Added Agent-S and Midscene.js to Browser & Computer Automation: an OSWorld-leading open computer-use agent and vision-driven natural-language UI automation
+- Added Zep / Graphiti to Agent Memory & Context: temporal knowledge-graph memory that tracks how facts change over time
+- Added Exa to AI Infrastructure Platform: neural search and crawl API built as the grounding layer for agents
+- Added KTransformers to LLM Inference & Deployment: CPU+GPU heterogeneous inference for ultra-large MoE models on commodity hardware
+- Added GPT Researcher to Academic research: autonomous multi-agent pipeline producing cited long-form reports
+- Added docling to OCR: LF AI & Data-governed document-parsing toolkit, the emerging RAG-ingestion standard
+- Added SillyTavern to General LLM Applications: dominant open-source LLM frontend for character roleplay and long-form chat
+- Added Qwen-Image to AI Image Creation and UI Design: Alibaba open-weights family unifying generation and editing with native transparent PNG
+- Added LTX-Video to Video Creation: Lightricks open-weights model generating synchronized audio+video with native multishot
+- Added Fish Speech / OpenAudio to Voice Cloning & Conversion: top-ranked open TTS with instant voice cloning, tied with ElevenLabs on TTS Arena (replaces the CN-only fish-speech TTS stub)
+- Added Parakeet to Speech Recognition & Subtitles: NVIDIA open-weight ASR beating Whisper large-v3 accuracy at much faster CPU speed
+- Added YuE to AI Music & Sound Effects: open-source full-song generation, the leading open Suno alternative
+- Polished descriptions of ollama, Dify, Midjourney, whisper and suno.ai to lead with differentiators
 - Added Amp and v0 to Coding Agents: an agentic harness billed by model API usage with remote orbs sandboxes, and Vercel's prompt-to-UI standard
 - Added Factory AI to AI Agent: autonomous SDLC engineering agents (Droids) and a main Devin competitor
 - Added Pydantic AI and agno to Agent Frameworks & Runtimes: a type-safe validation-first framework and an ultra-lightweight framework with AgentOS deployment
