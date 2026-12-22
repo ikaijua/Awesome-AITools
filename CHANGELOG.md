@@ -3,7 +3,15 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
-- Added DSH Explore to LLM Prompts for drafting remix prompts from interactive projects with creator credits (both EN/CN)
+- Updated the Text to Speech section: marked SeedTTS and ElevenLabs as top picks and expanded their descriptions
+- Updated the Claude entry to Opus 5.6 and Sonnet 5.6
+- Removed AgentsMesh and WFGY ProblemMap: repository links no longer available
+- Added Archify to Agent Skills: open-source interactive diagramming skill with 10 diagram types, offline Direct Edit, `.excalidraw`/`.pptx` export, and PR drift guard
+- Added Phosphene to Video Creation: open-source native Apple Silicon MLX offline video, image, speech, and music studio with local MCP server (both EN/CN)
+- Refreshed flagship and everyday models across ChatGPT, Gemini, GLM, Qwen, DeepSeek, and Hunyuan; removed references to deprecated Argon and stale preview/deprecation dates
+- Updated image and video model entries to GPT Image 2.6, Nano Banana 3, FLUX 3.1, Midjourney V9, Seedance 2.6, and Kling 4.5 Preview
+- Added Modern Web Guidance to Agent Skills: cross-browser web best-practice skills with live Baseline compatibility data
+- Added DSH Explore to LLM Prompts.
 - Added llama.cpp to LLM Inference & Deployment: foundational C/C++ inference engine and creator of the GGUF format
 - Added AutoDL to AI Infrastructure Platform: hourly GPU compute rental with pre-built ML images
 - Added Featherless.ai to AI Infrastructure Platform: serverless open-model inference via an OpenAI-compatible API
