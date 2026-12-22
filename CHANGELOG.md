@@ -3,6 +3,20 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added Cline to Coding Agents: open-source BYOK coding agent with Plan/Act approvals and the largest MCP ecosystem in its class
+- Added Goose to AI Agent: Block's open-source local-first agent with 85+ LLM providers and MCP as core architecture
+- Added Gemini CLI to AI Agent: Google's open-source terminal agent with generous free quotas and 1M context
+- Added CrewAI and Google ADK to Agent Frameworks & Runtimes: role-based multi-agent orchestration and Google's five-language agent framework
+- Added Stagehand, Skyvern and Camoucat to Browser & Computer Automation: controllable AI browser SDK, AI-native RPA and a Firefox-based anti-detect browser
+- Added Recraft and Krita AI Diffusion to AI Image Creation and UI Design
+- Added Vidu, Captions and OpusClip to Video Creation
+- Added Kokoro and F5-TTS to Text to Speech (TTS); F5-TTS weights are CC-BY-NC (non-commercial)
+- Added ACE-Step to AI Music & Sound Effects: open-source text-to-music model that runs on 4GB VRAM
+- Added Kyutai to Speech Processing & Translation: fully open real-time speech stack (Moshi, STT, Pocket TTS, Hibiki)
+- Added RAGFlow and Copilot for Obsidian to General LLM Applications
+- Added Context7 MCP to Office Collaboration CLI / MCP
+- Expanded descriptions of GitHub Copilot, Z-Image, civitai, PixVerse, whisperX and Mastra to lead with differentiators
+- Updated the Understand Anything link to its new KnowifyLab organization
 - Removed audiocraft from AI Music & Sound Effects: unmaintained since early 2025
 - Removed Udio from AI Music & Sound Effects: music downloads disabled since the Oct 2025 settlement; pivoted to a licensed remix community
 - Removed Stable Diffusion webui from AI Image Creation and UI Design: unmaintained since 2024; ComfyUI added as the modern replacement
