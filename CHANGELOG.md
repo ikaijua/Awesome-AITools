@@ -3,6 +3,13 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added Amp and v0 to Coding Agents: an agentic harness billed by model API usage with remote orbs sandboxes, and Vercel's prompt-to-UI standard
+- Added Factory AI to AI Agent: autonomous SDLC engineering agents (Droids) and a main Devin competitor
+- Added Pydantic AI and agno to Agent Frameworks & Runtimes: a type-safe validation-first framework and an ultra-lightweight framework with AgentOS deployment
+- Added Jan, LibreChat and Anything-LLM to General LLM Applications: offline desktop client, self-hosted multi-user platform, and local-first all-in-one workspace
+- Added InvokeAI and Draw Things to AI Image Creation and UI Design
+- Added HunyuanVideo to Video Creation: Tencent's open-weights video base model (community license excludes some regions)
+- Polished descriptions of Cherry Studio, LangChain, AgentScope, CapCut and Morphik.ai to lead with differentiators
 - Added Cline to Coding Agents: open-source BYOK coding agent with Plan/Act approvals and the largest MCP ecosystem in its class
 - Added Goose to AI Agent: Block's open-source local-first agent with 85+ LLM providers and MCP as core architecture
 - Added Gemini CLI to AI Agent: Google's open-source terminal agent with generous free quotas and 1M context
