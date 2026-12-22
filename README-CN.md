@@ -314,6 +314,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | ArtificialWatch | 新 AI 模型发布即时提醒，覆盖各大实验室。每 60 秒扫描厂商 API，只有新模型真正响应 API 请求才会提醒；公开记录每次发布的首次发现与确认时间。邮件和推送提醒免费，付费方案增加短信和电话提醒。 | [官网](https://artificialwatch.com) | 免费/付费 |
 | NeoLabs | 按估值对 100+ 家 AI 研究实验室做的主观排名，给出清晰的「neolab」定义（顶尖研究员、重算力、无显著营收、$2.5 亿+ 融资），并对每家是否契合逐一判定。快速看清谁在造前沿模型、实验室格局如何演化。 | [官网](https://debarghyadas.com/neolabs/) | 免费 |
 | AIHOT | 跟踪中文 AI 行业动态，把同一事件的不同报道合成可追踪的时间线，保留原文入口，并提供日报、周报和月报。 | [官网](https://aihot.news/) | 免费 |
+| AIBuy | 面向中文用户的免费免登录 AI 订阅实时比价与防骗避坑情报站：实时聚合 ChatGPT / Claude / Gemini / Grok / Codex 等 73 个规格的 4,800+ 条在售渠道报价，提供跑付通道稳定性社区投票、带截图证据的防骗黑名单检索及 480+ 实用 AI 工具导航，并每 6 小时在 GitHub 开源同步结构化行情快照与黑名单。 | [官网](https://aibuy.top)、[GitHub](https://github.com/LaoSun0720/AI-Price-And-Blacklist-CN) ![GitHub Repo stars](https://img.shields.io/github/stars/LaoSun0720/AI-Price-And-Blacklist-CN?style=social) | 免费 |
 
 ### AI 安全与逆向工程
 | 名称 | 说明 | 链接 | 费用 |
