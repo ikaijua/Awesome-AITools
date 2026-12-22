@@ -523,6 +523,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Stable Audio | AI music and sound-effect generation by Stability AI — full-length tracks and SFX from text prompts. Current generation **Stable Audio 3.0** (released May 20, 2026). | [URL](https://www.stableaudio.com/) | Free/Paid |
 | OptimizerAI | Sound effect generation. [Official Introduction](https://twitter.com/OptimizerAI/status/1779881263358419243) | [URL](https://www.optimizerai.xyz/) | Free/Paid |
 | SFX Engine | AI Sound effect generation. | [URL](https://sfxengine.com/) | Free/Paid |
+| Grok Music | All-in-one AI music generator and vocal cover studio powered by Suno V6, MiniMax, and Mureka — includes lyrics-to-song, AI covers, song extension, add vocals/instrumental, and 12-stem splitting. | [URL](https://grokmusic.io/) | Free/Paid |
 
 ### Video Content Summary
 | Name | Description | Links | Fees |
