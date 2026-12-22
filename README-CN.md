@@ -497,6 +497,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | 飞书妙记 | 上传视频或音频即可转录为文字（官方名「妙记」，非「秒记」），可一键导出到飞书文档。处理速度很快：近 2 小时的视频约 6 分钟完成。 | [URL](https://www.feishu.cn/product/minutes) | 免费，有企业付费版 |
 | 通义听悟 | 阿里旗下的语音转录应用 | [URL](https://tingwu.aliyun.com/) | 免费/付费 |
 |阿里云智能语音交互-语音识别API|试用版3个月免费试用期，录音文件识别免费额度:2小时/日|[URL](https://ai.aliyun.com/nls)|免费/付费|
+| Cue by Sophon | 面向 macOS 13+（Apple 公证）与 Windows 10/11（SSL EV 代码签名）的桌面语音工作区，支持在受支持桌面应用中按键语音输入、端侧 Gemma 4 文本润色、经参会者知情同意的无机器人会议记录，以及结合屏幕或所选上下文的可审阅 AI 任务（美国独立软件公司 Sophon LLC 出品，与 Manus Cue / manus.im 无关）。 | [官网](https://heycue.io/zh) <br> [DeepMind 案例](https://deepmind.google/models/gemma/gemmaverse/cue-ai/) | 免费起步 / 付费订阅 |
 
 ### 语音合成（TTS）
 
