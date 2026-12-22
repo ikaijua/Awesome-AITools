@@ -137,6 +137,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | Gemini Decisions API | Google 的多模态决策 API，返回是非、多选、标准评分及概率、置信度。可对同一份文本、图像、音频、视频或 PDF 同时评估多个问题，适用于 Agent 路由、规则检查及内容评分。 | [官方介绍及定价](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/) [API 文档](https://ai.google.dev/gemini-api/docs/decisions) | $0.10；有免费额度 |
 | Microsoft-Decision-1 | 微软的决策打分模型，不生成文本，直接返回固定选项的校准概率。通过 Microsoft Foundry 与 OpenRouter 提供分类、路由、优先级排序及验证能力。 | [Foundry](https://azure.microsoft.com/en-us/products/ai-foundry) [OpenRouter 及定价](https://openrouter.ai/microsoft/microsoft-decision-1) | OpenRouter：$0.042 |
 | Cloudflare Clef | Workers AI 上的决策模型族，返回类型化判断与选项概率。提供多模态评估及低延迟 Flash 版本，适合与 Cloudflare 托管工作流集成。 | [Workers AI](https://developers.cloudflare.com/workers-ai/models/clef/) [定价](https://developers.cloudflare.com/workers-ai/platform/pricing/) | $0.038–0.24（按型号）；有免费额度 |
+| JevModel | 独立运营的多模型 System One 决策平台（非 TypeSafe、Google、OpenAI 或微软官方），提供 `POST /v1/systemone` API、交互 Playground、批量评测及 Remote MCP（`https://jevmodel.org/mcp`）。共享一份输入 token 余额调用 11 个在线决策模型（`1×`–`4×` 倍率，输出恒为 `$0`）。 | [官网](https://jevmodel.org/zh/) [定价](https://jevmodel.org/zh/pricing/) [评测](https://jevmodel.org/benchmarks/) [GitHub](https://github.com/ACs-del/jev-mcp-starter) | 注册送 10 万 tokens；永久包 $3.90 / ¥19 起 |
 
 ### 大语言模型排行榜
 | 名称 | 说明 | 链接 | 费用 |
