@@ -191,6 +191,9 @@ Zapply 提供：
 | GitHub Copilot | GitHub 推出的代码编写助手，现已支持 OpenAI、Anthropic、Gemini 等厂商模型逐任务切换 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1466) | [URL](https://github.com/features/copilot) | 免费/付费 |
 | Qoder | 阿里云推出的 AI 智能编程助手与智能体产品族，主打“自主编程新范式”。通过多智能体协同、长时委派执行、记忆与知识引擎，与代码库和工具链深度连接，围绕真实任务持续完成理解、规划、执行、验证与迭代。<br>产品包括 Qoder Desktop（自主开发工作台）、QoderWork（本地 AI 工作搭子）、QoderWake（数字员工）、Qoder CLI（终端原生编程搭档/智能体引擎）以及面向企业的 Cloud Agents 云端托管平台。 [对比](https://github.com/ikaijua/Awesome-AITools/discussions/1117) [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1475) | [URL](https://qoder.com.cn/) | 免费/付费 |
 | Bolt.new | StackBlitz 推出的浏览器端 AI 全栈应用构建工具——用自然语言描述需求，AI 智能体直接在浏览器内脚手架、运行并部署完整应用。基于 WebContainers 在浏览器中运行真实 Node.js，无需本地环境或云虚拟机。免费档 / Pro $25 每月 / Teams $30 每人每月 / Enterprise 定制；开源姊妹版 bolt.diy 支持自带 API Key。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1470) | [URL](https://bolt.new/) | 免费/付费 |
+| OpenHands | All Hands AI（原 OpenDevin）开源（MIT）的自主软件工程平台。每个任务在沙箱化的 Agent 运行时中执行：阅读代码库、运行命令、使用浏览器并提交 PR，是自主修复 issue 的领先开源替代方案；可自托管，也提供托管云服务。 | [GitHub](https://github.com/All-Hands-AI/OpenHands) ![GitHub Repo stars](https://img.shields.io/github/stars/All-Hands-AI/OpenHands?style=social) | 免费/付费 |
+| Cline | 开源（Apache-2.0）的 VS Code / JetBrains 自主编程 Agent：Plan/Act 双模式让你在审批中掌控文件修改与命令执行，内置规模最大的 MCP 市场扩展工具。自带 API Key 使用，另提供 CLI、桌面应用与 SDK。 | [GitHub](https://github.com/cline/cline) ![GitHub Repo stars](https://img.shields.io/github/stars/cline/cline?style=social) | 免费 |
+| SWE-agent | 普林斯顿大学开源的 Agent 框架，其提出的 Agent-Computer Interface 已成为行业范式：Agent 通过结构化命令操作计算机（Shell、编辑器、浏览器），端到端解决 GitHub issue。适合自动化修 issue、接入 CI 与可复现的 Agent 研究。 | [GitHub](https://github.com/SWE-agent/SWE-agent) ![GitHub Repo stars](https://img.shields.io/github/stars/SWE-agent/SWE-agent?style=social) | 免费 |
 
 ### 代码审查与开发辅助
 
@@ -219,6 +222,7 @@ Zapply 提供：
 | musistudio/claude-code-router | 一个强大的路由工具，可将Claude Code请求路由到不同模型并自定义任何请求。支持多提供商路由、请求/响应转换、动态模型切换、CLI模型管理和GitHub Actions integration。 |[GitHub](https://github.com/musistudio/claude-code-router) ![GitHub Repo stars](https://img.shields.io/github/stars/musistudio/claude-code-router?style=social)|免费|
 | CLI Printing Press | 开源生成器，可为任意 API 生成面向 Agent 的 Go 命令行工具，并同时生成 Claude Code Skill 和 MCP 服务器。支持官方文档、OpenAPI 规范，也能从浏览器流量中捕获网站未公开的 API。生成前会先研究该 API 已有的社区 CLI 和 MCP 服务器。生成的 CLI 会把数据同步到本地 SQLite，支持离线搜索、组合查询，所有命令都支持 `--json` 输出。通过 Claude Code 或 Codex 中的 `/printing-press <api>` Skill 使用，需要本地安装 Go。 | [URL](https://printingpress.dev) [GitHub](https://github.com/mvanhorn/cli-printing-press) ![GitHub Repo stars](https://img.shields.io/github/stars/mvanhorn/cli-printing-press?style=social) | 免费 |
 | TestMu AI Test Manager | TestMu AI（原 LambdaTest）推出的 AI 原生测试用例管理工具：可根据文本、Jira 工单、PDF、图片、音频或视频生成结构化测试用例（含步骤、预期结果和优先级）；可将测试与 Jira、Azure DevOps、GitHub、GitLab 中的缺陷、需求和功能关联；支持从 TestRail、Zephyr、Xray、qTest 迁移。 | [URL](https://www.testmuai.com/test-manager/) | 免费/付费 |
+| Playwright MCP | 微软官方的 Playwright MCP 服务器：让 AI 编程智能体用自然语言驱动 Playwright，运行端到端测试、验证 UI 行为、截图并在真实浏览器中调试页面，是智能体驱动的 QA 工作流的标准工具。 | [GitHub](https://github.com/microsoft/playwright-mcp) ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/playwright-mcp?style=social) | 免费 |
 
 ### Agent 工作台与协作
 
@@ -253,6 +257,8 @@ Zapply 提供：
 | Conductor | 源自 Netflix 的开源 durable workflow engine，现聚焦 AI Agent 编排。提供事件驱动执行、持久化状态、重试/超时、14+ LLM 提供商、MCP 工具调用、function calling、人工审批以及面向 RAG 的向量数据库集成。在 Netflix、Tesla、LinkedIn、J.P. Morgan 生产环境使用。 | [GitHub](https://github.com/conductor-oss/conductor) ![GitHub Repo stars](https://img.shields.io/github/stars/conductor-oss/conductor?style=social) | 免费 |
 |deer-flow|字节跳动开源的长时程 SuperAgent harness，可编排子代理、记忆、沙箱、工具、技能和消息网关，完成研究、编程与内容创作等长时间任务。基于 LangGraph/LangChain 构建，提供 Web UI 并支持多种大语言模型。|[GitHub](https://github.com/bytedance/deer-flow) ![GitHub Repo stars](https://img.shields.io/github/stars/bytedance/deer-flow?style=social)|免费|
 | AX | Google 开源的 agentic 编排运行时，定位"Agent 时代的 Kubernetes"。通过声明式 YAML 清单（Workspace、Task、Model）定义任务，沙箱隔离执行，支持 CPU/内存限制、`ax suspend/resume` 暂停恢复和 SSH 调试；单集群设计目标支撑十亿级自主 Agent 工作负载。尚处早期，正式发布前可能有破坏性变更。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1050) | [GitHub](https://github.com/google/ax) ![GitHub Repo stars](https://img.shields.io/github/stars/google/ax?style=social) | 免费 |
+| smolagents | Hugging Face 的极简 code-first Agent 库：Agent 直接编写并执行 Python 工具调用而非生成 JSON，循环过程可审计、易组合；与 HF 生态共享工具，支持多智能体编排与沙箱化执行。 | [GitHub](https://github.com/huggingface/smolagents) ![GitHub Repo stars](https://img.shields.io/github/stars/huggingface/smolagents?style=social) | 免费 |
+| Letta | MemGPT（UC Berkeley 研究项目）团队开源（Apache-2.0）的有状态 Agent 运行时。为 Agent 提供分层持久记忆，跨会话记住用户；提供 Letta Code 智能体 CLI、用于调试的 ADE（Agent 开发环境）以及部署长时运行 Agent 的服务端。 | [GitHub](https://github.com/letta-ai/letta) ![GitHub Repo stars](https://img.shields.io/github/stars/letta-ai/letta?style=social) | 免费 |
 
 ### 浏览器与计算机自动化
 
@@ -269,6 +275,8 @@ Zapply 提供：
 | bb-browser | 使 AI 智能体能够控制您的真实 Chrome 浏览器会话，利用现有的登录状态访问网站，无需 API。 | [GitHub](https://github.com/epiral/bb-browser) ![GitHub Repo stars](https://img.shields.io/github/stars/epiral/bb-browser?style=social) | 免费 |
 | Chrome DevTools MCP | Chrome DevTools 官方提供的 Model Context Protocol 服务器，让 AI 编程智能体（如 Claude Code、Gemini CLI）能够控制和检查正在运行的 Chrome 浏览器，支持性能追踪分析、网络请求调试、截图捕获和控制台日志查看，帮助 AI 更好地运行、测试和调试代码。 | [GitHub](https://github.com/ChromeDevTools/chrome-devtools-mcp) ![GitHub Repo stars](https://img.shields.io/github/stars/ChromeDevTools/chrome-devtools-mcp?style=social) | 免费 |
 | Firecrawl | 面向 AI 智能体的开源上下文 API（AGPL-3.0，核心可自托管）：搜索网页（可按需返回完整页面内容），把任意 URL 抓取为干净的 Markdown 或结构化 JSON，解析 PDF 等文档，爬取整站，获取站点全部 URL，在真实浏览器中与页面交互（点击、填写表单、处理动态页面），运行智能体任务做多来源调研，并监控页面变化。可通过托管 API、Python / Node SDK、CLI 使用，也可通过 [MCP 服务器](https://github.com/firecrawl/firecrawl-mcp-server) 接入 Claude Code、Cursor 等 MCP 客户端，或为编程智能体安装 [Firecrawl Skills](https://github.com/firecrawl/skills)。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1619) | [URL](https://www.firecrawl.dev/?utm_source=awesome-aitools&utm_medium=integration) [GitHub](https://github.com/firecrawl/firecrawl) ![GitHub Repo stars](https://img.shields.io/github/stars/firecrawl/firecrawl?style=social) | 免费/付费 |
+| Stagehand | Browserbase 开源的 TypeScript AI 浏览器 SDK，用 act / extract / observe 三个原语把自然语言转成可靠的浏览器自动化，兼具 DOM 级确定性；可配合 Browserbase 托管浏览器扩展到生产规模。 | [GitHub](https://github.com/browserbase/stagehand) ![GitHub Repo stars](https://img.shields.io/github/stars/browserbase/stagehand?style=social) | 免费/付费 |
+| Skyvern | 开源的视觉驱动浏览器自动化：用计算机视觉 + 大模型替代脆弱的 CSS selector，完成网页导航、表单填写、2FA 与验证码处理及结构化数据提取，适合表单密集的传统后台业务流程；支持云端与自托管。 | [GitHub](https://github.com/Skyvern-AI/skyvern) ![GitHub Repo stars](https://img.shields.io/github/stars/Skyvern-AI/skyvern?style=social) | 免费/付费 |
 
 ### Agent 记忆与上下文
 
