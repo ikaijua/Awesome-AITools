@@ -225,7 +225,7 @@ Zapply 提供：
 
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
-| OpenDots | 🌱 CopilotKit 开源的 AI 智能体工作空间模板（OpenAI Dots 的自托管替代）。可为每个 Dot 配置独立计算机、浏览器/文件/终端权限、MCP 工具与 Slack/通话集成；支持 Spaces 文档协作、后台任务、人工审批后保存。需自部署并接入 CopilotKit Intelligence 与 OpenAI 兼容模型。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1212) | [GitHub](https://github.com/CopilotKit/OpenDots) ![GitHub Repo stars](https://img.shields.io/github/stars/CopilotKit/OpenDots?style=social) | 免费 |
+| OpenBot | CopilotKit 开源、可自托管的 Agent 平台，是已停止维护的 OpenDots 的继任者（OpenDots 现作为 OpenBot 的一个皮肤提供）。可运行常驻的 AI 同事，在文字、电话和 Slack 之间切换，支持登录、按 Bot 的权限管理与审计轨迹。 | [URL](https://open.bot) [GitHub](https://github.com/CopilotKit/OpenBot) ![GitHub Repo stars](https://img.shields.io/github/stars/CopilotKit/OpenBot?style=social) | 免费 |
 | Paperclip | 🌱 开源 AI 智能体编排平台，将 AI 运营建模为公司组织。可定义组织架构、汇报关系、预算和治理策略，让智能体在该结构内自主工作。支持 OpenClaw、Claude Code、Codex 等智能体后端。基于心跳机制执行，具备成本控制和审计追踪。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/2236) | [GitHub](https://github.com/paperclipai/paperclip) ![GitHub Repo stars](https://img.shields.io/github/stars/paperclipai/paperclip?style=social) | 免费 |
 | Orca | 🌱 跨平台 Agent Development Environment（ADE），用于编排并行的 AI 编程智能体舰队。可在独立 git worktree 中并排运行 Claude Code、Codex、OpenCode、Pi 及任何 CLI 智能体，对比输出并合并最优解。<br>支持 Mobile Companion、终端分屏、Design Mode（捕获 Chromium UI 元素）、GitHub/Linear 集成、SSH worktrees、AI diff 批注和 Computer Use。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/2238) | [官网](https://www.onorca.dev) [GitHub](https://github.com/stablyai/orca) ![GitHub Repo stars](https://img.shields.io/github/stars/stablyai/orca?style=social) | 免费 |
 | Paseo | 🌱 开源的 Agentic 开发环境，在一个界面中统一接入 Claude Code、Codex、Copilot、OpenCode、Pi、Antigravity、Muse Code 等编程智能体。支持多代理在独立 worktree 中并行运行，内置编排、编辑器、终端、diff、PR、浏览器与插件系统；可自托管、无遥测，覆盖桌面、移动、Web、CLI，并提供 TypeScript SDK。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1216) | [GitHub](https://github.com/getpaseo/paseo) | 免费 |
@@ -506,7 +506,6 @@ Zapply 提供：
 | 剪映 |文本朗读有很多的音色选择|[URL](https://www.capcut.cn/)|免费/付费|
 | IndexTTS | B站开源的工业级可控零样本文本到语音系统。当前旗舰版本 **IndexTTS-2.5** 支持中、英、日、西、阿五种语言，具备情感控制、语速控制、拼音/CMU音标/日语假名发音控制，推理速度优于 2.0，并支持通过 vLLM 部署。在线 Demo: https://huggingface.co/spaces/IndexTeam/IndexTTS-2.5-Demo<br>论文: https://arxiv.org/abs/2601.03888 | [GitHub](https://github.com/index-tts/index-tts) ![GitHub Repo stars](https://img.shields.io/github/stars/index-tts/index-tts?style=social) | 免费 |
 | 微软Azure 文本转语音| 微软的云端语音合成服务（现官方名 Azure Speech in Foundry Tools，已并入 Azure AI Foundry），仍是中文配音最常用的选择之一，包括自媒体配音最常见的云希和晓晓的声音；<br>效果演示：[痕继痕迹:啊？这是AI合成的？- 盘点那些超逼真的AI语音！](https://www.bilibili.com/video/BV1DC411G7Av/)| [URL](https://speech.microsoft.com/portal/voicegallery) |免费/付费|
-| FireRedTTS‑2 |FireRedTTS‑2 是一种用于多说话人对话生成的长格式流式 TTS 系统，可提供稳定、自然的语音，具有可靠的说话人切换和上下文感知的韵律。小红书开源的。|[URL](https://github.com/FireRedTeam/FireRedTTS2)|免费|
 | TTS-Online | 提供超过160种声音选项 美真人配音选择，包含主流的小帅 小美 微软的一些语音，如果你是二次元游戏迷之类网站还提供超过1000+的动漫游戏角色的声音。网站可以提供api。分享者：[issue](https://github.com/ikaijua/Awesome-AITools/issues/31) | [URL](https://www.ttson.cn/)|免费 |
 | 配音神器 | 有网页端、windows客户端工具，使用比较方便 |[URL](https://peiyinshenqi.club/)|免费/付费|
 |QwenAudio/CosyVoice|阿里开源的TTS模型|[GitHub](https://github.com/QwenAudio/CosyVoice) ![GitHub Repo stars](https://img.shields.io/github/stars/QwenAudio/CosyVoice?style=social)|免费|
@@ -560,7 +559,6 @@ Zapply 提供：
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
 |微信|微信对话框中的图片有提取文字的选项，识别效果很好，使用了几次基本没有什么识别错误。<br> [2021-03月份 微信AI对OCR功能的介绍：三年磨一剑——微信OCR图片文字提取](https://mp.weixin.qq.com/s/8Odh9TKKoxIYDpr1h-5Y5Q)||免费|
-|Umi-OCR|开源、免费的离线OCR软件。支持截屏/粘贴/批量导入图片，段落排版/排除水印，扫描/生成二维码。内置多国语言库。|[GitHub](https://github.com/hiroi-sora/Umi-OCR) ![GitHub Repo stars](https://img.shields.io/github/stars/hiroi-sora/Umi-OCR?style=social)|免费|
 |light-ocr|面向 Node.js 和 C++ 的快速离线 OCR，内置 PP-OCRv6 模型和跨平台运行时。|[GitHub](https://github.com/arcships/light-ocr) ![GitHub Repo stars](https://img.shields.io/github/stars/arcships/light-ocr?style=social)|免费|
 |allenai/olmocr|一个用于训练语言模型以处理实际PDF文档的工具包。Demo网址: https://olmocr.allenai.org/|[GitHub](https://github.com/allenai/olmocr) ![GitHub Repo stars](https://img.shields.io/github/stars/allenai/olmocr?style=social)|免费|
 
