@@ -115,7 +115,7 @@ Zapply 提供：
 ### 开源大语言模型
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
-| Qwen 开放权重模型系列 | 阿里云的开放权重 LLM/VLM 系列，覆盖编程、多语言及智能体任务。Qwen4-35B-A3B 支持多模态和 100 万 token 上下文，采用 Apache 2.0；Qwen3.8-Flash-Next 使用 Qwen Community License，许可因型号而异。 | [Qwen4](https://huggingface.co/Qwen/Qwen4-35B-A3B)<br>[Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | 权重免费 / 托管 API 付费 |
+| Qwen 开放权重模型系列 | 🌟 阿里云的开放权重 LLM/VLM 系列，覆盖编程、多语言及智能体任务。Qwen4-35B-A3B 支持多模态和 100 万 token 上下文，采用 Apache 2.0；Qwen3.8-Flash-Next 使用 Qwen Community License，许可因型号而异。 | [Qwen4](https://huggingface.co/Qwen/Qwen4-35B-A3B)<br>[Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | 权重免费 / 托管 API 付费 |
 | DeepSeek 开放权重模型系列 | 🌟 面向推理、编程和智能体任务的模型系列。DeepSeek-V4.1-Flash-1214 支持多模态理解、长上下文和工具调用；电脑操作需配合执行框架与授权。V4 系列及 R1、V3 权重采用 MIT 许可。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1107) | [V4 模型](https://huggingface.co/collections/deepseek-ai/deepseek-v4)<br>[R1](https://github.com/deepseek-ai/DeepSeek-R1)<br>[V3](https://github.com/deepseek-ai/DeepSeek-V3) | 权重免费 / 托管 API 付费 |
 | Kimi 开放权重模型系列 | 🌟 月之暗面的多模态模型系列。Kimi K3.1 Pro 面向编程、知识工作与长程智能体任务，支持 100 万 token 上下文；2.8T 总参数、104B 激活，部署门槛较高。采用 Kimi K3.1 Pro License，部分商业服务需满足额外条件。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1110) | [K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)<br>[K3](https://huggingface.co/moonshotai/Kimi-K3) | 权重免费 / 托管 API 付费；许可有限制 |
 | GLM 开放权重模型系列 | 智谱的开放权重模型系列，面向编程、多模态理解和智能体任务。GLM-5.3-Flash 支持 100 万 token 上下文并采用 MIT 许可；其他型号的许可和部署要求可能不同。 | [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash)<br>[模型系列](https://huggingface.co/zai-org) | 权重免费 / 托管 API 付费 |
