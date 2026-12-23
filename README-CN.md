@@ -375,6 +375,7 @@ Zapply 提供：
 | AkShare | 开源的 Python 金融数据库，提供股票、期货、期权等金融数据接口。主要覆盖中国市场，是 AI 量化交易和金融分析的重要数据源。 | [GitHub](https://github.com/akfamily/akshare) ![GitHub Repo stars](https://img.shields.io/github/stars/akfamily/akshare?style=social) | 免费 |
 | Fincept Terminal | 基于 C++20 + Qt6 的原生金融终端（内嵌 Python）：AGPL-3.0 开源、个人与学术免费，商业版 $15–$45/人/月；集成 100+ 数据源、37 个交易/投资/经济/地缘 AI Agent、多资产量化分析与 MCP 工作流。注意：公开版自 2026 年 6 月起改为每月更新。 | [GitHub](https://github.com/Fincept-Corporation/FinceptTerminal) ![GitHub Repo stars](https://img.shields.io/github/stars/Fincept-Corporation/FinceptTerminal?style=social) | 免费/付费 |
 | AlphaSift | 开源跨市场股票筛选 CLI、零依赖 STDIO MCP 服务与公开 T+N 纸面战绩验证引擎，覆盖 A 股、美、港、日、韩、台、印 7 大市场。将确定性 YAML 因子过滤与行业上限、可选 AI 复核（未消除重大利空在代码层强行封顶 ≤35 分）及零前视 H1→H2 Walk-Forward K 线形态样本外实证相结合。定位为开源投研与量化基准工具，不接实盘下单，未过统计门槛的经典形态保持观察期披露。 | [GitHub](https://github.com/ZhuLinsen/alphasift) ![GitHub Repo stars](https://img.shields.io/github/stars/ZhuLinsen/alphasift?style=social) <br> [公开看板](https://alphasift.zhulinsen.tech/?lang=zh) | 免费 |
+| Vibe-Trading | HKUDS 开源的自然语言量化交易 Agent：一句话描述策略即可生成研报、可回测代码与模拟盘，打通多数多智能体交易框架尚未闭环的「研究→执行」链路。 | [GitHub](https://github.com/HKUDS/Vibe-Trading) ![GitHub Repo stars](https://img.shields.io/github/stars/HKUDS/Vibe-Trading?style=social) | 免费 |
 
 ### AI 图像创作与 UI 设计
 | 名称 | 说明 | 链接 | 费用 |
@@ -442,6 +443,9 @@ Zapply 提供：
 | AutoDL | 国内 GPU 算力租赁云：按小时租 NVIDIA 或国产加速卡，预置 PyTorch、CUDA、LLaMA-Factory、ComfyUI 等镜像，支持网页 JupyterLab、SSH 与远程 IDE，数据集可跨实例挂载。适合学生、个人开发者和小团队低成本做训练、微调或 AIGC 出图，学生认证可享会员折扣；站点与计费面向国内。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1997) | [官网](https://www.autodl.com/) | 付费（按量） |
 | Together AI | 专为生成式 AI 设计的云平台，聚焦开源生成式模型的推理、微调与 GPU 集群部署，比传统云更灵活、可定制；支持 LLaMA、Falcon、FLUX1 等开源模型，可直接调用或上传数据微调。 文章介绍:<br> [Together AI是一个生成式AI服务平台](https://mp.weixin.qq.com/s/qyFPqlotBayTDHaZSmSogw) | [URL](https://www.together.ai/) | 免费/付费 |
 | Featherless.ai | 开源模型无服务器推理平台：一个 OpenAI 兼容 API Key 即可调用 5 万+ 开源模型，无需备卡或下载权重，热门模型无冷启动、上下文最高 256K。提供包月私密聊天档和面向应用 / Agent 的按量预付费档；自述为 Hugging Face 官方推理服务商。无免费档。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1999) | [官网](https://featherless.ai/) | 付费（订阅或预付费） |
+| RAGFlow | 开源 RAG 引擎，核心为 DeepDoc 深度文档理解：保留表格与版式的切块与检索，并提供知识库问答、Agent 与工作流能力；是 Star 数最高的开源 RAG 项目之一，发版活跃。 | [GitHub](https://github.com/infiniflow/ragflow) ![GitHub Repo stars](https://img.shields.io/github/stars/infiniflow/ragflow?style=social) | 免费/付费 |
+| WeKnora | 腾讯开源的 Go 语言大模型知识平台：面向文档与网络信源提供三种模式——RAG 问答、自主 Agent、自维护 Wiki，带 Web 控制台，支持多种嵌入模型与大模型。 | [GitHub](https://github.com/Tencent/WeKnora) ![GitHub Repo stars](https://img.shields.io/github/stars/Tencent/WeKnora?style=social) | 免费 |
+| Opik | Comet 开源（Apache-2.0）的 LLM 追踪与评测平台，以评测见长：内置 LLM-as-judge 指标、数据集、提示词游乐场与 PyTest/CI 集成，同时覆盖智能体全链路可观测性；可自托管，也有托管云。 | [GitHub](https://github.com/comet-ml/opik) ![GitHub Repo stars](https://img.shields.io/github/stars/comet-ml/opik?style=social) | 免费/付费 |
 
 ### GPU 编程
 | 名称 | 说明 | 链接 | 费用 |
@@ -458,6 +462,7 @@ Zapply 提供：
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
 | Unsloth | 开源的 LLM 快速微调与强化学习库——通过手工优化的算子内核降低显存占用和训练时间，支持 Llama、Qwen、DeepSeek 等主流开源模型，提供免费入门 Notebook。 | [GitHub](https://github.com/unslothai/unsloth) ![GitHub Repo stars](https://img.shields.io/github/stars/unslothai/unsloth?style=social) [URL](https://unsloth.ai/) | 免费 |
+| LlamaFactory | 支持 100+ 种 LLM/VLM 的统一微调框架：一套 CLI 或 WebUI 覆盖 LoRA/QLoRA、全参数与多模态微调，数据集与省显存技巧可配置，是开源模型微调的事实标准入口。 | [GitHub](https://github.com/hiyouga/LlamaFactory) ![GitHub Repo stars](https://img.shields.io/github/stars/hiyouga/LlamaFactory?style=social) | 免费 |
 
 ### LLM 推理与部署
 | 名称 | 说明 | 链接 | 费用 |
@@ -571,6 +576,7 @@ Zapply 提供：
 | Lean 4 | 交互式定理证明器 and 函数式编程语言，是 AI 形式化数学研究和自动定理证明的核心基础设施（如 DeepMind 的 AlphaProof 和 DeepSeek-Prover 均基于此）。 | [GitHub](https://github.com/leanprover/lean4) ![GitHub Repo stars](https://img.shields.io/github/stars/leanprover/lean4?style=social) | 免费 |
 | AMiner | AI赋能科技情报挖掘，提供学术搜索、论文检索、专利、文献追踪、学者画像等功能 |[URL](https://www.aminer.cn/)|免费|
 |alphaxiv|一个基于arXiv平台的开放学术讨论社区，允许用户通过替换论文链接域名（arxiv.org替换为alphaxiv.org）直接在论文页面上进行逐行评论、提问和实时互动。并提供了 Ask AI 和 AI 生成文章博客等 AI 功能|[URL](https://www.alphaxiv.org/)|免费|
+| The AI Scientist | Sakana AI 开源的自动化科研 Agent，开创了 AI 自动做科研的方向：自主提出选题、运行实验、撰写并评审论文；当前版本可编排 Claude Code、Codex 等编程智能体走完完整科研循环并自动评测。 | [GitHub](https://github.com/SakanaAI/AI-Scientist) ![GitHub Repo stars](https://img.shields.io/github/stars/SakanaAI/AI-Scientist?style=social) | 免费 |
 
 ### OCR 图像识别
 | 名称 | 说明 | 链接 | 费用 |
