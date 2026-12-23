@@ -108,9 +108,10 @@ Zapply 提供：
 | 通义千问 | 阿里云的 AI 助手，支持问答、写作、联网搜索及多模态资料处理。Qwen4-Max 面向编程、知识工作和智能体任务，模型支持图像与视频理解及最高 100 万 token 上下文；应用功能、额度与百炼 API 服务分别以对应产品为准。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1656) | 1. [URL](https://chat.qwen.ai/)<br>2. [API](https://bailian.console.aliyun.com/) | 免费/付费 |
 | 腾讯元宝 | 腾讯的 AI 助手，提供问答、搜索、写作和文档处理，并结合腾讯内容生态。支持混元和 DeepSeek 模型；混元 Hy4 与 Hy4 flash 已接入元宝，具体模型和功能以客户端为准。 | [URL](https://yuanbao.tencent.com/) | 免费 |
 | 智谱AI | 智谱 AI 的 AI 助手，当前最强模型：**GLM-5.4**（Loop Transformer 架构，原生多模态，100 万 token 上下文），将 Agentic 编程与仓库级分析拓展到视频生成、游戏开发与 3D/CAD 建模等「泛 Coding」场景；开源侧提供 **GLM-5.3-Flash**（MIT 许可）。 | 1. [URL](https://chat.z.ai/)<br>2. [API 开发者网站](https://open.bigmodel.cn/) | 免费/付费 |
-| Minimax | MiniMax 的 AI 助手与模型服务，旗舰模型 **MiniMax M4** 面向多模态理解、长程编程和智能体任务；可用性因产品与套餐而异。 | 1. [URL](https://www.minimax.io/)<br>2. [API](https://platform.minimaxi.com/) | 免费/付费 |
+| Minimax | MiniMax 的 AI 助手与模型服务，旗舰模型 **MiniMax M4** 面向多模态理解、长程编程和智能体任务；可用性因产品与套餐而异。 | 1. [URL](https://www.minimax.io/)<br>2. [API](https://platform.minimax.cn/) | 免费/付费 |
 | Grok | SpaceXAI（原 xAI）的 AI 助手，当前最强模型：**Grok 4.7**（主打编程与知识工作，500K 上下文，支持文本与图像输入）。**核心差异：** 实时 X 数据访问 —— 可直接调用 X 帖子作为信息源，实时新闻和事件跟踪能力强。 | 1. [URL](https://x.com/i/grok)<br>2. [API](https://console.x.ai/) | 免费/付费 |
 | Meta Muse | 🌱 Meta 的个人 AI 智能体，可代办差旅、购物、表单和邮件日历任务，在隔离虚拟机中执行，敏感操作需用户确认。**Muse Wonder** 计划优先向 Muse 订阅用户推出；开发者已可通过 Meta Model API、Muse Code 使用 Wonder，Wonder Full 则面向 Muse Code 订阅用户。**Muse Ember 1.1** 是面向高频编程和智能体子任务的低成本模型，可通过 Meta Model API 和 Muse Code 使用；API 按量付费，第三方提供限额免费入口。服务可用范围因地区及产品而异。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1010) | [URL](https://muse.ai/) [API](https://dev.meta.ai/docs/muse-ember) [免费试用](https://openrouter.ai/meta/muse-ember-1.1:free) | 免费/付费 |
+| Dola | 字节跳动推出的 AI 助手，支持对话与工作场景：联网调研、图像与视频创作、语音交互；Work 模式可规划多步任务、制作文档、幻灯片和表格，并能操作浏览器与电脑。可选模型包括 Dola、GPT、DeepSeek 和 Grok，可用性因账号、地区与套餐而异。 | [URL](https://www.dola.com/) | 免费/付费 |
 
 ### 开源大语言模型
 | 名称 | 说明 | 链接 | 费用 |
@@ -131,7 +132,7 @@ Zapply 提供：
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
 | Jev | TypeSafe AI 的决策模型，支持文本与图像输入，不生成文本，返回类型化答案与校准概率，适用于路由、分类和 Agent 检查。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/996) | [官网](https://typesafe.ai/) [价格说明](https://help.typesafe.ai/articles/5187202169-how-much-does-jev-cost) | 付费：标准价 $0.042；Jev 1.16 至 2026-12-31 UTC 为 $0.021；无免费额度，US 专用端点 1.1 倍费率 |
-| Gemini Decisions API | Google 的多模态决策 API，包含 Gemini Decision 2，返回是非、单选、标准评分及概率、置信度。可对同一份文本、图像、音频、视频或 PDF 同时评估多个问题，适用于路由、规则检查及内容评分。 | [模型及定价](https://aistudio.google.com/docs/models/gemini-decision-2) [API 文档](https://ai.google.dev/gemini-api/docs/decisions) | $0.10；有免费额度，具体限制见官方 |
+| Gemini Decisions API | Google 的多模态决策 API，包含 Gemini Decision 2，返回是非、单选、标准评分及概率、置信度。可对同一份文本、图像、音频、视频或 PDF 同时评估多个问题，适用于路由、规则检查及内容评分。 | [模型及定价](https://aistudio.google.com/docs/models/gemini-decision-2) [API 文档](https://aistudio.google.com/docs/decisions-api) | $0.10；有免费额度，具体限制见官方 |
 | Cloudflare Clef | 开放权重的决策模型系列，可在 Workers AI 返回类型化判断和选项概率。包括 Clef、低延迟 Clef-flash 和支持音频、视频的 Clef-omni；各型号支持的输入不同。 | [模型](https://developers.cloudflare.com/workers-ai/models/clef/) [系列介绍](https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/) [定价](https://developers.cloudflare.com/workers-ai/platform/pricing/) | $0.038–0.24（按型号）；免费额度及型号可用性见官方 |
 | Microsoft Decision 系列 | 微软的决策打分模型，包括已正式发布的 Decision-1.1；不生成文本，直接返回固定选项的校准概率，适用于分类、路由和验证，可通过 Foundry、OpenRouter 和 Vercel 使用。 | [官方介绍及定价](https://commandline.microsoft.com/microsoft-decision-model-ga/) [Foundry](https://aka.ms/decision-1.1) [OpenRouter](https://openrouter.ai/microsoft/microsoft-decision-1.1) | Foundry 全球标准价 $0.042；地区费率不同 |
 | OpenAI Decisions API | 支持文本和图像的专用决策端点，使用 gpt-6-luna 返回是非条件概率、单选结果和标准评分，适用于路由、筛选及工作流检查。 | [API 文档及定价](https://developers.openai.com/api/docs/guides/decisions#pricing-and-availability) | 付费：$0.10（未缓存基础价）；缓存、地区及长上下文另计 |
@@ -279,7 +280,7 @@ Zapply 提供：
 | TencentDB Agent Memory | 腾讯云开源的面向智能体团队的记忆基础设施。提供 Memory Hub 实现跨会话/跨 Agent 记忆共享，Chat Memory 通过 L0–L3 四层蒸馏保留上下文，Skill library 沉淀可复用技能，Wiki/CodeGraph 构建文档与代码知识图谱。支持与 Claude Code、CodeBuddy 等 Agent 集成。 | [GitHub](https://github.com/TencentCloud/TencentDB-Agent-Memory) ![GitHub Repo stars](https://img.shields.io/github/stars/TencentCloud/TencentDB-Agent-Memory?style=social) | 免费 |
 | Screenpipe | 可检索的屏幕文字与音频历史，通过 MCP 或本地 API 为回忆、会议笔记和工作总结提供上下文。原始历史默认保存在本地；启用云端 AI、转录、同步或外部集成时，相关上下文可能在设备外处理。<br>源码按 [Screenpipe Commercial License](https://github.com/screenpipe/screenpipe/blob/main/LICENSE.md) 提供。支持 macOS、Windows 和 Linux。 | [GitHub](https://github.com/screenpipe/screenpipe) ![GitHub Repo stars](https://img.shields.io/github/stars/screenpipe/screenpipe?style=social) | 免费版有限制；[付费订阅](https://screenpipe.com/pricing) |
 | codesight | CLI 令牌（token）优化器和 AI 上下文生成器，内置 MCP 服务器。扫描代码库以提取路由、架构、组件和依赖项，将 AI 上下文令牌减少 9 倍至 13 倍。支持 Claude Code、Cursor、Copilot、Codex 和 Windsurf。零运行时依赖。 | [GitHub](https://github.com/Houseofmvps/codesight) ![GitHub Repo stars](https://img.shields.io/github/stars/Houseofmvps/codesight?style=social) | 免费 |
-| Understand Anything | 基于 AI 的代码库和知识库分析工具，构建交互式可视化知识图谱。支持多智能体分析、架构引导教程以及针对大型代码库的语义搜索。可作为 Claude Code、Cursor 等工具的插件使用。 | [GitHub](https://github.com/Egonex-AI/Understand-Anything) ![GitHub Repo stars](https://img.shields.io/github/stars/Egonex-AI/Understand-Anything?style=social) | 免费 |
+| Understand Anything | 基于 AI 的代码库和知识库分析工具，构建交互式可视化知识图谱。支持多智能体分析、架构引导教程以及针对大型代码库的语义搜索。可作为 Claude Code、Cursor 等工具的插件使用。 | [GitHub](https://github.com/KnowifyLab/Understand-Anything) ![GitHub Repo stars](https://img.shields.io/github/stars/KnowifyLab/Understand-Anything?style=social) | 免费 |
 
 ### Agent Skills
 | 名称 | 说明 | 链接 | 费用 |
@@ -341,7 +342,7 @@ Zapply 提供：
 | Harbor | 一条命令轻松运行 LLM 后端、API、前端与服务。 | [GitHub](https://github.com/av/harbor) ![GitHub Repo stars](https://img.shields.io/github/stars/av/harbor?style=social) | 免费 |
 | Morphik.ai | 开源 AI 驱动的私有文档搜索引擎。 | [URL](https://morphik.ai) [GitHub](https://github.com/morphik-org/morphik-core) ![GitHub Repo stars](https://img.shields.io/github/stars/morphik-org/morphik-core?style=social) | 免费 |
 | Future AGI | 开源平台，在一个反馈闭环中模拟、评估、追踪、护栏、路由并优化 LLM 与 AI 智能体应用——智能体不只是被监控，还能自我改进。可自托管，Apache-2.0。 | [GitHub](https://github.com/future-agi/future-agi) ![GitHub Repo stars](https://img.shields.io/github/stars/future-agi/future-agi?style=social) | 免费 |
-| OmniRoute | 可自托管的 AI 网关，跨 36+ 提供商实现 4 层自动回退路由。OpenAI 兼容 API，带配额跟踪和免费档零成本回退。 | [GitHub](https://github.com/diegosouzapw/OmniRoute) ![GitHub Repo stars](https://img.shields.io/github/stars/diegosouzapw/OmniRoute?style=social) | 免费 |
+| OmniRoute | 可自托管的 AI 网关，跨 36+ 提供商实现 4 层自动回退路由。OpenAI 兼容 API，带配额跟踪和免费档零成本回退。 | [GitHub](https://github.com/cheaper-inference/OmniRoute) ![GitHub Repo stars](https://img.shields.io/github/stars/cheaper-inference/OmniRoute?style=social) | 免费 |
 | IMA |腾讯推出的 AI 智能工作台，集成搜索、阅读、写作、知识库管理等功能。搜索覆盖微信公众号文章，支持上传本地文件、公众号文章或网页链接构建个人知识库。内置模型支持 DeepSeek-V4-Flash、GLM-5.4 和混元 Hy4 等。|[URL](https://ima.qq.com/) |免费|
 | Jev 聊天助手 | 开源安卓聊天辅助决策工具。回复前先读当前聊天、判断对方意图和风险，起草候选回复并一键填进输入框，发不发由你。国内版支持 QQ、飞书、X、WhatsApp；同仓库另有英文海外版。与上述聊天 App 无官方关联。MIT。 | [GitHub](https://github.com/jev-chat/jev-chat-jarvis) ![GitHub Repo stars](https://img.shields.io/github/stars/jev-chat/jev-chat-jarvis?style=social) | 免费，需自备 API Key |
 | Open WebUI | 流行的开源自托管 AI 界面，可对接 Ollama 及 OpenAI 兼容后端。功能丰富：RAG 文档对话、联网搜索、语音/视频通话、图像生成、Pipeline 扩展，以及带角色权限的多用户管理。 | [GitHub](https://github.com/open-webui/open-webui) ![GitHub Repo stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social) | 免费 |
@@ -362,7 +363,7 @@ Zapply 提供：
 |TimesFM|Google Research 开源的预训练时间序列基础模型，专门用于时间序列预测。支持长上下文（16k）和最长 1k 步的长区间预测，广泛应用于金融和量化投资预测场景。|[GitHub](https://github.com/google-research/timesfm) ![GitHub Repo stars](https://img.shields.io/github/stars/google-research/timesfm?style=social)|免费|
 | Dexter | 自主财务研究智能体，旨在通过思考、计划和迭代学习进行深度分析。专注于财务领域。 | [GitHub](https://github.com/virattt/dexter) ![GitHub Repo stars](https://img.shields.io/github/stars/virattt/dexter?style=social) | 免费 |
 | yfinance | 开源的 Python 库，用于获取 Yahoo Finance 数据。无需 API 密钥即可获取股票、ETF 和加密货币的历史价格数据。是 AI 量化交易和金融分析的重要数据源。 | [GitHub](https://github.com/ranaroussi/yfinance) ![GitHub Repo stars](https://img.shields.io/github/stars/ranaroussi/yfinance?style=social) | 免费 |
-| OpenBB | 开源投资研究平台，整合多个金融数据源（Yahoo Finance、Alpha Vantage 等）提供统一 API。内置 MCP 服务器支持 AI 智能体集成，让 Claude 等大语言模型可直接查询金融数据。 | [GitHub](https://github.com/openbq-org/OpenBB) ![GitHub Repo stars](https://img.shields.io/github/stars/openbq-org/OpenBB?style=social) | 免费 |
+| OpenBB | 开源投资研究平台，整合多个金融数据源（Yahoo Finance、Alpha Vantage 等）提供统一 API。内置 MCP 服务器支持 AI 智能体集成，让 Claude 等大语言模型可直接查询金融数据。 | [GitHub](https://github.com/openbb-finance/OpenBB) ![GitHub Repo stars](https://img.shields.io/github/stars/openbb-finance/OpenBB?style=social) | 免费 |
 | AkShare | 开源的 Python 金融数据库，提供股票、期货、期权等金融数据接口。主要覆盖中国市场，是 AI 量化交易和金融分析的重要数据源。 | [GitHub](https://github.com/akfamily/akshare) ![GitHub Repo stars](https://img.shields.io/github/stars/akfamily/akshare?style=social) | 免费 |
 | Fincept Terminal | 基于 C++20 + Qt6 的原生金融终端（内嵌 Python）：AGPL-3.0 开源、个人与学术免费，商业版 $15–$45/人/月；集成 100+ 数据源、37 个交易/投资/经济/地缘 AI Agent、多资产量化分析与 MCP 工作流。注意：公开版自 2026 年 6 月起改为每月更新。 | [GitHub](https://github.com/Fincept-Corporation/FinceptTerminal) ![GitHub Repo stars](https://img.shields.io/github/stars/Fincept-Corporation/FinceptTerminal?style=social) | 免费/付费 |
 | AlphaSift | 开源跨市场股票筛选 CLI、零依赖 STDIO MCP 服务与公开 T+N 纸面战绩验证引擎，覆盖 A 股、美、港、日、韩、台、印 7 大市场。将确定性 YAML 因子过滤与行业上限、可选 AI 复核（未消除重大利空在代码层强行封顶 ≤35 分）及零前视 H1→H2 Walk-Forward K 线形态样本外实证相结合。定位为开源投研与量化基准工具，不接实盘下单，未过统计门槛的经典形态保持观察期披露。 | [GitHub](https://github.com/ZhuLinsen/alphasift) ![GitHub Repo stars](https://img.shields.io/github/stars/ZhuLinsen/alphasift?style=social) <br> [公开看板](https://alphasift.zhulinsen.tech/?lang=zh) | 免费 |
@@ -383,8 +384,8 @@ Zapply 提供：
 | Stable diffusion webui | 开源项目，输入文字或图片进行图片创作，Stable Diffusion WebUI 是 Stable Diffusion 的 GUI，支持 SD1.x/2.x、SDXL 与 SD3.x，不支持 Flux；<br>项目自 2024 年 v1.10.1 后基本停更，新用户建议改用 Forge（Neo）或 ComfyUI。[新手入门教程](https://www.bilibili.com/video/BV1Qo4y167AK/) | [GitHub](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ![GitHub Repo stars](https://img.shields.io/github/stars/AUTOMATIC1111/stable-diffusion-webui?style=social) | 免费 |
 | civitai | Civitai(C站)是一个用于分享AI图像创作模型资源的网站平台，拥有大量模型，已成为SD开源社区主要的模型交流场所 |[URL](https://civitai.com/)|免费|
 | firefly |Adobe 的AI图片处理网站|[URL](https://firefly.adobe.com/)|免费/付费|
-| Topaz Photo AI | 面向摄影师的AI图像增强套件，集成图像放大、降噪、锐化、人脸修复等功能，本地桌面端运行 |[URL](https://www.topazlabs.com/topaz-photo-ai)|付费/试用|
-| Nero AI | AI图片放大、修复划痕、AI图片上色、AI图片去噪、AI一键抠图换背景、AI神奇擦除笔、AI写真；[介绍](https://github.com/ikaijua/Awesome-AITools/issues/100)。API文档：https://ai.nero.com/ai-api/docs/|[URL]( https://ai.nero.com/)|免费/付费|
+| Topaz Photo | 面向摄影师的AI图像增强套件，集成图像放大、降噪、锐化、人脸修复等功能，本地桌面端运行 |[URL](https://www.topazlabs.com/topaz-photo)|付费/试用|
+| Nero AI | AI图片放大、修复划痕、AI图片上色、AI图片去噪、AI一键抠图换背景、AI神奇擦除笔、AI写真。API文档：https://ai.nero.com/ai-api/docs/|[URL]( https://ai.nero.com/)|免费/付费|
 | goodbye.bg | 在浏览器里运行的开源抠图工具：用 WebGPU 或 WebAssembly 运行 BiRefNet 和 ISNet，照片在本机处理，不上传服务器。输出高分辨率透明 PNG，一次最多 100 张并打包下载，支持 HEIC、相机 RAW 和动图 GIF；无需账号，无水印。没有 API，不能换背景。remove.bg 已于 2026 年 12 月 1 日关闭（网站现跳转到 Canva），可作替代。 | [URL](https://goodbye.bg/) <br> [GitHub](https://github.com/kevinebaugh/goodbye.bg) ![GitHub Repo stars](https://img.shields.io/github/stars/kevinebaugh/goodbye.bg?style=social) | 免费 |
 | clipdrop | clipdrop（2024 年 2 月起归 Jasper 所有，原 Stability AI 旗下）的图像处理网站，基于 Stability AI 的图像模型（官方未公开具体版本），包含文生图、AI 扩图、图生图、去除背景等功能。 | [URL](https://clipdrop.co/) | 免费/付费 |
 | Skybox AI | 输入文字生成360度全景图片 | [URL](https://www.blockadelabs.com/)| 免费/ 付费|
@@ -412,7 +413,7 @@ Zapply 提供：
 | krea.ai | 提供文生图/视频、图片放大、模型训练等功能，已自研并开源 **Krea 2** 图像基础模型（社区许可）；视频侧以聚合 Veo、Kling、Luma、Runway、Seedance 等第三方模型为主。 | [URL](https://www.krea.ai/) | 免费试用/付费 |
 | HeyGen | 根据文字生成数字人配音视频——领先的 AI 数字人视频平台，以逼真的虚拟主播和多语言口播著称。 | [URL](https://app.heygen.com/) | 免费试用/付费 |
 | Palmier Pro | 面向 AI 构建的 macOS 视频编辑器（注意：v0.7.6 之后已转为闭源专有，仓库仅保留历史 GPLv3 源码）。结合专业时间线剪辑、AI 辅助工作流，以及 Seedance、Kling、Nano Banana 等生成式图像/视频能力；<br>支持 MCP，可让 Claude Code、Codex、Cursor 或内置 Agent 控制视频时间线。仅支持 Apple Silicon Mac。 | [GitHub](https://github.com/palmier-io/palmier-pro) ![GitHub Repo stars](https://img.shields.io/github/stars/palmier-io/palmier-pro?style=social) | 免费/付费 |
-| Topaz Video AI | AI视频增强、放大、去隔行、稳定、补帧、运动去模糊等专业视频修复工具，本地桌面端运行 |[URL](https://www.topazlabs.com/topaz-video-ai)|付费/试用|
+| Topaz Video | AI视频增强、放大、去隔行、稳定、补帧、运动去模糊等专业视频修复工具，本地桌面端运行 |[URL](https://www.topazlabs.com/topaz-video)|付费/试用|
 | OpenMontage | 开源的 Agentic 视频制作系统。将 AI 编程助手变成完整的视频工作室，提供 12 种制作流程（讲解视频、动画、纪录片蒙太奇等）、100+ 工具、提供商评分、预算治理和质量关卡。支持 Claude Code、Cursor、Codex、Windsurf 和 Copilot。 | [GitHub](https://github.com/calesthio/OpenMontage) ![GitHub Repo stars](https://img.shields.io/github/stars/calesthio/OpenMontage?style=social) | 免费/付费 |
 | VideoLingo | 一站式视频翻译本地化配音工具，一键生成 Netflix 级别的高质量字幕，支持高质量克隆配音。 | [GitHub](https://github.com/Huanshere/VideoLingo) ![GitHub Repo stars](https://img.shields.io/github/stars/Huanshere/VideoLingo?style=social) | 免费 |
 | OpenShorts | 开源应用，将长视频自动剪辑为竖屏短视频：faster-whisper 转录、LLM 挑选片段、人脸追踪 9:16 重构图、动态字幕和分屏布局。可通过 Docker 自托管（支持 Ollama 等 OpenAI 兼容的本地 LLM），也可使用托管服务。同时提供 REST API、MCP 服务器和 CLI。 | [Github](https://github.com/mutonby/openshorts) ![GitHub Repo stars](https://img.shields.io/github/stars/mutonby/openshorts?style=social), [URL](https://www.openshorts.app/) | 免费/付费 |
@@ -545,7 +546,7 @@ Zapply 提供：
 |elevenlabs/sound-effects|elevenlabs 提供的通过文本生成音效的工具|[URL](https://elevenlabs.io/app/sound-effects)|免费|
 | audiocraft | Meta开源的一个用于音频/音乐生成的开源库，其中主要包括两个模型，MusicGen：文本到音乐模型，AudioGen：文本生成声音模型。<br>自 2025 年 3 月 14 日起停止更新，最后发布版本为 1.4.0a2（PyPI 稳定版停留在 1.3.0）；代码为 MIT，模型权重为 CC-BY-NC 4.0，仅限非商业用途。[MusicGen在线Demo](https://huggingface.co/spaces/facebook/MusicGen) | [GitHub](https://github.com/facebookresearch/audiocraft) <br>![GitHub Repo stars](https://img.shields.io/github/stars/facebookresearch/audiocraft?style=social) | 免费 |
 | Stable Audio | Stability AI 旗下的 AI 音乐、音效生成应用：从文本提示词生成完整曲目与音效。当前版本 **Stable Audio 3.0**（2026 年 5 月 20 日发布）。 | [URL](https://www.stableaudio.com/) | 免费/付费 |
-|OptimizerAI|音效生成|[URL](https://www.optimizerai.xyz/) [官方推文介绍](https://twitter.com/OptimizerAI/status/1779881263358419243)|免费/付费|
+|OptimizerAI|音效生成|[URL](https://www.optimizerai.xyz/)|免费/付费|
 | SFX Engine | AI 音效生成工具。 | [URL](https://sfxengine.com/) | 免费/付费 |
 
 ### 学术科研
@@ -577,16 +578,16 @@ Zapply 提供：
 ### 人形机器人
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
-|Figure 03|Figure AI 的第三代人形机器人，搭载自研 Helix 视觉-语言-动作模型。公司 2025 年完成超 10 亿美元 C 轮融资，估值达 390 亿美元；F.03 已进入量产爬坡阶段并在宝马（BMW）工厂投入使用。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/61)|[URL](https://www.figure.ai/)|
-|Atlas|波士顿动力新的电动人形机器人|[URL](https://bostondynamics.com/products/atlas/)|
-|Optimus Gen 2|特斯拉的人形机器人|[URL](https://www.youtube.com/watch?v=cpraXaw7dyc)|
-|Apollo|Apptronik 公司的人形机器人，已迭代至 Apollo 2，合作方包括 Google DeepMind、NVIDIA、奔驰（Mercedes-Benz）、GXO 等，聚焦物流与制造场景。|[URL](https://apptronik.com/apollo/apollo-2)|
-|GR-1|傅利叶公司的人形机器人|[URL](https://www.fftai.com/)|
-|Digit|Agility公司的人形机器人|[URL](https://agilityrobotics.com/)|
-|NEO|1X 公司面向家庭场景的消费级人形机器人，已开放预订（200 美元定金） <br>[Neo Gamma家务机器人视频](https://www.bilibili.com/video/BV1a3PMeGE4s/)|[URL](https://www.1x.tech/neo)|
-|H1|宇树科技的人形机器人|[URL](https://www.unitree.com/h1/)|
-|Phoenix|Sanctuary AI 公司的人形机器人，以液压灵巧手技术见长；2026 年公司战略转向为其他机器人平台提供 Physical AI 软件，并拓展至工业机器人领域。|[URL](https://sanctuary.ai/)|
-|MenteeBot|以色列 Mentee Robotics 发布的首款双足人形机器人（2026 年 1 月公司被 Mobileye 收购）。|[URL](https://www.menteebot.com/)|
+|Figure 03|Figure AI 的第三代人形机器人，搭载自研 Helix 视觉-语言-动作模型。公司 2025 年完成超 10 亿美元 C 轮融资，估值达 390 亿美元；F.03 已进入量产爬坡阶段并在宝马（BMW）工厂投入使用。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/61)|[URL](https://www.figure.ai/)| 付费 |
+|Atlas|波士顿动力新的电动人形机器人|[URL](https://bostondynamics.com/products/atlas/)| 付费 |
+|Optimus Gen 2|特斯拉的人形机器人|[URL](https://www.youtube.com/watch?v=cpraXaw7dyc)| 付费 |
+|Apollo|Apptronik 公司的人形机器人，已迭代至 Apollo 2，合作方包括 Google DeepMind、NVIDIA、奔驰（Mercedes-Benz）、GXO 等，聚焦物流与制造场景。|[URL](https://apptronik.com/apollo/apollo-2)| 付费 |
+|GR-1|傅利叶公司的人形机器人|[URL](https://www.fftai.com/)| 付费 |
+|Digit|Agility公司的人形机器人|[URL](https://agilityrobotics.com/)| 付费 |
+|NEO|1X 公司面向家庭场景的消费级人形机器人，已开放预订（200 美元定金） <br>[Neo Gamma家务机器人视频](https://www.bilibili.com/video/BV1a3PMeGE4s/)|[URL](https://www.1x.tech/neo)| 付费 |
+|H1|宇树科技的人形机器人|[URL](https://www.unitree.com/h1/)| 付费 |
+|Phoenix|Sanctuary AI 公司的人形机器人，以液压灵巧手技术见长；2026 年公司战略转向为其他机器人平台提供 Physical AI 软件，并拓展至工业机器人领域。|[URL](https://sanctuary.ai/)| 付费 |
+|MenteeBot|以色列 Mentee Robotics 发布的首款双足人形机器人（2026 年 1 月公司被 Mobileye 收购）。|[URL](https://www.menteebot.com/)| 付费 |
 
 ### 具身智能与仿真
 | 名称 | 说明 | 链接 | 费用 |
