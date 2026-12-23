@@ -432,6 +432,7 @@ API 价格单位：美元/百万输入 token，输出免费。核对日期：202
 | AutoDL | 国内 GPU 算力租赁云：按小时租 NVIDIA 或国产加速卡，预置 PyTorch、CUDA、LLaMA-Factory、ComfyUI 等镜像，支持网页 JupyterLab、SSH 与远程 IDE，数据集可跨实例挂载。适合学生、个人开发者和小团队低成本做训练、微调或 AIGC 出图，学生认证可享会员折扣；站点与计费面向国内。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1997) | [官网](https://www.autodl.com/) | 付费（按量） |
 | Together AI | 专为生成式 AI 设计的云平台，聚焦开源生成式模型的推理、微调与 GPU 集群部署，比传统云更灵活、可定制；支持 LLaMA、Falcon、FLUX1 等开源模型，可直接调用或上传数据微调。 文章介绍:<br> [Together AI是一个生成式AI服务平台](https://mp.weixin.qq.com/s/qyFPqlotBayTDHaZSmSogw) | [URL](https://www.together.ai/) | 免费/付费 |
 | Featherless.ai | 开源模型无服务器推理平台：一个 OpenAI 兼容 API Key 即可调用 5 万+ 开源模型，无需备卡或下载权重，热门模型无冷启动、上下文最高 256K。提供包月私密聊天档和面向应用 / Agent 的按量预付费档；自述为 Hugging Face 官方推理服务商。无免费档。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1999) | [官网](https://featherless.ai/) | 付费（订阅或预付费） |
+| HopBase | 面向企业与开发者的统一 AI 模型 API 网关：聚合 160+ 文本、编程、推理、图像、视频与语音模型（Claude、OpenAI GPT/Codex、Gemini、DeepSeek、Qwen、Seedance 2.5、Kling 4.0、Wan 3.0、MiniMax Hailuo），同时支持 OpenAI 兼容与原生 Anthropic Messages 协议，提供按 Key 额度/并发隔离、企业开票与只读 MCP Server（`com.hop-base/mcp`）。按厂商官方价预付费按量计费；仅提供 API 网关而非消费级聊天界面。 | [官网](https://hop-base.com) [定价](https://hop-base.com/pricing) | 付费（按量） |
 
 ### GPU 编程
 | 名称 | 说明 | 链接 | 费用 |
