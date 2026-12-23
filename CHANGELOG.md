@@ -3,6 +3,25 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Removed Umi-OCR from OCR: unmaintained for over a year
+- Removed FireRedTTS-2 from Text to Speech (TTS): unmaintained for over a year
+- Replaced OpenDots with OpenBot in Agent Workspaces & Collaboration: OpenDots is no longer maintained and merged into OpenBot
+- Added Dola to AI Assistants & Proprietary Models: the CN-side entry was missing
+- Renamed Topaz Video AI / Topaz Photo AI to Topaz Video / Topaz Photo after the product rebrand
+- Added OpenHands, Cline, and SWE-agent to Coding Agents
+- Added smolagents and Letta to Agent Frameworks & Runtimes
+- Added Stagehand and Skyvern to Browser & Computer Automation
+- Added Playwright MCP to Code Review & Development Utilities
+- Added Qwen-Image 2.1 and SenseNova U1.6 to AI Image Creation and UI Design
+- Added LTX-2.5 and MAGI-2 to Video Creation
+- Added Confucius4-TTS to Text to Speech (TTS)
+- Added Realtime-Venus and AmphionLive to Speech Processing & Translation
+- Added ACE-Step 1.5 to AI Music & Sound Effects
+- Added MinerU to OCR
+- Added RAGFlow, WeKnora, and Opik to AI Infrastructure Platform
+- Added LlamaFactory to LLM training platform
+- Added The AI Scientist to Academic research
+- Added Vibe-Trading to AI Finance & Quant Investment
 - Updated the Text to Speech section: marked SeedTTS and ElevenLabs as top picks and expanded their descriptions
 - Updated the Claude entry to Opus 5.6 and Sonnet 5.6
 - Removed AgentsMesh and WFGY ProblemMap: repository links no longer available
