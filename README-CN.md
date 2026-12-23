@@ -399,6 +399,8 @@ Zapply 提供：
 | Skybox AI | 输入文字生成360度全景图片 | [URL](https://www.blockadelabs.com/)| 免费/ 付费|
 | Stitch | Google Labs 推出的 AI 驱动 UI 设计工具，主打“氛围设计（vibe design）”。支持通过文字提示、草图或语音生成高保真多屏原型、设计系统和前端代码，可导出到 Figma 或 Google AI Studio，并提供 MCP Server 与 SDK 供编码代理调用。 | [官网](https://stitch.withgoogle.com/) | 免费 |
 | Anatomy | Claude Code / Codex / OpenCode / Antigravity 的 Agent Skill，能把技术概念解释成可交互的等距 SVG 图解。它不画普通框图，而是先「发明」一个工作原理就是该概念的实物——比如把令牌桶限流器变成弹子锁、把 GPU 上下文共享变成龙门绘图仪——再用自研 kit 渲染为 SVG、SVG+WebGL 着色器或真 3D。输出可为独立 HTML、单张 SVG 或 React/Next.js 组件，并自带几何审计和无头 Chrome 校验。 | [GitHub](https://github.com/wheresryan22/anatomy) ![GitHub Repo stars](https://img.shields.io/github/stars/wheresryan22/anatomy?style=social) | 免费 |
+| Qwen-Image 2.1 | 阿里开源的图像模型，统一生成与编辑架构：文生图、多图融合与一致性角色编辑，文字渲染能力强；ComfyUI 集成、GGUF 量化与托管 API 生态跟进及时，是开源图像生成与编辑的优先选择之一。 | [GitHub](https://github.com/QwenLM/Qwen-Image) ![GitHub Repo stars](https://img.shields.io/github/stars/QwenLM/Qwen-Image?style=social) [Hugging Face](https://huggingface.co/Qwen/Qwen-Image-2.1) | 免费/付费 |
+| SenseNova U1.6 | 商汤开源的图像模型，引入原生「图像自修正」能力：通过 Agentic 生成循环，模型在出图前自行检查并修正构图、细节与文字，减少一次性生成的常见翻车场景。 | [Hugging Face](https://huggingface.co/sensenova/SenseNova-U1.6-8B-MoT) | 免费 |
 
 ### AI 视频创作
 | 名称 | 说明 | 链接 | 费用 |
@@ -427,6 +429,8 @@ Zapply 提供：
 | OpenShorts | 开源应用，将长视频自动剪辑为竖屏短视频：faster-whisper 转录、LLM 挑选片段、人脸追踪 9:16 重构图、动态字幕和分屏布局。可通过 Docker 自托管（支持 Ollama 等 OpenAI 兼容的本地 LLM），也可使用托管服务。同时提供 REST API、MCP 服务器和 CLI。 | [Github](https://github.com/mutonby/openshorts) ![GitHub Repo stars](https://img.shields.io/github/stars/mutonby/openshorts?style=social), [URL](https://www.openshorts.app/) | 免费/付费 |
 | explainroo | 开源（MIT）的视频工具，专为编程智能体设计。让 Claude Code 或 Codex 制作讲解视频或产品演示：智能体编写脚本、绘制画面，explainroo 在你自己的电脑上用本地语音（Kokoro）和逐词时间轴（Whisper）渲染出带旁白的 MP4。无需账号或 API Key，支持中文旁白，还能录制真实应用用于产品演示。 | [GitHub](https://github.com/vincentsch/explainroo) ![GitHub Repo stars](https://img.shields.io/github/stars/vincentsch/explainroo?style=social), [URL](https://www.explainroo.com/) | 免费 |
 | 光幻 Phosphene | 开源（MIT）的 macOS 原生离线多模态创作工作站，基于 Apple MLX 在 Apple Silicon 本机运行（macOS 14+，M1–M6，8 GB–512 GB 统一内存）。支持离线生成 LTX-2.5 音画同步视频（及可选 MiniMax Hailuo H3，受 MiniMax 地区许可条款约束）、Ideogram 4.6 / Ming-Image 0.2 Design / FLUX 3 图像、Qwen3-TTS 语音与 ACE Music V1 Flash / YuE2 歌曲，内置口型同步、角色 LoRA 训练、多轨时间线剪辑器及面向编程智能体的 10 工具本地 stdio MCP 服务器。仅限 Apple Silicon Mac（不支持 Windows、Linux、Intel Mac，无托管云端接口；8 GB / 16 GB 内存峰值基于限制到对应上限的 64 GB M4 Max 实测，基础款 M1–M4 耗时更长）。核心功能免费且无需账号、API Key 或水印，提供可选 Pro 授权。 | [官网](https://phosphene.video/zh/)<br>[GitHub](https://github.com/mrbizarro/Phosphene) ![GitHub Repo stars](https://img.shields.io/github/stars/mrbizarro/Phosphene?style=social) | 免费/付费 |
+| LTX-2.5 | Lightricks 开源的视频生成模型：单次调用即可生成音画同步视频，支持多镜头序列与最高 4K 输出；对消费级显卡友好，ComfyUI 等主流推理栈已集成。 | [GitHub](https://github.com/Lightricks/LTX-Video) ![GitHub Repo stars](https://img.shields.io/github/stars/Lightricks/LTX-Video?style=social) | 免费/付费 |
+| MAGI-2 | Sand.ai 的旗舰视频模型：大型混合专家架构，单次生成最长 30 秒 1080p 且音画联合，提示词遵循度强，是闭源视频赛道的高热度新玩家。 | [URL](https://sand.ai) | 付费 |
 
 ### AI基础设施平台
 | 名称 | 说明 | 链接 | 费用 |
@@ -520,6 +524,7 @@ Zapply 提供：
 |QwenAudio/CosyVoice|阿里开源的TTS模型|[GitHub](https://github.com/QwenAudio/CosyVoice) ![GitHub Repo stars](https://img.shields.io/github/stars/QwenAudio/CosyVoice?style=social)|免费|
 | fish-speech | 输入 10 到 30 秒声音样本即可生成高质量 TTS 输出。已归入 Fish Audio 品牌线：开源主线 Fish Audio S2 / S2-Pro，云端 API 旗舰 S2.1 Pro（83 语种）；旧 Fish Speech 1.5 已停止演进。 | [GitHub](https://github.com/fishaudio/fish-speech) ![GitHub Repo stars](https://img.shields.io/github/stars/fishaudio/fish-speech?style=social) | 免费 |
 | open-mmlab/Amphion | 开源音频、音乐和语音生成工具包， 在线使用：https://huggingface.co/amphion<br> 文章介绍：机器之心：[霉霉演唱《稻香》，国内团队的Amphion音频生成火了](https://mp.weixin.qq.com/s/2oR7tu-ltnXnZqNCi-unlA) | [GitHub](https://github.com/open-mmlab/Amphion) ![GitHub Repo stars](https://img.shields.io/github/stars/open-mmlab/Amphion?style=social) | 免费 |
+| Confucius4-TTS（子曰4.0） | 网易有道开源（Apache-2.0）的语音合成：3 秒样本即可跨 14 语种克隆音色，无需参考文本或标注文本，跨语种合成保持原音色口音；可商用。 | [GitHub](https://github.com/netease-youdao/Confucius4-TTS) ![GitHub Repo stars](https://img.shields.io/github/stars/netease-youdao/Confucius4-TTS?style=social) | 免费 |
 
 ### 声音克隆与变声
 
@@ -543,6 +548,8 @@ Zapply 提供：
 | Grok Voice 3.0 | xAI 的实时语音到语音模型，面向语音智能体与客服通话。支持多语言对话、自然轮次切换、打断处理和工具驱动的任务流程，官方称首段音频延迟低于 1 秒。可通过 Voice Agent API 使用，`grok-voice-latest` 指向当前版本；按 **0.08 美元／分钟**计费，具体效果与单任务费用取决于工作负载。 | [官方介绍](https://x.ai/news/grok-voice-3)<br>[API 文档](https://docs.x.ai/developers/model-capabilities/audio/voice) | 付费 |
 |vocalremover|分离人声和伴奏|[URL](https://vocalremover.org/)|免费/付费|
 |lala.ai|从任何音频和视频中提取人声、伴奏和各种乐器|[URL](https://www.lalal.ai/)|免费/付费|
+| Realtime-Venus | 蚂蚁集团 Venus 团队与清华大学开源的全双工实时语音 Agent：双模型 + Agent harness 架构，支持自然轮次切换与对话中后台执行任务，是 OpenAI Realtime API 的开源对标。 | [GitHub](https://github.com/inclusionAI/Realtime-Venus) ![GitHub Repo stars](https://img.shields.io/github/stars/inclusionAI/Realtime-Venus?style=social) | 免费 |
+| AmphionLive | 开源的全双工语音交互 Agent：全栈开源、基于大规模语音数据训练，提供 1.7B/4B/9B 本地权重（含 GGUF/MLX），VAD、轮次切换与语音生成开箱即用，是目前端侧语音交互最完整的开放方案。 | [GitHub](https://github.com/AmphionTeam/AmphionLive) ![GitHub Repo stars](https://img.shields.io/github/stars/AmphionTeam/AmphionLive?style=social) | 免费 |
 
 ### AI 生成音乐与音效
 | 名称 | 说明 | 链接 | 费用 |
@@ -556,6 +563,7 @@ Zapply 提供：
 | Stable Audio | Stability AI 旗下的 AI 音乐、音效生成应用：从文本提示词生成完整曲目与音效。当前版本 **Stable Audio 3.0**（2026 年 5 月 20 日发布）。 | [URL](https://www.stableaudio.com/) | 免费/付费 |
 |OptimizerAI|音效生成|[URL](https://www.optimizerai.xyz/)|免费/付费|
 | SFX Engine | AI 音效生成工具。 | [URL](https://sfxengine.com/) | 免费/付费 |
+| ACE-Step 1.5 | ACE Studio 与阶跃星辰开源的音乐基础模型：支持 50+ 语种的全曲生成（含人声），以及局部重绘式改编、分轨编辑和 LoRA 自定义风格微调，是本地音乐生成的领先开源替代。 | [GitHub](https://github.com/ace-step/ACE-Step) ![GitHub Repo stars](https://img.shields.io/github/stars/ace-step/ACE-Step?style=social) | 免费/付费 |
 
 ### 学术科研
 | 名称 | 说明 | 链接 | 费用 |
@@ -570,6 +578,7 @@ Zapply 提供：
 |微信|微信对话框中的图片有提取文字的选项，识别效果很好，使用了几次基本没有什么识别错误。<br> [2021-03月份 微信AI对OCR功能的介绍：三年磨一剑——微信OCR图片文字提取](https://mp.weixin.qq.com/s/8Odh9TKKoxIYDpr1h-5Y5Q)||免费|
 |light-ocr|面向 Node.js 和 C++ 的快速离线 OCR，内置 PP-OCRv6 模型和跨平台运行时。|[GitHub](https://github.com/arcships/light-ocr) ![GitHub Repo stars](https://img.shields.io/github/stars/arcships/light-ocr?style=social)|免费|
 |allenai/olmocr|一个用于训练语言模型以处理实际PDF文档的工具包。Demo网址: https://olmocr.allenai.org/|[GitHub](https://github.com/allenai/olmocr) ![GitHub Repo stars](https://img.shields.io/github/stars/allenai/olmocr?style=social)|免费|
+| MinerU | OpenDataLab 开源的文档解析引擎：一条命令把 PDF、Office 文件和图片转成结构化 Markdown，自动提取表格与公式；持续迭代，补上清单中文档理解类工具的空白。 | [GitHub](https://github.com/opendatalab/MinerU) ![GitHub Repo stars](https://img.shields.io/github/stars/opendatalab/MinerU?style=social) | 免费 |
 
 ### 视频内容总结
 | 名称 | 说明 | 链接 | 费用 |
