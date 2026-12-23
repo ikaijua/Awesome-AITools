@@ -300,6 +300,8 @@ Zapply 提供：
 | webcmd | 面向 AI 智能体的浏览器技能：学会一次网站的导航方式，即编译为确定性的站点专属 CLI 命令。通过 `webcmd skills add` 安装到 Claude Code、Codex 等宿主。 | [GitHub](https://github.com/agentrhq/webcmd) ![GitHub Repo stars](https://img.shields.io/github/stars/agentrhq/webcmd?style=social) | 免费 |
 | Modern Web Guidance | Chrome 团队联合 Edge、Firefox 与 MDN 维护的 Web 开发智能体技能库（Apache-2.0）。把 250+ 现代 Web 特性、200+ 真实开发用例与 Baseline 浏览器兼容数据注入编码智能体，避免凭过时记忆生成废弃写法；不绑定模型或框架，一行 npx 命令即可安装，也可扫描旧代码库做现代化改造。 | [GitHub](https://github.com/GoogleChrome/modern-web-guidance) ![GitHub Repo stars](https://img.shields.io/github/stars/GoogleChrome/modern-web-guidance?style=social) [官网](https://developer.chrome.com/blog/modern-web-guidance-v1) | 免费 |
 | Archify | 开源交互式架构图与流程图 Agent Skill（Apache-2.0），支持 Claude Code、Codex、Cursor、Devin 等编码智能体。支持 10 种图类型与 8 语言静态代码分析（TS/JS、Python、Java、Kotlin、Go、Rust、C/C++），输出可离线 Direct Edit 的单文件 HTML；内置 8 套预设（含手绘风格）、10 种界面语言、`.excalidraw`/`.pptx`/视频导出及 `archify-action` PR 架构漂移门禁。 | [GitHub](https://github.com/tt-a1i/archify) ![GitHub Repo stars](https://img.shields.io/github/stars/tt-a1i/archify?style=social) [官网](https://archify.si) | 免费 |
+| wechat-official-account-ops-skill | 开源（MIT）Agent Skill，在 Muse 环境下全链路托管微信公众号：扫码接管、每日热点选题、原创写稿、授权真图配图、报纸感排版与定时群发，发表前由管理员扫码确认。触发词「帮我托管微信公众号」。只写原创、只用授权图片，不承诺涨粉或收益。 | [GitHub](https://github.com/oaze-aigc/wechat-official-account-ops-skill) ![GitHub Repo stars](https://img.shields.io/github/stars/oaze-aigc/wechat-official-account-ops-skill?style=social) | 免费 |
+
 
 ### AI 新闻与资讯
 | 名称 | 说明 | 链接 | 费用 |
