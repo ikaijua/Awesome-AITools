@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added Dodaios to Agent Workspaces & Collaboration: open-source (Apache-2.0) cross-platform desktop app for coordinating Claude Code, Codex, and local Ollama coding agents with diff, terminal, and Git review (both EN/CN)
 - Updated the Text to Speech section: marked SeedTTS and ElevenLabs as top picks and expanded their descriptions
 - Updated the Claude entry to Opus 5.6 and Sonnet 5.6
 - Removed AgentsMesh and WFGY ProblemMap: repository links no longer available
