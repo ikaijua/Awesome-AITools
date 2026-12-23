@@ -177,6 +177,7 @@ Zapply 提供：
 |potpie-ai/potpie|几分钟内为代码库构建开源 AI 智能体。内置 Q&A、测试、调试和系统设计等预构建智能体，也可创建自定义智能体。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1462) |[URL](https://potpie.ai) , [GitHub](https://github.com/potpie-ai/potpie) ![GitHub Repo stars](https://img.shields.io/github/stars/potpie-ai/potpie?style=social)| 代码免费；托管服务见官网 |
 |msitarzewski/agency-agents|开源AI代理工具包，包含230+个细分领域的专业代理角色，覆盖工程、设计、营销、销售、金融、游戏开发、医疗等。提供开箱即用的代理人设、工作流模板、可交付成果，以及原生桌面应用，可一键浏览/安装代理到 Claude Code、Cursor、Codex、Gemini、Kimi Code、Aider 等AI开发工具。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1454) |[GitHub](https://github.com/msitarzewski/agency-agents) ![GitHub Repo stars](https://img.shields.io/github/stars/msitarzewski/agency-agents?style=social)| 代码免费，模型及算力可能收费 |
 |CLI-Anything| 香港大学开发的开源框架，为应用生成供 AI 智能体调用的 CLI/harness，并提供 CLI-Hub 发现和安装工具；需配合目标软件及兼容的智能体使用。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1458) |[GitHub](https://github.com/HKUDS/CLI-Anything) ![GitHub Repo stars](https://img.shields.io/github/stars/HKUDS/CLI-Anything?style=social)| 代码免费，模型及算力可能收费 |
+| ShipVoice Pro | 基于 LiveKit Agents 的白标语音 Agent 平台，代理商部署在自己的账号上，为每个客户运行呼入电话和外呼活动，支持客户登录和按客户计费。 | [URL](https://shipvoice.dev/) | 付费 |
 
 ### 编程 Agent
 
