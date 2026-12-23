@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added AITools to AI News & Information: bilingual (EN/CN) editorially reviewed AI tools directory with source-verified pricing tiers, side-by-side comparisons, browser-local AI Stack builder, and Markdown endpoints (both EN/CN)
 - Updated the Text to Speech section: marked SeedTTS and ElevenLabs as top picks and expanded their descriptions
 - Updated the Claude entry to Opus 5.6 and Sonnet 5.6
 - Removed AgentsMesh and WFGY ProblemMap: repository links no longer available
