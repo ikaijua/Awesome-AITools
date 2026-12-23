@@ -237,6 +237,7 @@ Zapply 提供：
 | Orkas | 开源、本地优先的多智能体 AI 桌面客户端。Commander 会拆解目标，并协调拥有独立技能和记忆的专职 Agent 并行或串行工作。支持自带模型服务和本地模型端点，也可调用 Claude Code、Codex、OpenClaw、OpenCode 和 Hermes。跨平台支持 macOS、Windows 和 Linux。 | [官网](https://orkas.ai?source=github_awesome_aitools) [GitHub](https://github.com/Orkas-AI/Orkas) ![GitHub Repo stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social) | 免费 |
 | Kortix | 开源 AI 管理系统——用智能体、技能、记忆和 3000+ 连接器以文件形式管理整个公司的智能体劳动力，全部保存在你拥有的一个 git 仓库中；每个会话启动一台隔离的 Linux 机器，工作成果通过人工审查的变更请求落地。支持自托管或托管云，自带 Key 接入任意模型。 | [GitHub](https://github.com/kortix-ai/suna) ![GitHub Repo stars](https://img.shields.io/github/stars/kortix-ai/suna?style=social) | 免费 |
 | Orchestrator | 开源（Apache-2.0）桌面应用，用于并行运行多个编程智能体。由编排智能体拆分任务并分派给多个 worker，每个 worker 在独立的 git worktree 中运行 38 种受支持的智能体之一（Claude Code、Codex、Cursor、Gemini CLI、Aider 等）。看板跟踪每个 PR 的 CI 与评审状态，失败的检查和评审意见会自动回传给负责该分支的智能体。<br>支持 macOS、Windows、Linux，并提供 iOS 与 Android 应用用于远程会话。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1635) | [Website](https://orchestrator.inc) [GitHub](https://github.com/OrchestratorInc/agent-orchestrator) ![GitHub Repo stars](https://img.shields.io/github/stars/OrchestratorInc/agent-orchestrator?style=social) | 免费 |
+| Orra | 免费的本地优先多人协作 AI 桌面 IDE（支持 macOS、Windows 和 Linux），可在共享对话中运行 Claude Code、Codex 和 Grok，使用自有订阅或 API 密钥，零 token 加价。 | [官网](https://orraagent.com) | 免费 |
 
 ### Agent 开发框架与运行时
 
