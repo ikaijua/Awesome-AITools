@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added NerdKit AI Calculators to Code Review & Development Utilities: browser-local LLM Token/Cost (31 models), Multi-Turn Agent TCO, and GPU VRAM calculators + open-source CLI (both EN/CN)
 - Updated the Text to Speech section: marked SeedTTS and ElevenLabs as top picks and expanded their descriptions
 - Updated the Claude entry to Opus 5.6 and Sonnet 5.6
 - Removed AgentsMesh and WFGY ProblemMap: repository links no longer available
