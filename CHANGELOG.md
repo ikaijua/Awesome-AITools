@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added LOVO AI to Text to Speech (TTS): browser-based AI voice studio with 655+ voices across 85 languages, Expressive Tone controls, Multi-Speaker Dialogue (2-4 voices in 1 MP3), voice cloning, and local browser video editor (both EN/CN)
 - Updated the Text to Speech section: marked SeedTTS and ElevenLabs as top picks and expanded their descriptions
 - Updated the Claude entry to Opus 5.6 and Sonnet 5.6
 - Removed AgentsMesh and WFGY ProblemMap: repository links no longer available
