@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added MartLLM to AI Infrastructure Platform: marketplace API that quotes a model call from competing sellers before it runs, with a keyless read-only MCP endpoint (both EN/CN)
 - Updated the Text to Speech section: marked SeedTTS and ElevenLabs as top picks and expanded their descriptions
 - Updated the Claude entry to Opus 5.6 and Sonnet 5.6
 - Removed AgentsMesh and WFGY ProblemMap: repository links no longer available
