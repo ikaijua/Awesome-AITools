@@ -4,6 +4,8 @@ All notable changes to the Awesome AI Tools list will be documented in this file
 
 ## December 2026
 - Added Kunavo, an API gateway with balance and reservation checks for batch jobs (both EN/CN).
+- Added Muse Video 2 to Video Creation: Meta's 4–30s native-audio video model with reference inputs, clip extension and video-to-video editing (both EN/CN)
+- Added Muse Image 2 to AI Image Creation and UI Design: exact-size generation with up to 10 reference images and strong multi-image editing (both EN/CN)
 - Updated the Text to Speech section: marked SeedTTS and ElevenLabs as top picks and expanded their descriptions
 - Updated the Claude entry to Opus 5.6 and Sonnet 5.6
 - Removed AgentsMesh and WFGY ProblemMap: repository links no longer available
@@ -13,6 +15,7 @@ All notable changes to the Awesome AI Tools list will be documented in this file
 - Updated image and video model entries to GPT Image 2.6, Nano Banana 3, FLUX 3.1, Midjourney V9, Seedance 2.6, and Kling 4.5 Preview
 - Added Modern Web Guidance to Agent Skills: cross-browser web best-practice skills with live Baseline compatibility data
 - Added llama.cpp to LLM Inference & Deployment: foundational C/C++ inference engine and creator of the GGUF format
+- Added Local LLM Leaderboard (OpenEvals) to LLM Leaderboard: ranks quantizations and fine-tunes of the same model on agentic coding tasks, with per-task cost and latency (both EN/CN)
 - Added AutoDL to AI Infrastructure Platform: hourly GPU compute rental with pre-built ML images
 - Added Featherless.ai to AI Infrastructure Platform: serverless open-model inference via an OpenAI-compatible API
 - Added Strata to LLM Inference & Deployment: local MoE inference engine with desktop app and coding-tool integration
