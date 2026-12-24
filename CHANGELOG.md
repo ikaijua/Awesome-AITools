@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added LLM API Cost Calculator (alexi.sh) to LLM Leaderboard: free in-browser monthly LLM API bill estimator with editable, dated per-model prices (both EN/CN)
 - Updated the Text to Speech section: marked SeedTTS and ElevenLabs as top picks and expanded their descriptions
 - Updated the Claude entry to Opus 5.6 and Sonnet 5.6
 - Removed AgentsMesh and WFGY ProblemMap: repository links no longer available
