@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added NexQ to Speech Recognition & Subtitles: open-source desktop meeting assistant that transcribes both sides of a call live
 - Updated the Text to Speech section: marked SeedTTS and ElevenLabs as top picks and expanded their descriptions
 - Updated the Claude entry to Opus 5.6 and Sonnet 5.6
 - Removed AgentsMesh and WFGY ProblemMap: repository links no longer available
