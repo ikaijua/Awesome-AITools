@@ -147,6 +147,7 @@ Zapply 提供：
 |LLM Stats|LLM Stats 是由 Jonathan Chavez 与 Sebastian Crossa 创办（Y Combinator 孵化）的独立综合性 LLM 排行榜，使用每日更新的开源社区数据，从能力、价格、速度和上下文长度等维度基准测试与对比 API 模型。|[URL](https://llm-stats.com/)|免费|
 | ModelCap | ModelCap 是独立平台，发布实时 AI 模型排名（ModelCap Index），仅聚合具名公开来源——SWE-bench、ARC-AGI、BFCL 等基准榜、Arena 评分与供应商价格——<br>每个模型附证据等级与分数区间，并提供分基准排行榜、模型头对头对比、供应商定价页与 CC BY 4.0 JSON/CSV 数据集。 | [URL](https://modelcap.ai/) | 免费 |
 |Price Per Token|由 Alex Ellman 开发的 LLM API 定价对比工具，覆盖 OpenAI、Anthropic、Google 等 200+ 模型，内置 token 计数、成本计算器与基准对比。|[URL](https://pricepertoken.com/)|免费|
+|LLM API Cost Calculator (alexi.sh)|免费的浏览器端 LLM API 月度费用估算工具：输入每次请求的 token 数和每日请求量，即可得到单次、每月和每年的费用，并区分输入与输出成本。内置 GPT、Claude、Gemini、DeepSeek、Mistral 预设（页面标注价格日期），所有价格可手动修改，也支持自定义模型。无需注册，数据不上传服务器；支持英、法、西、德、意、葡六种语言。|[URL](https://alexi.sh/tools/llm-cost-calculator)|免费|
 |BenchGecko|独立第三方 AI 模型基准测试排行榜，跨供应商定价对比，AI经济仪表盘。追踪数千个AI模型、128个评估基准、数百个供应商。提供免费API和开放数据集。|[URL](https://benchgecko.ai/zh/)|免费|
 |llmrun|llmrun 是一个免费网站，可查看你的显卡、Mac 或迷你主机能跑哪些开源大模型：各量化所需显存与预估速度（tok/s），并提供基于公开基准（Epoch AI、LiveBench、SWE-bench、MMLU-Pro）、用 2PL IRT 拟合的综合评分，方法论公开。|[URL](https://llmrun.dev/)|免费|
 |The Aggregate|独立、免费的大模型排行榜：把公开基准测试排行榜整合为每日更新的统一排名，用稳健的 IRT 模型将所有模型放在同一 Elo 刻度上并给出标准误；每个分数都链接到原始榜单，可对任意两个模型做头对头对比，并提供无需密钥的免费 MCP 服务器。|[URL](https://theaggregate.ai/)|免费|
