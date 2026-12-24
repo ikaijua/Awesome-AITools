@@ -118,6 +118,7 @@ Experience an advanced career journey with us! 🚀
 | Qwen | Alibaba Cloud's AI assistant for questions, writing, web search and multimodal content. Qwen4-Max targets coding, knowledge work and agent tasks, with image and video understanding and up to 1M tokens of model context; app features and quotas differ from Model Studio API services.<br>[More Info](https://github.com/ikaijua/Awesome-AITools/discussions/1657) | 1. [URL](https://chat.qwen.ai/)<br>2. [API](https://bailian.console.aliyun.com/) | Free/Paid |
 | Tencent Yuanbao | Tencent's AI assistant for questions, search, writing and document processing, with access to its content ecosystem. It supports Hunyuan and DeepSeek models, including Hunyuan Hy4 and Hy4 flash; available models and features depend on the app. | [URL](https://yuanbao.tencent.com/) | Free |
 | Dola | ByteDance's AI assistant for chat and work. Supports web research, image and video creation, and voice interaction; Work mode plans multi-step tasks, creates documents, slides and spreadsheets, and can operate a browser or computer. Model options include Dola, GPT, DeepSeek and Grok; availability varies by account, region and plan. | [URL](https://www.dola.com/) | Free/Paid |
+| [LynxFlow](https://www.lynxflow.co/) | 人工精选 410 款中英双语 AI 工具导航与模型索引（每日巡检、开放 JSON API、零付费墙） |
 
 ### Open Source LLMs
 | Name | Description | Links | Fees |
