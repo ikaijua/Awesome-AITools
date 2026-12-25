@@ -152,6 +152,7 @@ Zapply 提供：
 | 本地模型排行榜（OpenEvals） | 面向“同一模型的不同量化与微调版本怎么选”的排行榜，而不只是给基座模型排名。覆盖 6 个模型家族（Qwen4、Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Inkling 2 Mini、Flint v1.1 及其微调版）共 48 个 run，在 DeepSWE 上测试——113 个 agentic 编码任务、单次尝试、terminus-2/Pi harness、2.5 倍超时——并列给出通过率、每任务美元成本与每任务耗时，并画出 Pareto 前沿。引擎覆盖 API、vLLM、llama.cpp、TabbyAPI，量化从 Q8_0 一直到 1-bit；全部算力跑在 Hugging Face Jobs 上（H200 按 $5/小时、RTX PRO 6000 按 $2.75/小时），每个 run 都可复现。与 llmrun 这类显存估算工具互补：后者告诉你“装不装得下”，它告诉你“量化之后还能不能用”。数据为 2026 年 12 月快照，引用前请复核。 | [空间](https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard) | 免费 |
 |The Aggregate|独立、免费的大模型排行榜：把公开基准测试排行榜整合为每日更新的统一排名，用稳健的 IRT 模型将所有模型放在同一 Elo 刻度上并给出标准误；每个分数都链接到原始榜单，可对任意两个模型做头对头对比，并提供无需密钥的免费 MCP 服务器。|[URL](https://theaggregate.ai/)|免费|
 | Jev Decision Index | Hugging Face Space，跟踪 TypeSafe Jev（System One / RLCD）的开源复现与替代方案。包含 Decision Index 排行榜（按结构化决策基准给模型打分）和 News 面板（汇总解码技巧、扩散式方法和训练决策头等实现）。 | [Hugging Face](https://huggingface.co/spaces/multimodalart/jev-decision-index) | 免费 |
+| Sogoh LLM Token 计算器 | 注重隐私的纯浏览器端 Token 计数器与实时 LLM API 成本评估工具，数据完全不出本地设备。支持横向对比 OpenAI、Claude、Gemini、DeepSeek 和 Llama 的缓存计费（Cache-aware）、输入/输出比例及精确上下文窗口上限，专为提示词调优与生产环境预算规划打造。 | [URL](https://www.sogoh.com/zh/tools/llm-token-cost-calculator/) | 免费 |
 
 ### AI Agent
 | 名称 | 说明 | 链接 | 费用 |
