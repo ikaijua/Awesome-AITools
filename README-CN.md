@@ -432,6 +432,7 @@ Zapply 提供：
 | AutoDL | 国内 GPU 算力租赁云：按小时租 NVIDIA 或国产加速卡，预置 PyTorch、CUDA、LLaMA-Factory、ComfyUI 等镜像，支持网页 JupyterLab、SSH 与远程 IDE，数据集可跨实例挂载。适合学生、个人开发者和小团队低成本做训练、微调或 AIGC 出图，学生认证可享会员折扣；站点与计费面向国内。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1997) | [官网](https://www.autodl.com/) | 付费（按量） |
 | Together AI | 专为开源生成式模型打造的 AI 云平台：提供主流开源模型的 serverless 推理端点、微调与按需 GPU 集群，OpenAI 兼容 API 便于迁移，适合想低成本跑开源模型、又不想自建 GPU 的团队。 | [URL](https://www.together.ai/)<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/2281) | 免费/付费 |
 | Featherless.ai | 开源模型无服务器推理平台：一个 OpenAI 兼容 API Key 即可调用 5 万+ 开源模型，无需备卡或下载权重，热门模型无冷启动、上下文最高 256K。提供包月私密聊天档和面向应用 / Agent 的按量预付费档；自述为 Hugging Face 官方推理服务商。无免费档。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1999) | [官网](https://featherless.ai/) | 付费（订阅或预付费） |
+| Veselo | 统一 OpenAI 与 Anthropic 兼容 AI API 网关及远程 Streamable HTTP MCP 服务器（支持 OAuth 2.1 与 API Key），一个账号调用 200+ 文本、图像、视频、TTS、STT、音乐、嵌入与重排模型。配套网页 AI 工作室、83 款免注册无水印在线工具及零依赖 Node CLI（`veselo-ai`）。面向俄语及卢布结算场景，免 VPN 使用；在线工具免费，API 与工作室按量计费。 | [官网](https://veselo.ai/) [文档](https://veselo.ai/docs/mcp) [GitHub](https://github.com/KOLAYDER69/veselo-ai) ![GitHub Repo stars](https://img.shields.io/github/stars/KOLAYDER69/veselo-ai?style=social) | 免费/付费 |
 
 ### GPU 编程
 | 名称 | 说明 | 链接 | 费用 |
