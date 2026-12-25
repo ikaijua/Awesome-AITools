@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added Ping4U to Code Review & Development Utilities: developer toolkit for AI subscription and API relay cost comparison, Prompt Cache monitoring, IP/IPv6 leak diagnostics, and error troubleshooting (both EN/CN)
 - Added Muse Video 2 to Video Creation: Meta's 4–30s native-audio video model with reference inputs, clip extension and video-to-video editing (both EN/CN)
 - Added Muse Image 2 to AI Image Creation and UI Design: exact-size generation with up to 10 reference images and strong multi-image editing (both EN/CN)
 - Updated the Text to Speech section: marked SeedTTS and ElevenLabs as top picks and expanded their descriptions
