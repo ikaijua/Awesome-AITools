@@ -151,6 +151,7 @@ Zapply 提供：
 |llmrun|llmrun 是一个免费网站，可查看你的显卡、Mac 或迷你主机能跑哪些开源大模型：各量化所需显存与预估速度（tok/s），并提供基于公开基准（Epoch AI、LiveBench、SWE-bench、MMLU-Pro）、用 2PL IRT 拟合的综合评分，方法论公开。|[URL](https://llmrun.dev/)|免费|
 | 本地模型排行榜（OpenEvals） | 面向“同一模型的不同量化与微调版本怎么选”的排行榜，而不只是给基座模型排名。覆盖 6 个模型家族（Qwen4、Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Inkling 2 Mini、Flint v1.1 及其微调版）共 48 个 run，在 DeepSWE 上测试——113 个 agentic 编码任务、单次尝试、terminus-2/Pi harness、2.5 倍超时——并列给出通过率、每任务美元成本与每任务耗时，并画出 Pareto 前沿。引擎覆盖 API、vLLM、llama.cpp、TabbyAPI，量化从 Q8_0 一直到 1-bit；全部算力跑在 Hugging Face Jobs 上（H200 按 $5/小时、RTX PRO 6000 按 $2.75/小时），每个 run 都可复现。与 llmrun 这类显存估算工具互补：后者告诉你“装不装得下”，它告诉你“量化之后还能不能用”。数据为 2026 年 12 月快照，引用前请复核。 | [空间](https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard) | 免费 |
 |The Aggregate|独立、免费的大模型排行榜：把公开基准测试排行榜整合为每日更新的统一排名，用稳健的 IRT 模型将所有模型放在同一 Elo 刻度上并给出标准误；每个分数都链接到原始榜单，可对任意两个模型做头对头对比，并提供无需密钥的免费 MCP 服务器。|[URL](https://theaggregate.ai/)|免费|
+|olud.ai|对比 340+ 个 AI 模型（闭源与开放权重），涵盖每日更新的价格、上下文长度和实测能力（数据来自 Epoch AI 与 Arena），并会说明两个模型的差距是否在误差范围内。同时跟踪 11,000+ 个 AI 项目，并在数据充足时给出反映维护状况的健康度评分。提供免费 MCP 服务器，无需注册。|[URL](https://olud.ai/) [MCP](https://olud.ai/olud-mcp.html)|免费/付费|
 | Jev Decision Index | Hugging Face Space，跟踪 TypeSafe Jev（System One / RLCD）的开源复现与替代方案。包含 Decision Index 排行榜（按结构化决策基准给模型打分）和 News 面板（汇总解码技巧、扩散式方法和训练决策头等实现）。 | [Hugging Face](https://huggingface.co/spaces/multimodalart/jev-decision-index) | 免费 |
 
 ### AI Agent
