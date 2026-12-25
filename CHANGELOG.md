@@ -12,6 +12,7 @@ All notable changes to the Awesome AI Tools list will be documented in this file
 - Added Phosphene to Video Creation: open-source native Apple Silicon MLX offline video, image, speech, and music studio with local MCP server (both EN/CN)
 - Refreshed flagship and everyday models across ChatGPT, Gemini, GLM, Qwen, DeepSeek, and Hunyuan; removed references to deprecated Argon and stale preview/deprecation dates
 - Updated image and video model entries to GPT Image 2.6, Nano Banana 3, FLUX 3.1, Midjourney V9, Seedance 2.6, and Kling 4.5 Preview
+- Added iMario to Agent Skills: synthetic-audience research skill and remote MCP server (5.5B people in 61 markets, 94-96% human parity open benchmark) (both EN/CN)
 - Added Modern Web Guidance to Agent Skills: cross-browser web best-practice skills with live Baseline compatibility data
 - Added llama.cpp to LLM Inference & Deployment: foundational C/C++ inference engine and creator of the GGUF format
 - Added Local LLM Leaderboard (OpenEvals) to LLM Leaderboard: ranks quantizations and fine-tunes of the same model on agentic coding tasks, with per-task cost and latency (both EN/CN)
