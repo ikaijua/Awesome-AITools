@@ -347,6 +347,7 @@ Zapply 提供：
 | Jev 聊天助手 | 开源安卓聊天辅助决策工具。回复前先读当前聊天、判断对方意图和风险，起草候选回复并一键填进输入框，发不发由你。国内版支持 QQ、飞书、X、WhatsApp；同仓库另有英文海外版。与上述聊天 App 无官方关联。MIT。 | [GitHub](https://github.com/jev-chat/jev-chat-jarvis) ![GitHub Repo stars](https://img.shields.io/github/stars/jev-chat/jev-chat-jarvis?style=social) | 免费，需自备 API Key |
 | Open WebUI | 流行的开源自托管 AI 界面，可对接 Ollama 及 OpenAI 兼容后端。功能丰富：RAG 文档对话、联网搜索、语音/视频通话、图像生成、Pipeline 扩展，以及带角色权限的多用户管理。 | [GitHub](https://github.com/open-webui/open-webui) ![GitHub Repo stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social) | 免费 |
 | Langfuse | 开源 LLM 工程平台，用于追踪、评估和调试 AI 应用，在可观测性之上提供提示词管理、数据集与评估工作流。可自托管，也可使用托管云服务。 | [GitHub](https://github.com/langfuse/langfuse) ![GitHub Repo stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social) [URL](https://langfuse.com/) | 免费/付费 |
+| AskingFate | 「先确定性计算、后 AI 解读」的多语言命理与 78 张韦特塔罗平台（支持 12 种语言），同时提供可接入 ChatGPT 与 Claude 的远程 OAuth 2.1 MCP 服务（`https://mcp.askingfate.com/mcp`）。区别于直接由大模型猜盘，系统先由代码基于 NASA JPL DE440s 星历（1900–2100 年与 JPL Horizons 误差 0.22″ 以内）、真太阳时八字、印度拉希里与泰国传统苏里亚雅历算法完成精确排盘，并公开了 53,000 份星盘与八字真太阳时对比数据集（CC-BY-4.0，实测新加坡 44%、香港 30%、首尔 27%、上海 9% 出生时柱随真太阳时变化）。局限：八字暂不输出身强/身弱与用神打分。 | [官网](https://askingfate.com/zh-CN) [八字真太阳时](https://askingfate.com/bazi-calculator) [MCP](https://askingfate.com/mcp-integration) [数据集](https://github.com/askingfate/astrology-calculation-study) | 免费/付费 |
 
 ### 办公协作 CLI / MCP
 | 名称 | 说明 | 链接 | 费用 |
