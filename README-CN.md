@@ -443,6 +443,7 @@ Zapply 提供：
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
 |System Prompts and Models of AI Tools|目前最全面的主流 AI 工具（Cursor, Claude Code, Windsurf, Trae, v0 等）系统提示词、工具定义和模型配置集合。是研究提示词工程（Prompt Engineering）和 AI Agent 架构设计的终极参考。|[GitHub](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) ![GitHub Repo stars](https://img.shields.io/github/stars/x1xhlol/system-prompts-and-models-of-ai-tools?style=social)|免费|
+| DSH Explore | 想做一张会动的贺卡？先试玩一张明信片，再飞进 3D 星系。在 DeepSeek Harness 里，支持改编的作品能把你的想法整理成提示词草稿，附上作者和原作链接。 | [网站](https://dshapp.ai/) · [插件](https://github.com/beacon-ai-labs/dsh-explore) | 公开作品可免费试玩，模型调用按所用服务计费。 |
 
 ### 大语言模型训练与评估平台
 | 名称 | 说明 | 链接 | 费用 |
