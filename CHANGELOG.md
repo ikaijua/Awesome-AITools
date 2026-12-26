@@ -15,6 +15,7 @@ All notable changes to the Awesome AI Tools list will be documented in this file
 - Added Modern Web Guidance to Agent Skills: cross-browser web best-practice skills with live Baseline compatibility data
 - Added llama.cpp to LLM Inference & Deployment: foundational C/C++ inference engine and creator of the GGUF format
 - Added Local LLM Leaderboard (OpenEvals) to LLM Leaderboard: ranks quantizations and fine-tunes of the same model on agentic coding tasks, with per-task cost and latency (both EN/CN)
+- Added Holosol to AI Infrastructure Platform
 - Added AutoDL to AI Infrastructure Platform: hourly GPU compute rental with pre-built ML images
 - Added Featherless.ai to AI Infrastructure Platform: serverless open-model inference via an OpenAI-compatible API
 - Added Strata to LLM Inference & Deployment: local MoE inference engine with desktop app and coding-tool integration
