@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added SuZhe AI Pricing MCP & Cost Calculator to Code Review & Development Utilities: open-source MIT MCP server and zero-login AI subscription vs API cost calculator with live status checks
 - Added Claude-Mem to Agent Memory & Context: Apache-2.0 cross-session memory system for coding agents with local stdio and OAuth 2.1 MCP support
 - Added Muse Video 2 to Video Creation: Meta's 4–30s native-audio video model with reference inputs, clip extension and video-to-video editing (both EN/CN)
 - Added Muse Image 2 to AI Image Creation and UI Design: exact-size generation with up to 10 reference images and strong multi-image editing (both EN/CN)

@@ -219,6 +219,7 @@ Zapply 提供：
 | musistudio/claude-code-router | 一个强大的路由工具，可将Claude Code请求路由到不同模型并自定义任何请求。支持多提供商路由、请求/响应转换、动态模型切换、CLI模型管理和GitHub Actions integration。 |[GitHub](https://github.com/musistudio/claude-code-router) ![GitHub Repo stars](https://img.shields.io/github/stars/musistudio/claude-code-router?style=social)|免费|
 | CLI Printing Press | 开源生成器，可为任意 API 生成面向 Agent 的 Go 命令行工具，并同时生成 Claude Code Skill 和 MCP 服务器。支持官方文档、OpenAPI 规范，也能从浏览器流量中捕获网站未公开的 API。生成前会先研究该 API 已有的社区 CLI 和 MCP 服务器。生成的 CLI 会把数据同步到本地 SQLite，支持离线搜索、组合查询，所有命令都支持 `--json` 输出。通过 Claude Code 或 Codex 中的 `/printing-press <api>` Skill 使用，需要本地安装 Go。 | [URL](https://printingpress.dev) [GitHub](https://github.com/mvanhorn/cli-printing-press) ![GitHub Repo stars](https://img.shields.io/github/stars/mvanhorn/cli-printing-press?style=social) | 免费 |
 | TestMu AI Test Manager | TestMu AI（原 LambdaTest）推出的 AI 原生测试用例管理工具：可根据文本、Jira 工单、PDF、图片、音频或视频生成结构化测试用例（含步骤、预期结果和优先级）；可将测试与 Jira、Azure DevOps、GitHub、GitLab 中的缺陷、需求和功能关联；支持从 TestRail、Zephyr、Xray、qTest 迁移。 | [URL](https://www.testmuai.com/test-manager/) | 免费/付费 |
+| SuZhe AI Pricing MCP & 成本计算器 | 开源（MIT）零依赖只读 MCP 服务器与免登录在线 AI 成本计算器：对比主流 AI 订阅方案与按量 API token 真实月度成本，支持本地 Node.js stdio 或免鉴权远程 Streamable HTTP 端点（`https://suzhe.ai/mcp`）直接接入 Claude Code、Cursor、Codex CLI 等客户端，同时提供主流 AI 服务 15 分钟状态与延迟监测及常见 API/Stripe 报错排查。 | [计算器](https://suzhe.ai/ai-cost-calculator) [GitHub](https://github.com/suzhe-ai/ai-pricing-mcp) ![GitHub Repo stars](https://img.shields.io/github/stars/suzhe-ai/ai-pricing-mcp?style=social) | 免费 |
 
 ### Agent 工作台与协作
 
