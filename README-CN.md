@@ -309,6 +309,7 @@ Zapply 提供：
 | World Monitor | AI驱动的实时全球情报面板，聚合435+个精选信源，提供地缘政治监控、基础设施追踪、AI摘要、21种语言支持，可本地运行AI模型，支持全平台桌面端应用 | [GitHub](https://github.com/koala73/worldmonitor) ![GitHub Repo stars](https://img.shields.io/github/stars/koala73/worldmonitor?style=social)、[官网](https://worldmonitor.app) | 免费 |
 | Prismix | AI 服务实时状态监控中心，聚合 75+ AI 服务（OpenAI、Anthropic、Grok、Cursor 等）的实时运行状态，提供来自 55+ 来源的精选 AI 新闻并支持个性化信息流，还包含 500+ MCP 服务器目录及告警功能。 | [官网](https://prismix.dev) | 免费/付费 |
 | AI Weekly | 独立的 AI 新闻通讯，自 2015 年起每周 3 期，读者超过 44,000 名专业人士。聚焦真正重要的 AI 报道，由编辑单人策划。 | [官网](https://aiweekly.co) | 免费 |
+| VVAVE.FUN | 中英双语 AI 新闻与日报，只引一手源（官方博客、论文、文档、GitHub Release），每天两轮更新，带 RSS。站内还有模型价格表（官方价+OpenRouter 价）、Agent Tools 目录和模型时间线，新闻加工具箱一体。免费，无需注册。 | [官网](https://vvave.fun) | 免费 |
 | ArtificialWatch | 新 AI 模型发布即时提醒，覆盖各大实验室。每 60 秒扫描厂商 API，只有新模型真正响应 API 请求才会提醒；公开记录每次发布的首次发现与确认时间。邮件和推送提醒免费，付费方案增加短信和电话提醒。 | [官网](https://artificialwatch.com) | 免费/付费 |
 | NeoLabs | 按估值对 100+ 家 AI 研究实验室做的主观排名，给出清晰的「neolab」定义（顶尖研究员、重算力、无显著营收、$2.5 亿+ 融资），并对每家是否契合逐一判定。快速看清谁在造前沿模型、实验室格局如何演化。 | [官网](https://debarghyadas.com/neolabs/) | 免费 |
 | AIHOT | 跟踪中文 AI 行业动态，把同一事件的不同报道合成可追踪的时间线，保留原文入口，并提供日报、周报和月报。 | [官网](https://aihot.news/) | 免费 |
