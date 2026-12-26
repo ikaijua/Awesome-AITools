@@ -110,7 +110,7 @@ Zapply 提供：
 | 智谱AI | 智谱 AI 的 AI 助手，当前最强模型：**GLM-5.4**（Loop Transformer 架构，原生多模态，100 万 token 上下文），将 Agentic 编程与仓库级分析拓展到视频生成、游戏开发与 3D/CAD 建模等「泛 Coding」场景；开源侧提供 **GLM-5.3-Flash**（MIT 许可）。 | 1. [URL](https://chat.z.ai/)<br>2. [API 开发者网站](https://open.bigmodel.cn/) | 免费/付费 |
 | Minimax | MiniMax 的 AI 助手与模型服务，旗舰模型 **MiniMax M4** 面向多模态理解、长程编程和智能体任务；可用性因产品与套餐而异。 | 1. [URL](https://www.minimax.io/)<br>2. [API](https://platform.minimaxi.com/) | 免费/付费 |
 | Grok | SpaceXAI（原 xAI）的 AI 助手，当前最强模型：**Grok 4.7**（主打编程与知识工作，500K 上下文，支持文本与图像输入）。**核心差异：** 实时 X 数据访问 —— 可直接调用 X 帖子作为信息源，实时新闻和事件跟踪能力强。 | 1. [URL](https://x.com/i/grok)<br>2. [API](https://console.x.ai/) | 免费/付费 |
-| Meta Muse | 🌱 Meta 的个人 AI 智能体，可代办差旅、购物、表单和邮件日历任务，在隔离虚拟机中执行，敏感操作需用户确认。**Muse Wonder** 计划优先向 Muse 订阅用户推出；开发者已可通过 Meta Model API、Muse Code 使用 Wonder，Wonder Full 则面向 Muse Code 订阅用户。**Muse Ember 1.1** 是面向高频编程和智能体子任务的低成本模型，可通过 Meta Model API 和 Muse Code 使用；API 按量付费，第三方提供限额免费入口。服务可用范围因地区及产品而异。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1010) | [URL](https://muse.ai/) [API](https://dev.meta.ai/docs/muse-ember) [免费试用](https://openrouter.ai/meta/muse-ember-1.1:free) | 免费/付费 |
+| Meta Muse | 🌱 Meta 的个人 AI 智能体，可代办差旅、购物、表单和邮件日历任务，在隔离虚拟机中执行，敏感操作需用户确认。**Muse Wonder** 计划优先向 Muse 订阅用户推出；开发者已可通过 Meta Model API、Muse Code 使用 Wonder，Wonder Full 则面向 Muse Code 订阅用户。**Muse Ember 1.1** 是面向高频编程和智能体子任务的低成本模型，可通过 Meta Model API 和 Muse Code 使用；API 按量付费，第三方提供限额免费入口。服务可用范围因地区及产品而异。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1010) | 1. [URL](https://muse.ai/)<br>2. [API](https://dev.meta.ai/docs/muse-ember) | 免费/付费 |
 
 ### 开源大语言模型
 | 名称 | 说明 | 链接 | 费用 |
@@ -281,6 +281,7 @@ Zapply 提供：
 | Screenpipe | 可检索的屏幕文字与音频历史，通过 MCP 或本地 API 为回忆、会议笔记和工作总结提供上下文。原始历史默认保存在本地；启用云端 AI、转录、同步或外部集成时，相关上下文可能在设备外处理。<br>源码按 [Screenpipe Commercial License](https://github.com/screenpipe/screenpipe/blob/main/LICENSE.md) 提供。支持 macOS、Windows 和 Linux。 | [GitHub](https://github.com/screenpipe/screenpipe) ![GitHub Repo stars](https://img.shields.io/github/stars/screenpipe/screenpipe?style=social) | 免费版有限制；[付费订阅](https://screenpipe.com/pricing) |
 | codesight | CLI 令牌（token）优化器和 AI 上下文生成器，内置 MCP 服务器。扫描代码库以提取路由、架构、组件和依赖项，将 AI 上下文令牌减少 9 倍至 13 倍。支持 Claude Code、Cursor、Copilot、Codex 和 Windsurf。零运行时依赖。 | [GitHub](https://github.com/Houseofmvps/codesight) ![GitHub Repo stars](https://img.shields.io/github/stars/Houseofmvps/codesight?style=social) | 免费 |
 | Understand Anything | 基于 AI 的代码库和知识库分析工具，构建交互式可视化知识图谱。支持多智能体分析、架构引导教程以及针对大型代码库的语义搜索。可作为 Claude Code、Cursor 等工具的插件使用。 | [GitHub](https://github.com/Egonex-AI/Understand-Anything) ![GitHub Repo stars](https://img.shields.io/github/stars/Egonex-AI/Understand-Anything?style=social) | 免费 |
+| Claude-Mem | Apache-2.0 开源跨会话记忆系统，适用于 Claude Code、Codex、Gemini CLI、OpenClaw、OpenCode、Copilot 等编码智能体。通过钩子捕获工具调用并压缩存入 SQLite/FTS5 与向量存储，按需提供渐进式上下文检索。支持本地 stdio（`npx -y claude-mem@17.18.1 mcp`，本地只读无需 API Key）或 OAuth 2.1 Streamable HTTP（`https://cmem.ai/api/mcp`）接入。 | [GitHub](https://github.com/thedotmack/claude-mem) ![GitHub Repo stars](https://img.shields.io/github/stars/thedotmack/claude-mem?style=social) | 免费 |
 
 ### Agent Skills
 | 名称 | 说明 | 链接 | 费用 |
