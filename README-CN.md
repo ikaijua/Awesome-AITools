@@ -515,6 +515,7 @@ Zapply 提供：
 |QwenAudio/CosyVoice|阿里开源的TTS模型|[GitHub](https://github.com/QwenAudio/CosyVoice) ![GitHub Repo stars](https://img.shields.io/github/stars/QwenAudio/CosyVoice?style=social)|免费|
 | fish-speech | 输入 10 到 30 秒声音样本即可生成高质量 TTS 输出。已归入 Fish Audio 品牌线：开源主线 Fish Audio S2 / S2-Pro，云端 API 旗舰 S2.1 Pro（83 语种）；旧 Fish Speech 1.5 已停止演进。 | [GitHub](https://github.com/fishaudio/fish-speech) ![GitHub Repo stars](https://img.shields.io/github/stars/fishaudio/fish-speech?style=social) | 免费 |
 | open-mmlab/Amphion | 开源音频、音乐和语音生成工具包， 在线使用：https://huggingface.co/amphion<br> 文章介绍：机器之心：[霉霉演唱《稻香》，国内团队的Amphion音频生成火了](https://mp.weixin.qq.com/s/2oR7tu-ltnXnZqNCi-unlA) | [GitHub](https://github.com/open-mmlab/Amphion) ![GitHub Repo stars](https://img.shields.io/github/stars/open-mmlab/Amphion?style=social) | 免费 |
+| B2B Podcast & AI Narration TCO Calculator | 免费免登录的 B2B 播客与 AI 配音 1 年/3 年总拥有成本（TCO）交互算账器，支持按月更集数、单集分钟数、短视频切片数及制作席位，实时对比 ElevenLabs Studio + Descript Business、Riverside Teams、Murf.ai、OpusClip 与 Pictory 等配额阶梯成本。 | [官网](https://useaitools.me/tools/b2b-podcast-narration-tco-calculator/) | 免费 |
 
 ### 声音克隆与变声
 
