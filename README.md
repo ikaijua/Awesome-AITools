@@ -473,6 +473,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | immersive-translate | Open source project. Immersive bilingual web translation extension | [GitHub](https://github.com/immersive-translate/immersive-translate/) <br> ![GitHub Repo stars](https://img.shields.io/github/stars/immersive-translate/immersive-translate?style=social)| Free |
 | openai-translator | Open source project. Crossword translation browser plugin and cross-platform desktop application based on ChatGPT API | [GitHub](https://github.com/nextai-translator/nextai-translator) <br> ![GitHub Repo stars](https://img.shields.io/github/stars/nextai-translator/nextai-translator?style=social)| Free, requires OpenAI API key |
 |RTranslator |RTranslator is an open-source, free, and offline real-time translation app for Android.|[GitHub](https://github.com/niedev/RTranslator) <br> ![GitHub Repo stars](https://img.shields.io/github/stars/niedev/RTranslator?style=social)|Free|
+| OmniDoc | Layout-preserving AI document translation and structured Markdown/JSON extraction across 200+ languages (PDF, Word, PowerPoint, Excel, EPUB, LaTeX), keeping tables, math formulas, and multi-column formatting intact. Also ships free offline desktop editors (pure-Rust PDF engine), Python/Rust SDKs, and a 44-tool MCP server for Claude and Cursor. | [Website](https://omnidoc.top/) <br> [Docs & MCP](https://docs.omnidoc.top/en/) <br> [GitHub](https://github.com/omnidocai/omnidoc) | Free/Paid |
 
 ### Speech Recognition & Subtitles
 
