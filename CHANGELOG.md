@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added Arui.AI to AI Image Creation and UI Design: multi-model browser creative studio aggregating 60+ image, video, audio, SVG, and 3D models with 128+ workflows (both EN/CN)
 - Merged ChatGPT/Codex, Claude/Claude Code, Gemini/Antigravity and Tencent Yuanbao/WorkBuddy into one entry per vendor in AI Assistants & Proprietary Models
 - Added Claude-Mem to Agent Memory & Context: Apache-2.0 cross-session memory system for coding agents with local stdio and OAuth 2.1 MCP support
 - Added Muse Video 2 to Video Creation: Meta's 4–30s native-audio video model with reference inputs, clip extension and video-to-video editing (both EN/CN)
