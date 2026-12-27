@@ -34,6 +34,10 @@ A huge thank you to our sponsors! Want to appear here? [Contact us](#become-spon
     <td width="180" align="center"><a href="https://www.xuanshuapi.com/" target="_blank"><img src="assets/sponsors/xuanshuapi-logo.svg" alt="Xuanshu API" width="100"><br><b>Xuanshu API</b></a></td>
     <td><a href="https://www.xuanshuapi.com/" target="_blank"><b>Xuanshu API</b></a> — a next-generation AI model routing gateway for enterprises, technical teams, and individual developers, providing one-stop API access to world-class top models (Claude, GPT, Grok, etc.) with enterprise-grade stability. Recharge and enjoy 20% off, models starting from 20% of the original price, $5 free upon registration, invoice support for enterprises. Click <a href="https://www.xuanshuapi.com/register?aff=AWESOME-AI-TOOLS&promo=AWESOME-AI-TOOLS" target="_blank">this link</a> to register and get an extra $5 credit.</td>
   </tr>
+  <tr>
+    <td width="180" align="center"><a href="https://kasaro.com/?ref=ikaijua" target="_blank"><img src="assets/sponsors/kasaro-logo.svg" alt="Kasaro" width="100"><br><b>Kasaro</b></a></td>
+    <td><a href="https://kasaro.com/?ref=ikaijua" target="_blank"><b>Kasaro</b></a> provides residential proxies for AI agents and public web data collection at $0.30 per GB, with pay-as-you-go pricing and purchased credits that never expire. Covers 150+ countries and supports HTTP, HTTPS, and SOCKS5. Register through <a href="https://kasaro.com/?ref=ikaijua" target="_blank">this link</a> to receive 10 GB, valid for 30 days. (Affiliate link: this project may earn a commission if you make a purchase.)</td>
+  </tr>
 </table>
 </details>
 
