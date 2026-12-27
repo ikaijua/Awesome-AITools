@@ -30,10 +30,6 @@
 
 <table>
   <tr>
-    <td width="180" align="center"><a href="https://www.xuanshuapi.com/" target="_blank"><img src="assets/sponsors/xuanshuapi-logo.svg" alt="玄枢API" width="100"><br><b>玄枢API</b></a></td>
-    <td><a href="https://www.xuanshuapi.com/" target="_blank"><b>玄枢API</b></a> — 面向企业、技术团队和个人开发者的新一代 AI 模型路由网关，提供企业级稳定性的全球顶级模型（Claude、GPT、Grok 等）一站式 API 接入。充值享八折，模型 2 折起，注册送 5 美金，企业支持开票；点<a href="https://www.xuanshuapi.com/register?aff=AWESOME-AI-TOOLS&promo=AWESOME-AI-TOOLS" target="_blank">此链接</a>注册额外获赠 5 美金额度。</td>
-  </tr>
-  <tr>
     <td width="180" align="center"><a href="https://hotapi.ai/?ref=IKAIJUA&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=awesome-aitools" target="_blank"><img src="assets/sponsors/hotapi-logo.png" alt="HotAPI" width="100"><br><b>HotAPI</b></a></td>
     <td><a href="https://hotapi.ai/?ref=IKAIJUA&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=awesome-aitools" target="_blank"><b>HotAPI</b></a> — 面向全球开发者的无审查（Uncensored）多模型 AI 视频与图像 API 网关（覆盖 Seedance 2.6、Wan 3.0、MiniMax H3、Seedream 5.5 等 96+ 模型），支持按量付费（USDT / 国际卡，无需国内实名）及失败任务 100% 自动退款。通过<a href="https://hotapi.ai/?ref=IKAIJUA&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=awesome-aitools" target="_blank">推广链接</a>注册，首充满 $20 额外赠送 $3 额度。</td>
   </tr>

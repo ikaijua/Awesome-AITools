@@ -31,10 +31,6 @@ A huge thank you to our sponsors! Want to appear here? [Contact us](#become-spon
 
 <table>
   <tr>
-    <td width="180" align="center"><a href="https://www.xuanshuapi.com/" target="_blank"><img src="assets/sponsors/xuanshuapi-logo.svg" alt="Xuanshu API" width="100"><br><b>Xuanshu API</b></a></td>
-    <td><a href="https://www.xuanshuapi.com/" target="_blank"><b>Xuanshu API</b></a> — a next-generation AI model routing gateway for enterprises, technical teams, and individual developers, providing one-stop API access to world-class top models (Claude, GPT, Grok, etc.) with enterprise-grade stability. Recharge and enjoy 20% off, models starting from 20% of the original price, $5 free upon registration, invoice support for enterprises. Click <a href="https://www.xuanshuapi.com/register?aff=AWESOME-AI-TOOLS&promo=AWESOME-AI-TOOLS" target="_blank">this link</a> to register and get an extra $5 credit.</td>
-  </tr>
-  <tr>
     <td width="180" align="center"><a href="https://hotapi.ai/?ref=IKAIJUA&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=awesome-aitools" target="_blank"><img src="assets/sponsors/hotapi-logo.png" alt="HotAPI" width="100"><br><b>HotAPI</b></a></td>
     <td><a href="https://hotapi.ai/?ref=IKAIJUA&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=awesome-aitools" target="_blank"><b>HotAPI</b></a> — Uncensored multi-model AI video &amp; image API gateway (96+ models including Seedance 2.6, Wan 3.0, MiniMax H3, and Seedream 5.5) with OpenAI-compatible endpoints, pay-as-you-go USDT/card billing, and 100% auto-refunds on failed tasks. <a href="https://hotapi.ai/?ref=IKAIJUA&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=awesome-aitools" target="_blank">Sign up</a> for +$3 bonus credits on your first $20+ top-up.</td>
   </tr>
