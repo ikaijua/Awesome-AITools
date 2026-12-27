@@ -31,6 +31,10 @@ A huge thank you to our sponsors! Want to appear here? [Contact us](#become-spon
 
 <table>
   <tr>
+    <td width="180" align="center"><a href="https://hotapi.ai/en" target="_blank"><img src="assets/sponsors/hotapi-logo.png" alt="HotAPI" width="100"><br><b>HotAPI</b></a></td>
+    <td><a href="https://hotapi.ai/en" target="_blank"><b>HotAPI</b></a> — a pay-as-you-go AI video and image API gateway offering unrestricted and relaxed-moderation models, starting at $10 with no subscription. Access Seedance 2.6 and 2.6 Flash, Wan 3.0, HappyWan, MiniMax H3, and Seedream 5.5 through one API. Supports USDT and card payments; failed tasks are automatically refunded. <a href="https://hotapi.ai/en/pricing" target="_blank">View models and current pricing</a>.</td>
+  </tr>
+  <tr>
     <td width="180" align="center"><a href="https://www.xuanshuapi.com/" target="_blank"><img src="assets/sponsors/xuanshuapi-logo.svg" alt="Xuanshu API" width="100"><br><b>Xuanshu API</b></a></td>
     <td><a href="https://www.xuanshuapi.com/" target="_blank"><b>Xuanshu API</b></a> — a next-generation AI model routing gateway for enterprises, technical teams, and individual developers, providing one-stop API access to world-class top models (Claude, GPT, Grok, etc.) with enterprise-grade stability. Recharge and enjoy 20% off, models starting from 20% of the original price, $5 free upon registration, invoice support for enterprises. Click <a href="https://www.xuanshuapi.com/register?aff=AWESOME-AI-TOOLS&promo=AWESOME-AI-TOOLS" target="_blank">this link</a> to register and get an extra $5 credit.</td>
   </tr>

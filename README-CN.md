@@ -30,6 +30,10 @@
 
 <table>
   <tr>
+    <td width="180" align="center"><a href="https://hotapi.ai/en" target="_blank"><img src="assets/sponsors/hotapi-logo.png" alt="HotAPI" width="100"><br><b>HotAPI</b></a></td>
+    <td><a href="https://hotapi.ai/en" target="_blank"><b>HotAPI</b></a> — 按量付费的 AI 视频与图像 API 网关，提供无限制和较宽松审核的模型，$10 起无月租。通过一个 API 调用 Seedance 2.6 和 2.6 Flash、Wan 3.0、HappyWan、MiniMax H3 与 Seedream 5.5，支持 USDT 和银行卡支付，失败任务自动退款。<a href="https://hotapi.ai/en/pricing" target="_blank">查看模型与实时价格</a>。</td>
+  </tr>
+  <tr>
     <td width="180" align="center"><a href="https://www.xuanshuapi.com/" target="_blank"><img src="assets/sponsors/xuanshuapi-logo.svg" alt="玄枢API" width="100"><br><b>玄枢API</b></a></td>
     <td><a href="https://www.xuanshuapi.com/" target="_blank"><b>玄枢API</b></a> — 面向企业、技术团队和个人开发者的新一代 AI 模型路由网关，提供企业级稳定性的全球顶级模型（Claude、GPT、Grok 等）一站式 API 接入。充值享八折，模型 2 折起，注册送 5 美金，企业支持开票；点<a href="https://www.xuanshuapi.com/register?aff=AWESOME-AI-TOOLS&promo=AWESOME-AI-TOOLS" target="_blank">此链接</a>注册额外获赠 5 美金额度。</td>
   </tr>
