@@ -473,6 +473,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | immersive-translate | Open source project. Immersive bilingual web translation extension | [GitHub](https://github.com/immersive-translate/immersive-translate/) <br> ![GitHub Repo stars](https://img.shields.io/github/stars/immersive-translate/immersive-translate?style=social)| Free |
 | openai-translator | Open source project. Crossword translation browser plugin and cross-platform desktop application based on ChatGPT API | [GitHub](https://github.com/nextai-translator/nextai-translator) <br> ![GitHub Repo stars](https://img.shields.io/github/stars/nextai-translator/nextai-translator?style=social)| Free, requires OpenAI API key |
 |RTranslator |RTranslator is an open-source, free, and offline real-time translation app for Android.|[GitHub](https://github.com/niedev/RTranslator) <br> ![GitHub Repo stars](https://img.shields.io/github/stars/niedev/RTranslator?style=social)|Free|
+| MangaTranslate | AI manga, manhwa, and comic translator supporting 30 source & 100+ target languages with 3 manga OCR engines, screentone-safe typesetting, Document v5 editor, browser extensions, Android/Windows apps, and a 13-tool Streamable HTTP MCP Server. | [URL](https://www.mangatranslate.com/) [GitHub](https://github.com/MangaTranslate/mangatranslate-mcp) | Free/Paid |
 
 ### Speech Recognition & Subtitles
 
