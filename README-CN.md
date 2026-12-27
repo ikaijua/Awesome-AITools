@@ -298,6 +298,7 @@
 | ArtificialWatch | 新 AI 模型发布即时提醒，覆盖各大实验室。每 60 秒扫描厂商 API，只有新模型真正响应 API 请求才会提醒；公开记录每次发布的首次发现与确认时间。邮件和推送提醒免费，付费方案增加短信和电话提醒。 | [官网](https://artificialwatch.com) | 免费/付费 |
 | NeoLabs | 按估值对 100+ 家 AI 研究实验室做的主观排名，给出清晰的「neolab」定义（顶尖研究员、重算力、无显著营收、$2.5 亿+ 融资），并对每家是否契合逐一判定。快速看清谁在造前沿模型、实验室格局如何演化。 | [官网](https://debarghyadas.com/neolabs/) | 免费 |
 | AIHOT | 跟踪中文 AI 行业动态，把同一事件的不同报道合成可追踪的时间线，保留原文入口，并提供日报、周报和月报。 | [官网](https://aihot.news/) | 免费 |
+| ToolTicker | 每日更新的开源公式 AI 工具排名指数，覆盖编程、图像、视频和音频四大类（共追踪 58 款工具：44 款主榜 + 14 款独立观察榜，自 2026-08-14 起已连续发布 135 份每日快照）。汇总 npm、GitHub、PyPI、VS Code、HuggingFace、Docker Hub、Discord、Hacker News、Reddit 与 Google Trends 等公开指标，采用透明的 v10 权重且无隐藏加权；每日快照以 CC-BY-4.0 协议开放 JSON 与 Markdown 双格式及来源依据。 | [官网](https://toolticker.tools/)、[方法论](https://toolticker.tools/methodology)、[JSON API](https://toolticker.tools/data/index.json) | 免费 |
 
 ### AI 安全与逆向工程
 | 名称 | 说明 | 链接 | 费用 |
