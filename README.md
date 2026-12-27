@@ -31,12 +31,12 @@ A huge thank you to our sponsors! Want to appear here? [Contact us](#become-spon
 
 <table>
   <tr>
-    <td width="180" align="center"><a href="https://hotapi.ai/en" target="_blank"><img src="assets/sponsors/hotapi-logo.png" alt="HotAPI" width="100"><br><b>HotAPI</b></a></td>
-    <td><a href="https://hotapi.ai/en" target="_blank"><b>HotAPI</b></a> — a pay-as-you-go AI video and image API gateway offering unrestricted and relaxed-moderation models, starting at $10 with no subscription. Access Seedance 2.6 and 2.6 Flash, Wan 3.0, HappyWan, MiniMax H3, and Seedream 5.5 through one API. Supports USDT and card payments; failed tasks are automatically refunded. <a href="https://hotapi.ai/en/pricing" target="_blank">View models and current pricing</a>.</td>
-  </tr>
-  <tr>
     <td width="180" align="center"><a href="https://www.xuanshuapi.com/" target="_blank"><img src="assets/sponsors/xuanshuapi-logo.svg" alt="Xuanshu API" width="100"><br><b>Xuanshu API</b></a></td>
     <td><a href="https://www.xuanshuapi.com/" target="_blank"><b>Xuanshu API</b></a> — a next-generation AI model routing gateway for enterprises, technical teams, and individual developers, providing one-stop API access to world-class top models (Claude, GPT, Grok, etc.) with enterprise-grade stability. Recharge and enjoy 20% off, models starting from 20% of the original price, $5 free upon registration, invoice support for enterprises. Click <a href="https://www.xuanshuapi.com/register?aff=AWESOME-AI-TOOLS&promo=AWESOME-AI-TOOLS" target="_blank">this link</a> to register and get an extra $5 credit.</td>
+  </tr>
+  <tr>
+    <td width="180" align="center"><a href="https://hotapi.ai/?ref=IKAIJUA&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=awesome-aitools" target="_blank"><img src="assets/sponsors/hotapi-logo.png" alt="HotAPI" width="100"><br><b>HotAPI</b></a></td>
+    <td><a href="https://hotapi.ai/?ref=IKAIJUA&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=awesome-aitools" target="_blank"><b>HotAPI</b></a> — Uncensored multi-model AI video &amp; image API gateway (96+ models including Seedance 2.6, Wan 3.0, MiniMax H3, and Seedream 5.5) with OpenAI-compatible endpoints, pay-as-you-go USDT/card billing, and 100% auto-refunds on failed tasks. <a href="https://hotapi.ai/?ref=IKAIJUA&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=awesome-aitools" target="_blank">Sign up</a> for +$3 bonus credits on your first $20+ top-up.</td>
   </tr>
   <tr>
     <td width="180" align="center"><a href="https://kasaro.com/?ref=ikaijua" target="_blank"><img src="assets/sponsors/kasaro-logo.svg" alt="Kasaro" width="100"><br><b>Kasaro</b></a></td>
@@ -398,6 +398,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 ### AI Infrastructure Platform
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
+| HotAPI | Multi-model AI video and image API gateway with OpenAI-compatible endpoints and pay-as-you-go billing. | [Website](https://hotapi.ai/?ref=IKAIJUA&utm_source=github&utm_medium=sponsorship&utm_campaign=awesome-aitools) | Paid (pay as you go) |
 | Hugging Face | 🌟 The leading open AI platform and community. Hosts 3M+ models, 500K+ datasets, and 1M+ demo Spaces (per the NVIDIA acquisition announcement, Sep 2026); powers model discovery, inference, fine-tuning, and deployment via the Hub, Transformers, Diffusers, and Accelerate ecosystems. [More Info](https://github.com/ikaijua/Awesome-AITools/discussions/1098) | [URL](https://huggingface.co/) [GitHub](https://github.com/huggingface) ![GitHub Repo stars](https://img.shields.io/github/stars/huggingface/transformers?style=social) | Free/Paid |
 | OpenRouter | 🌟 A unified API gateway for 500+ AI models (OpenAI, Anthropic, Google, DeepSeek, etc. across 80+ providers) behind a single OpenAI-compatible API key.<br>Pass-through pricing with a 5.5% credit-purchase fee; smart routing with automatic failover, free `:free` models, and BYOK. Processes 10+ trillion tokens/day; being acquired by Stripe (2026). [More Info](https://github.com/ikaijua/Awesome-AITools/discussions/990) | [URL](https://openrouter.ai/) | Free/Paid |
 | Google Colab | 🌟 Google's hosted Jupyter notebook environment — the de facto standard free GPU runtime for ML/AI work: the free tier includes GPU (T4-class) and TPU access with zero setup, Google Drive/GitHub integration, and shareable notebooks. Free-tier limits: ~15–30 dynamic GPU hours/week, sessions up to ~12 hours, 90-minute idle timeout, no availability guarantee. Paid Pro/Pro+ tiers unlock stronger GPUs and longer sessions. The first choice for running, fine-tuning and demoing models when you don't own hardware. [More Info](https://github.com/ikaijua/Awesome-AITools/discussions/2235) | [URL](https://colab.research.google.com/) | Free/Paid |
