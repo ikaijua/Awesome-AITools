@@ -29,20 +29,11 @@ A huge thank you to our sponsors! Want to appear here? [Contact us](#become-spon
 
 <br>
 
-*2026: Earth, Do You Copy?* — a 9-minute mini-documentary made together with AI on a year when AI outran our ability to adapt.
+*2026: Earth, Do You Copy?* — a 9-minute mini-doc made with AI: as AI races ahead, a look back at Earth from lunar distance.
 
 [![2026 Documentary: Earth, Do You Copy?](assets/sponsors/earth-do-you-copy-cover.jpg)](https://x.com/gaven4/status/2137564084698861775)
 
-Humanity flew back to the Moon — while down on Earth, AI outran our ability to adapt:
-
-- Frontier models racing ahead at breakneck pace.
-- Davos 2026: Demis Hassabis and Dario Amodei on stage together, alongside Geoffrey Hinton's warning.
-- The internet's viral "Big Sleep Theory".
-- Artemis II looking back at Earth.
-
-When machines run ahead of human consensus, how do we find our footing? This **9-minute** mini-doc looks back at our blue planet from the Moon's horizon — for everyone trying to stay grounded in 2026.
-
-👉 **[Watch the full documentary on X](https://x.com/gaven4/status/2137564084698861775)**
+👉 **[Watch on X](https://x.com/gaven4/status/2137564084698861775)**
 
 <p align="right"><sub>Featured documentary</sub></p>
 
