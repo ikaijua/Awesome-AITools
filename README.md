@@ -508,6 +508,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Grok Voice 3.0 | xAI's real-time speech-to-speech model for conversational agents and customer-support calls. Supports natural turn-taking, interruptions, multilingual conversation, and tool-driven workflows, with company-reported first-audio latency below one second. Available through the Voice Agent API; `grok-voice-latest` points to the current version. Billed at **$0.08/minute**; model quality and task costs depend on the workload. | [Official overview](https://x.ai/news/grok-voice-3)<br>[API documentation](https://docs.x.ai/developers/model-capabilities/audio/voice) | Paid |
 |vocalremover| Extract vocal and music|[URL](https://vocalremover.org/)|Free|
 |lala.ai|Extract vocal, accompaniment and various instruments from any audio and video|[URL](https://www.lalal.ai/)|Free/Paid|
+| CleanVideoSound | Separate dialogue from music in MP4 or MOV files. Preview the first 30 seconds locally. Full jobs process the extracted audio online and rebuild the MP4 in your browser. One-time minute packs. | [URL](https://cleanvideosound.com/) | Free/Paid |
 
 ### AI Music & Sound Effects
 | Name | Description | Links | Fees |
