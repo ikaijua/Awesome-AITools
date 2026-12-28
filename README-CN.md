@@ -30,8 +30,8 @@
 
 <table>
   <tr>
-    <td width="180" align="center"><a href="https://www.xuanshuapi.com/" target="_blank"><img src="assets/sponsors/xuanshuapi-logo.svg" alt="玄枢API" width="100"><br><b>玄枢API</b></a></td>
-    <td><a href="https://www.xuanshuapi.com/" target="_blank"><b>玄枢API</b></a> — 面向企业、技术团队和个人开发者的新一代 AI 模型路由网关，提供企业级稳定性的全球顶级模型（Claude、GPT、Grok 等）一站式 API 接入。充值享八折，模型 2 折起，注册送 5 美金，企业支持开票；点<a href="https://www.xuanshuapi.com/register?aff=AWESOME-AI-TOOLS&promo=AWESOME-AI-TOOLS" target="_blank">此链接</a>注册额外获赠 5 美金额度。</td>
+    <td width="180" align="center"><a href="https://hotapi.ai/?ref=IKAIJUA&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=awesome-aitools" target="_blank"><img src="assets/sponsors/hotapi-logo.png" alt="HotAPI" width="100"><br><b>HotAPI</b></a></td>
+    <td><a href="https://hotapi.ai/?ref=IKAIJUA&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=awesome-aitools" target="_blank"><b>HotAPI</b></a> — 面向全球开发者的无审查（Uncensored）多模型 AI 视频与图像 API 网关（覆盖 Seedance 2.6、Wan 3.0、MiniMax H3、Seedream 5.5 等 96+ 模型），支持按量付费（USDT / 国际卡，无需国内实名）及失败任务 100% 自动退款。通过<a href="https://hotapi.ai/?ref=IKAIJUA&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=awesome-aitools" target="_blank">推广链接</a>注册，首充满 $20 额外赠送 $3 额度。</td>
   </tr>
   <tr>
     <td width="180" align="center"><a href="https://kasaro.com/zh-hans/?ref=ikaijua" target="_blank"><img src="assets/sponsors/kasaro-logo.svg" alt="Kasaro" width="100"><br><b>Kasaro</b></a></td>
@@ -380,6 +380,7 @@
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
 | Seedance | 🌟 字节跳动的视频生成模型系列。**Seedance 2.6**（含旗舰版与 Flash 版，API 陆续开放）驱动即梦 / 小云雀等产品：在文生视频、图生视频、首尾帧控制与局部编辑基础上，进一步强化视频编辑、视频延长与多模态参考素材处理。人物动作一致性与镜头语言表现突出，适合短视频与广告内容生产。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1111) · [Skills](https://github.com/ikaijua/Awesome-AITools/discussions/1111#discussioncomment-18726373) · [实测对比](https://github.com/ikaijua/Awesome-AITools/discussions/1124) | [URL](https://dreamina.capcut.com/) | 免费/付费 |
+| HotAPI | 面向全球开发者的无审查（Uncensored）多模型 AI 视频与图像 API 网关，覆盖 Seedance 2.6、Wan 3.0、MiniMax H3、Seedream 5.5 等 96+ 模型，提供 OpenAI 兼容接口，支持 USDT 或国际银行卡按量付费、无需国内实名，失败任务 100% 自动退款。通过赞助链接注册，首充满 $20 额外赠送 $3 额度。 | [官网](https://hotapi.ai/?ref=IKAIJUA&utm_source=github&utm_medium=sponsorship&utm_campaign=awesome-aitools) | 付费（按量） |
 | Higgsfield | 🌟 多模型 AI 视频创作平台：一个订阅接入 15+ 第三方前沿模型（Seedance、Kling、Veo、Sora、Nano Banana 等），统一积分钱包。差异化在于 70+ 确定性电影运镜预设、Soul ID 跨镜头角色一致性（5 张以上参考照片训练）、自有 Soul 图像模型，面向营销和社媒内容团队。由前 Snap 生成式 AI 负责人 Alex Mashrabov 创立。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1057) | [URL](https://higgsfield.ai/) | 免费/付费 |
 | 通义万相 Wan / HappyWan | 🌱 阿里视频生成模型系列，包括 Wan 3.0 和 HappyWan，支持文本及多模态参考的视频生成与编辑。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1933) | [官网](https://tongyi.aliyun.com/wanxiang/videoCreation) [模型文档](https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference) | 免费/付费 |
 | MiniMax H3 | 🌱 MiniMax 开源的通用多模态生成系统，支持文生视频、图生视频、首尾帧生视频、文生音视频等，可通过 SGLang、vLLM、diffusers、ComfyUI 本地部署。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1114) | [GitHub](https://github.com/MiniMax-AI/MiniMax-H3) ![GitHub Repo stars](https://img.shields.io/github/stars/MiniMax-AI/MiniMax-H3?style=social), [HuggingFace](https://huggingface.co/MiniMaxAI/MiniMax-H3) | 免费 |
@@ -408,6 +409,7 @@
 ### AI基础设施平台
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
+| HotAPI | 面向全球开发者的无审查（Uncensored）多模型 AI 视频与图像 API 网关，覆盖 Seedance 2.6、Wan 3.0、MiniMax H3、Seedream 5.5 等 96+ 模型，提供 OpenAI 兼容接口，支持 USDT 或国际银行卡按量付费、无需国内实名，失败任务 100% 自动退款。通过赞助链接注册，首充满 $20 额外赠送 $3 额度。 | [官网](https://hotapi.ai/?ref=IKAIJUA&utm_source=github&utm_medium=sponsorship&utm_campaign=awesome-aitools) | 付费（按量） |
 | Hugging Face | 🌟 领先的开源 AI 平台与社区。托管 300 万+ 模型、50 万+ 数据集和 100 万+ Spaces 演示（2026 年 9 月英伟达收购公告口径）；通过 Hub、Transformers、Diffusers、Accelerate 等生态支持模型发现、推理、微调和部署。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1109) | [官网](https://huggingface.co/) [GitHub](https://github.com/huggingface) ![GitHub Repo stars](https://img.shields.io/github/stars/huggingface/transformers?style=social) | 免费/付费 |
 | OpenRouter | 🌟 集成 500+ AI 模型（OpenAI、Anthropic、Google、DeepSeek 等 80+ 家提供商）的统一 API 网关，一个 OpenAI 兼容 API Key 即可调用全部模型。<br>模型按厂商原价计费（充值收 5.5% 手续费），支持智能路由 / 故障转移、`:free` 免费模型和 BYOK 自带 Key。日处理 10+ 万亿 token；2026 年 8 月 Stripe 宣布同意收购。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/989) | [URL](https://openrouter.ai/) | 免费/付费 |
 | Google Colab | 🌟 Google 的托管 Jupyter 笔记本环境——AI/ML 领域事实标准的免费 GPU 运行时：免费档即可使用 GPU（T4 级）与 TPU，零配置、Google Drive/GitHub 集成、Notebook 可直接分享。免费档限制：每周约 15–30 GPU 小时动态额度（不保证可用）、单次会话最长约 12 小时、闲置 90 分钟断开；付费 Pro/Pro+ 解锁更强 GPU 与更长会话。没有本地硬件时运行、微调和演示模型的首选。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/2234) | [URL](https://colab.research.google.com/) | 免费/付费 |
