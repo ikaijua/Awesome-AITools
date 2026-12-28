@@ -3,6 +3,9 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added HotAPI to Video Creation and AI Infrastructure Platform
+- Merged ChatGPT/Codex, Claude/Claude Code, Gemini/Antigravity and Tencent Yuanbao/WorkBuddy into one entry per vendor in AI Assistants & Proprietary Models
+- Added Claude-Mem to Agent Memory & Context: Apache-2.0 cross-session memory system for coding agents with local stdio and OAuth 2.1 MCP support
 - Added TinCan to AI Agent: free native Android agent harness with bring-your-own provider, MCP tools, sub-agents, and on-device OCR/background removal (both EN/CN)
 - Added Muse Video 2 to Video Creation: Meta's 4–30s native-audio video model with reference inputs, clip extension and video-to-video editing (both EN/CN)
 - Added Muse Image 2 to AI Image Creation and UI Design: exact-size generation with up to 10 reference images and strong multi-image editing (both EN/CN)
