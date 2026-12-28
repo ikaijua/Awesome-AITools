@@ -29,7 +29,7 @@ A huge thank you to our sponsors! Want to appear here? [Contact us](#become-spon
 
 <br>
 
-**[2026: Earth, Do You Copy?](https://x.com/gaven4/status/2137564084698861775)**
+**[2026: Earth, Do You Copy?](https://x.com/gaven4/status/2137564084698861775)** — Runaway AI · Weightless Humanity: a 9-minute mini-doc made with AI, looking back at Earth as AI races ahead.
 
 [![2026 Documentary: Earth, Do You Copy?](assets/sponsors/earth-do-you-copy-cover.jpg)](https://x.com/gaven4/status/2137564084698861775)
 

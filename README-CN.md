@@ -28,7 +28,7 @@
 
 <br>
 
-**[《2026：地球，请回答》](https://b23.tv/8VR80yb)**
+**[《2026：地球，请回答》](https://b23.tv/8VR80yb)** ｜ 狂奔的 AI · 失重的人类 —— 与 AI 共剪的 9 分钟年度影像，从 40 万公里外回望地球。
 
 [![2026 年度纪录片《地球，请回答》](assets/sponsors/earth-please-answer-cover.jpg)](https://b23.tv/8VR80yb)
 
