@@ -29,20 +29,20 @@ A huge thank you to our sponsors! Want to appear here? [Contact us](#become-spon
 
 <br>
 
-*2026: Earth, Please Answer* — a 2026 documentary made together with AI about a year of runaway AI and weightless humanity.
+*2026: Earth, Do You Copy?* — a 9-minute mini-documentary made together with AI on a year when AI outran our ability to adapt.
 
-[![2026 Documentary: Earth, Please Answer](assets/sponsors/earth-please-answer-cover.jpg)](https://x.com/gaven4/status/2137226207485980788?s=19)
+[![2026 Documentary: Earth, Do You Copy?](assets/sponsors/earth-do-you-copy-cover.jpg)](https://x.com/gaven4/status/2137564084698861775)
 
-More than half a century after the last lunar mission, humanity headed back toward the Moon — while down on Earth, 400,000 km below, the year moved faster than any before it:
+Humanity flew back to the Moon — while down on Earth, AI outran our ability to adapt:
 
-- Frontier models and video generation surged ahead, with AI pushing into science and mathematics.
-- Rare warnings from Davos stages, and Geoffrey Hinton ("godfather of AI") sounding the alarm.
-- The internet's self-deprecating "Great Sleep Theory", and a tug-of-war over cyber offense and defense.
-- And a physical world still loud with conflict and everyday life.
+- Frontier models racing ahead at breakneck pace.
+- Davos 2026: Demis Hassabis and Dario Amodei on stage together, alongside Geoffrey Hinton's warning.
+- The internet's viral "Big Sleep Theory".
+- Artemis II looking back at Earth.
 
-When machines race ahead of human consensus, how should we meet the next generation of intelligence? This **9-minute** documentary, compiled and edited together with AI, is dedicated to everyone trying to stay grounded in a runaway year.
+When machines run ahead of human consensus, how do we find our footing? This **9-minute** mini-doc looks back at our blue planet from the Moon's horizon — for everyone trying to stay grounded in 2026.
 
-👉 **[Watch the full documentary on X](https://x.com/gaven4/status/2137226207485980788?s=19)**
+👉 **[Watch the full documentary on X](https://x.com/gaven4/status/2137564084698861775)**
 
 <p align="right"><sub>Featured documentary</sub></p>
 
