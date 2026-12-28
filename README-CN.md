@@ -105,6 +105,7 @@
 | Minimax | MiniMax 的 AI 助手与模型服务，旗舰模型 **MiniMax M4** 面向多模态理解、长程编程和智能体任务；可用性因产品与套餐而异。 | 1. [URL](https://www.minimax.io/)<br>2. [API](https://platform.minimaxi.com/) | 免费/付费 |
 | Grok | SpaceXAI（原 xAI）的 AI 助手，当前最强模型：**Grok 4.7**（主打编程与知识工作，500K 上下文，支持文本与图像输入）。**核心差异：** 实时 X 数据访问 —— 可直接调用 X 帖子作为信息源，实时新闻和事件跟踪能力强。 | 1. [URL](https://x.com/i/grok)<br>2. [API](https://console.x.ai/) | 免费/付费 |
 | Meta Muse | 🌱 Meta 的个人 AI 智能体，可代办差旅、购物、表单和邮件日历任务，在隔离虚拟机中执行，敏感操作需用户确认。**Muse Wonder** 计划优先向 Muse 订阅用户推出；开发者已可通过 Meta Model API、Muse Code 使用 Wonder，Wonder Full 则面向 Muse Code 订阅用户。**Muse Ember 1.1** 是面向高频编程和智能体子任务的低成本模型，可通过 Meta Model API 和 Muse Code 使用；API 按量付费，第三方提供限额免费入口。服务可用范围因地区及产品而异。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1010) | 1. [URL](https://muse.ai/)<br>2. [API](https://dev.meta.ai/docs/muse-ember) | 免费/付费 |
+| NeoUGC | 多模型 AI UGC 短视频广告平台，支持 15 款原生音画视频模型（MiniMax H3/Google Omni/Veo 3.1/Kling 3.0/Seedance 2.5）逐镜头复刻、静音/失败自动退积分，附免费在线工具集与开源 Agent Skills + 远程 MCP。 | [Website](https://neougc.com/zh) / [MCP](https://neougc.com/mcp) / [GitHub](https://github.com/neougc/agent-skills) | Freemium（免费工具与 MCP 报价；$1.99 一次性体验包不续费） |
 
 ### 开源大语言模型
 | 名称 | 说明 | 链接 | 费用 |
