@@ -29,6 +29,24 @@ A huge thank you to our sponsors! Want to appear here? [Contact us](#become-spon
 
 <br>
 
+*2026: Earth, Please Answer* — a 2026 documentary made together with AI about a year of runaway AI and weightless humanity.
+
+[![2026 Documentary: Earth, Please Answer](assets/sponsors/earth-please-answer-cover.jpg)](https://x.com/gaven4/status/2137226207485980788?s=19)
+
+More than half a century after the last lunar mission, humanity headed back toward the Moon — while down on Earth, 400,000 km below, the year moved faster than any before it:
+
+- Frontier models and video generation surged ahead, with AI pushing into science and mathematics.
+- Rare warnings from Davos stages, and Geoffrey Hinton ("godfather of AI") sounding the alarm.
+- The internet's self-deprecating "Great Sleep Theory", and a tug-of-war over cyber offense and defense.
+- And a physical world still loud with conflict and everyday life.
+
+When machines race ahead of human consensus, how should we meet the next generation of intelligence? This **9-minute** documentary, compiled and edited together with AI, is dedicated to everyone trying to stay grounded in a runaway year.
+
+👉 **[Watch the full documentary on X](https://x.com/gaven4/status/2137226207485980788?s=19)**
+
+<p align="right"><sub>Featured documentary</sub></p>
+
+<br>
 <table>
   <tr>
     <td width="180" align="center"><a href="https://hotapi.ai/?ref=IKAIJUA&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=awesome-aitools" target="_blank"><img src="assets/sponsors/hotapi-logo.png" alt="HotAPI" width="100"><br><b>HotAPI</b></a></td>
