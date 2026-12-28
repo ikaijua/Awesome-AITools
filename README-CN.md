@@ -188,6 +188,7 @@
 
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
+| DoneOrNot | 为 AI 编程智能体的工作生成可验证回执，包含 git diff、测试结果、文件哈希、密钥扫描与通过/不通过结论 | [GitHub](https://github.com/apples090/done-or-not) ![GitHub Repo stars](https://img.shields.io/github/stars/apples090/done-or-not?style=social) | 免费 |
 | git-lrc | 免费、无限制的 AI 代码审查，每次提交自动运行。 | [GitHub](https://github.com/HexmosTech/git-lrc) ![GitHub Repo stars](https://img.shields.io/github/stars/HexmosTech/git-lrc?style=social) | 免费 |
 | alibaba/open-code-review | 阿里巴巴开源的 AI 代码评审 CLI/Agent。基于确定性流水线与 LLM Agent 审查 Git diff，支持行级评论、OpenAI/Anthropic 兼容模型端点、自定义规则、JSON CI 输出、WebUI 会话查看，以及 Claude Code/Codex 集成。 | [GitHub](https://github.com/alibaba/open-code-review) ![GitHub Repo stars](https://img.shields.io/github/stars/alibaba/open-code-review?style=social) | 免费 |
 | Kodus | 开源代码审查智能体。 | [GitHub](https://github.com/kodustech/kodus-ai/) ![GitHub Repo stars](https://img.shields.io/github/stars/kodustech/kodus-ai?style=social) | 免费/付费 |

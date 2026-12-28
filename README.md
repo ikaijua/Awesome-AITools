@@ -185,6 +185,7 @@ Code review, debugging, development conventions, configuration, and companion to
 
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
+| DoneOrNot | Verifies AI coding agent work with a receipt containing the git diff, test results, file hashes, secret scanning and a pass or fail verdict | [GitHub](https://github.com/apples090/done-or-not) ![GitHub Repo stars](https://img.shields.io/github/stars/apples090/done-or-not?style=social) | Free |
 | git-lrc | Free, Unlimited AI Code Reviews That Run on Every Commit | [GitHub](https://github.com/HexmosTech/git-lrc) <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/HexmosTech/git-lrc?style=social"> | Free|
 | alibaba/open-code-review | Open-source AI code-review CLI/agent by Alibaba. Reviews Git diffs with deterministic pipelines plus an LLM agent, supports line-level comments, configurable OpenAI/Anthropic-compatible endpoints, custom rules, JSON CI output, WebUI session viewer, and Claude Code/Codex integrations. | [GitHub](https://github.com/alibaba/open-code-review) ![GitHub Repo stars](https://img.shields.io/github/stars/alibaba/open-code-review?style=social) | Free |
 | Kodus | Open Source Code Review Agent | [GitHub](https://github.com/kodustech/kodus-ai/) <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/kodustech/kodus-ai?style=social"> | Free/Paid|
