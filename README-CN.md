@@ -544,6 +544,7 @@
 | Stable Audio | Stability AI 旗下的 AI 音乐、音效生成应用：从文本提示词生成完整曲目与音效。当前版本 **Stable Audio 3.0**（2026 年 5 月 20 日发布）。 | [URL](https://www.stableaudio.com/) | 免费/付费 |
 |OptimizerAI|音效生成|[URL](https://www.optimizerai.xyz/) [官方推文介绍](https://twitter.com/OptimizerAI/status/1779881263358419243)|免费/付费|
 | SFX Engine | AI 音效生成工具。 | [URL](https://sfxengine.com/) | 免费/付费 |
+| VocalSpark | AI 声乐训练与人声声学分析工具，提供实时 ±1 音分 YIN 音高追踪、3D 引导开嗓热身及 13 款免登录浏览器声乐诊断工具（音域测试、实时音调仪、音准与音程测试）。 | [URL](https://vocalspark.app/) | 免费/付费 |
 
 ### 学术科研
 | 名称 | 说明 | 链接 | 费用 |
