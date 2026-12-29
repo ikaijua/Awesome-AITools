@@ -26,14 +26,14 @@
 <details open>
 <summary>点击折叠</summary>
 
-<br>
-
-<table>
-  <tr>
-    <td width="200"><a href="https://b23.tv/8VR80yb"><img src="assets/sponsors/earth-please-answer-cover.jpg" alt="2026 年度纪录片《地球，请回答》" width="200"></a></td>
-    <td><b><a href="https://b23.tv/8VR80yb">《2026：地球，请回答》</a></b><br>狂奔的 AI · 失重的人类——与 AI 共剪的 9 分钟年度影像。<br><a href="https://b23.tv/8VR80yb">B站观看 ↗</a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://b23.tv/8VR80yb"><strong>《2026：地球，请回答》</strong></a><br>
+  <sub>狂奔的 AI · 失重的人类</sub>
+</p>
+<p align="center">
+  <a href="https://b23.tv/8VR80yb"><img src="assets/sponsors/earth-please-answer-cover.jpg" alt="2026 年度纪录片《地球，请回答》" width="400"></a><br>
+  <a href="https://b23.tv/8VR80yb">在 B 站观看 · 9 分钟 ↗</a>
+</p>
 
 <table>
   <tr>

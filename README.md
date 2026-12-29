@@ -27,14 +27,14 @@ A huge thank you to our sponsors! Want to appear here? [Contact us](#become-spon
 <details open>
 <summary>Click to collapse</summary>
 
-<br>
-
-<table>
-  <tr>
-    <td width="200"><a href="https://x.com/gaven4/status/2137564084698861775"><img src="assets/sponsors/earth-do-you-copy-cover.jpg" alt="2026 Documentary: Earth, Do You Copy?" width="200"></a></td>
-    <td><b><a href="https://x.com/gaven4/status/2137564084698861775">2026: Earth, Do You Copy?</a></b><br>Runaway AI · Weightless Humanity — a 9-minute mini-documentary made with AI.<br><a href="https://x.com/gaven4/status/2137564084698861775">Watch on X ↗</a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://x.com/gaven4/status/2137564084698861775"><strong>2026: Earth, Do You Copy?</strong></a><br>
+  <sub>Runaway AI · Weightless Humanity</sub>
+</p>
+<p align="center">
+  <a href="https://x.com/gaven4/status/2137564084698861775"><img src="assets/sponsors/earth-do-you-copy-cover.jpg" alt="2026 Documentary: Earth, Do You Copy?" width="400"></a><br>
+  <a href="https://x.com/gaven4/status/2137564084698861775">Watch on X · 9 min ↗</a>
+</p>
 
 <table>
   <tr>
