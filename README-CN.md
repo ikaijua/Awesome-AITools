@@ -17,10 +17,6 @@
 - [AI新闻动态](https://github.com/ikaijua/Awesome-AITools/discussions?discussions_q=is%3Aopen+label%3A%22AI+news%22)
 - [赞助项目/赞赏支持](#赞助项目-赞赏支持)
 
-<p align="center">
-  <a href="https://b23.tv/8VR80yb"><img src="assets/sponsors/earth-please-answer-cover.jpg" alt="在哔哩哔哩观看《2026：地球，请回答》" width="400"></a>
-</p>
-
 ## 💎 赞助商
 
 非常感谢赞助商的慷慨支持！有意赞助请[联系我们](#赞助项目-赞赏支持)。
@@ -38,6 +34,11 @@
     <td><a href="https://kasaro.com/zh-hans/?ref=ikaijua" target="_blank"><b>Kasaro</b></a>：为 AI Agent 和公开网页数据采集提供住宅代理，每 GB 0.30 美元，按量付费，已购买的额度不过期，覆盖 150 多个国家，支持 HTTP、HTTPS 和 SOCKS5。通过<a href="https://kasaro.com/?ref=ikaijua" target="_blank">此链接</a>注册可得 10 GB，30 天内有效。（推广链接，购买后本项目可获得佣金）</td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="https://b23.tv/8VR80yb"><img src="assets/sponsors/earth-please-answer-cover.jpg" alt="在哔哩哔哩观看《2026：地球，请回答》" width="400"></a>
+</p>
+
 </details>
 
 ## 全部分类

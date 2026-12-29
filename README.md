@@ -20,10 +20,6 @@ This repo collects awesome AI tools. Welcome everyone to recommend more awesome 
 - [AI News](https://github.com/ikaijua/Awesome-AITools/discussions?discussions_q=is%3Aopen+label%3A%22ai%E2%80%91news%E2%80%91en%22)
 - [Become Sponsors](#become-sponsors)
 
-<p align="center">
-  <a href="https://x.com/gaven4/status/2137564084698861775"><img src="assets/sponsors/earth-do-you-copy-cover.jpg" alt="Watch 2026: Earth, Do You Copy? on X" width="400"></a>
-</p>
-
 ## 💎 Sponsor
 
 A huge thank you to our sponsors! Want to appear here? [Contact us](#become-sponsors).
@@ -41,6 +37,11 @@ A huge thank you to our sponsors! Want to appear here? [Contact us](#become-spon
     <td><a href="https://kasaro.com/?ref=ikaijua" target="_blank"><b>Kasaro</b></a> provides residential proxies for AI agents and public web data collection at $0.30 per GB, with pay-as-you-go pricing and purchased credits that never expire. Covers 150+ countries and supports HTTP, HTTPS, and SOCKS5. Register through <a href="https://kasaro.com/?ref=ikaijua" target="_blank">this link</a> to receive 10 GB, valid for 30 days. (Affiliate link: this project may earn a commission if you make a purchase.)</td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="https://x.com/gaven4/status/2137564084698861775"><img src="assets/sponsors/earth-do-you-copy-cover.jpg" alt="Watch 2026: Earth, Do You Copy? on X" width="400"></a>
+</p>
+
 </details>
 
 ## All Categories
