@@ -20,21 +20,21 @@ This repo collects awesome AI tools. Welcome everyone to recommend more awesome 
 - [AI News](https://github.com/ikaijua/Awesome-AITools/discussions?discussions_q=is%3Aopen+label%3A%22ai%E2%80%91news%E2%80%91en%22)
 - [Become Sponsors](#become-sponsors)
 
+<p align="center">
+  <strong>2026: Earth, Do You Copy?</strong><br>
+  Runaway AI. Weightless Humanity.
+</p>
+<p align="center">
+  <a href="https://x.com/gaven4/status/2137564084698861775"><img src="assets/sponsors/earth-do-you-copy-cover.jpg" alt="2026 Documentary: Earth, Do You Copy?" width="400"></a><br>
+  <a href="https://x.com/gaven4/status/2137564084698861775">▶ Watch the film</a> · 9 min
+</p>
+
 ## 💎 Sponsor
 
 A huge thank you to our sponsors! Want to appear here? [Contact us](#become-sponsors).
 
 <details open>
 <summary>Click to collapse</summary>
-
-<p align="center">
-  <a href="https://x.com/gaven4/status/2137564084698861775"><strong>2026: Earth, Do You Copy?</strong></a><br>
-  <sub>Runaway AI · Weightless Humanity</sub>
-</p>
-<p align="center">
-  <a href="https://x.com/gaven4/status/2137564084698861775"><img src="assets/sponsors/earth-do-you-copy-cover.jpg" alt="2026 Documentary: Earth, Do You Copy?" width="400"></a><br>
-  <a href="https://x.com/gaven4/status/2137564084698861775">Watch on X · 9 min ↗</a>
-</p>
 
 <table>
   <tr>
