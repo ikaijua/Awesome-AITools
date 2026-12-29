@@ -18,12 +18,7 @@
 - [赞助项目/赞赏支持](#赞助项目-赞赏支持)
 
 <p align="center">
-  <strong>2026：地球，请回答</strong><br>
-  狂奔的 AI，失重的人类。
-</p>
-<p align="center">
-  <a href="https://b23.tv/8VR80yb"><img src="assets/sponsors/earth-please-answer-cover.jpg" alt="2026 年度纪录片《地球，请回答》" width="400"></a><br>
-  <a href="https://b23.tv/8VR80yb">▶ 观看影片</a> · 9 分钟
+  <a href="https://b23.tv/8VR80yb"><img src="assets/sponsors/earth-please-answer-cover.jpg" alt="在哔哩哔哩观看《2026：地球，请回答》" width="400"></a>
 </p>
 
 ## 💎 赞助商
