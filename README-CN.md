@@ -383,6 +383,8 @@
 | Skybox AI | 输入文字生成360度全景图片 | [URL](https://www.blockadelabs.com/)| 免费/ 付费|
 | Stitch | Google Labs 推出的 AI 驱动 UI 设计工具，主打“氛围设计（vibe design）”。支持通过文字提示、草图或语音生成高保真多屏原型、设计系统和前端代码，可导出到 Figma 或 Google AI Studio，并提供 MCP Server 与 SDK 供编码代理调用。 | [官网](https://stitch.withgoogle.com/) | 免费 |
 | Anatomy | Claude Code / Codex / OpenCode / Antigravity 的 Agent Skill，能把技术概念解释成可交互的等距 SVG 图解。它不画普通框图，而是先「发明」一个工作原理就是该概念的实物——比如把令牌桶限流器变成弹子锁、把 GPU 上下文共享变成龙门绘图仪——再用自研 kit 渲染为 SVG、SVG+WebGL 着色器或真 3D。输出可为独立 HTML、单张 SVG 或 React/Next.js 组件，并自带几何审计和无头 Chrome 校验。 | [GitHub](https://github.com/wheresryan22/anatomy) ![GitHub Repo stars](https://img.shields.io/github/stars/wheresryan22/anatomy?style=social) | 免费 |
+| PixBrisk | 面向跨境电商卖家与创作者的浏览器端侧图像工程工具：支持零上传本地 RGB(255,255,255) 纯白检测、亚马逊 85% 主体占比校验、精确 KB 压缩、300/600 DPI 元数据注入、本地 HEIC 转换与社媒安全区参考线。 | [官网](https://pixbrisk.com/en) | 免费/付费 |
+| VeriBooth | 面向全球 10 种语言的隐私优先证件照生物合规工作室：支持免费浏览器端侧 12 项生物合规自检、零美颜零改脸（STRICT_BIOMETRIC）、美签 DS-160 ≤240KB 精确达标、300 DPI 导出与 4×6 冲印拼版。 | [官网](https://veribooth.com/en) [开源规格库](https://github.com/Jeazun/global-id-photo-specs) | 免费/付费 |
 
 ### AI 视频创作
 | 名称 | 说明 | 链接 | 费用 |
