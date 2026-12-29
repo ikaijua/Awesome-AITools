@@ -24,6 +24,10 @@
 <details open>
 <summary>点击折叠</summary>
 
+<p align="center">
+  <a href="https://b23.tv/8VR80yb"><img src="assets/sponsors/earth-please-answer-cover.jpg" alt="在哔哩哔哩观看《2026：地球，请回答》" width="400"></a>
+</p>
+
 <table>
   <tr>
     <td width="180" align="center"><a href="https://hotapi.ai/?ref=IKAIJUA&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=awesome-aitools" target="_blank"><img src="assets/sponsors/hotapi-logo.png" alt="HotAPI" width="100"><br><b>HotAPI</b></a></td>
@@ -34,10 +38,6 @@
     <td><a href="https://kasaro.com/zh-hans/?ref=ikaijua" target="_blank"><b>Kasaro</b></a>：为 AI Agent 和公开网页数据采集提供住宅代理，每 GB 0.30 美元，按量付费，已购买的额度不过期，覆盖 150 多个国家，支持 HTTP、HTTPS 和 SOCKS5。通过<a href="https://kasaro.com/?ref=ikaijua" target="_blank">此链接</a>注册可得 10 GB，30 天内有效。（推广链接，购买后本项目可获得佣金）</td>
   </tr>
 </table>
-
-<p align="center">
-  <a href="https://b23.tv/8VR80yb"><img src="assets/sponsors/earth-please-answer-cover.jpg" alt="在哔哩哔哩观看《2026：地球，请回答》" width="400"></a>
-</p>
 
 </details>
 
