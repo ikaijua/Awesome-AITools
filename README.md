@@ -29,15 +29,13 @@ A huge thank you to our sponsors! Want to appear here? [Contact us](#become-spon
 
 <br>
 
-**[2026: Earth, Do You Copy?](https://x.com/gaven4/status/2137564084698861775)** — Runaway AI · Weightless Humanity: a 9-minute mini-doc made with AI, looking back at Earth as AI races ahead.
+<table>
+  <tr>
+    <td width="200"><a href="https://x.com/gaven4/status/2137564084698861775"><img src="assets/sponsors/earth-do-you-copy-cover.jpg" alt="2026 Documentary: Earth, Do You Copy?" width="200"></a></td>
+    <td><b><a href="https://x.com/gaven4/status/2137564084698861775">2026: Earth, Do You Copy?</a></b><br>Runaway AI · Weightless Humanity — a 9-minute mini-documentary made with AI.<br><a href="https://x.com/gaven4/status/2137564084698861775">Watch on X ↗</a></td>
+  </tr>
+</table>
 
-[![2026 Documentary: Earth, Do You Copy?](assets/sponsors/earth-do-you-copy-cover.jpg)](https://x.com/gaven4/status/2137564084698861775)
-
-👉 **[Watch on X](https://x.com/gaven4/status/2137564084698861775)**
-
-<p align="right"><sub>Featured documentary</sub></p>
-
-<br>
 <table>
   <tr>
     <td width="180" align="center"><a href="https://hotapi.ai/?ref=IKAIJUA&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=awesome-aitools" target="_blank"><img src="assets/sponsors/hotapi-logo.png" alt="HotAPI" width="100"><br><b>HotAPI</b></a></td>

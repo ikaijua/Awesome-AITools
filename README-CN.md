@@ -28,15 +28,13 @@
 
 <br>
 
-**[《2026：地球，请回答》](https://b23.tv/8VR80yb)** ｜ 狂奔的 AI · 失重的人类 —— 与 AI 共剪的 9 分钟年度影像，从 40 万公里外回望地球。
+<table>
+  <tr>
+    <td width="200"><a href="https://b23.tv/8VR80yb"><img src="assets/sponsors/earth-please-answer-cover.jpg" alt="2026 年度纪录片《地球，请回答》" width="200"></a></td>
+    <td><b><a href="https://b23.tv/8VR80yb">《2026：地球，请回答》</a></b><br>狂奔的 AI · 失重的人类——与 AI 共剪的 9 分钟年度影像。<br><a href="https://b23.tv/8VR80yb">B站观看 ↗</a></td>
+  </tr>
+</table>
 
-[![2026 年度纪录片《地球，请回答》](assets/sponsors/earth-please-answer-cover.jpg)](https://b23.tv/8VR80yb)
-
-👉 **[B站观看完整版](https://b23.tv/8VR80yb)**
-
-<p align="right"><sub>年度纪录片推荐</sub></p>
-
-<br>
 <table>
   <tr>
     <td width="180" align="center"><a href="https://hotapi.ai/?ref=IKAIJUA&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=awesome-aitools" target="_blank"><img src="assets/sponsors/hotapi-logo.png" alt="HotAPI" width="100"><br><b>HotAPI</b></a></td>
