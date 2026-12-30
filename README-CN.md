@@ -17,8 +17,6 @@
 - [AI新闻动态](https://github.com/ikaijua/Awesome-AITools/discussions?discussions_q=is%3Aopen+label%3A%22AI+news%22)
 - [赞助项目/赞赏支持](#赞助项目-赞赏支持)
 
-
-
 ## 💎 赞助商
 
 非常感谢赞助商的慷慨支持！有意赞助请[联系我们](#赞助项目-赞赏支持)。
@@ -26,33 +24,21 @@
 <details open>
 <summary>点击折叠</summary>
 
-<br>
-
-Zapply 是一个求职申请平台，提供自动填写申请的 Chrome 扩展、职位信息、多份简历档案和申请进度跟踪。
-
-[![使用 Zapply 快速申请职位](apply-faster-banner.png)](https://app.zapply.jobs/onboarding/?ref=github-cta-ikaijua)
-
-Zapply 提供：
-
-- Chrome 扩展，帮助快速自动填写职位申请。
-- 专属职位页面，展示不同岗位的最新招聘信息。
-- 多份个人档案，适用于不同简历和求职岗位。
-- 求职申请跟踪，以及连续申请记录和坚持奖励。
-
 <p align="center">
-<a href="https://app.zapply.jobs/onboarding/?ref=github-cta-ikaijua">
-<img src="get-started-button.png" alt="访问 Zapply" width="700">
-</a> </p>
+  <a href="https://b23.tv/8VR80yb"><img src="assets/sponsors/earth-please-answer-cover.jpg" alt="在哔哩哔哩观看《2026：地球，请回答》" width="400"></a>
+</p>
 
-<p align="right"><sub>由 Zapply 赞助</sub></p>
-
-<br>
 <table>
   <tr>
-    <td width="180" align="center"><a href="https://www.xuanshuapi.com/" target="_blank"><img src="assets/sponsors/xuanshuapi-logo.svg" alt="玄枢API" width="100"><br><b>玄枢API</b></a></td>
-    <td><a href="https://www.xuanshuapi.com/" target="_blank"><b>玄枢API</b></a> — 面向企业、技术团队和个人开发者的新一代 AI 模型路由网关，提供企业级稳定性的全球顶级模型（Claude、GPT、Grok 等）一站式 API 接入。充值享八折，模型 2 折起，注册送 5 美金，企业支持开票；点<a href="https://www.xuanshuapi.com/register?aff=AWESOME-AI-TOOLS&promo=AWESOME-AI-TOOLS" target="_blank">此链接</a>注册额外获赠 5 美金额度。</td>
+    <td width="180" align="center"><a href="https://hotapi.ai/?ref=IKAIJUA&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=awesome-aitools" target="_blank"><img src="assets/sponsors/hotapi-logo.png" alt="HotAPI" width="100"><br><b>HotAPI</b></a></td>
+    <td><a href="https://hotapi.ai/?ref=IKAIJUA&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=awesome-aitools" target="_blank"><b>HotAPI</b></a> — 面向全球开发者的无审查（Uncensored）多模型 AI 视频与图像 API 网关（覆盖 Seedance 2.6、Wan 3.0、MiniMax H3、Seedream 5.5 等 96+ 模型），支持按量付费（USDT / 国际卡，无需国内实名）及失败任务 100% 自动退款。通过<a href="https://hotapi.ai/?ref=IKAIJUA&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=awesome-aitools" target="_blank">推广链接</a>注册，首充满 $20 额外赠送 $3 额度。</td>
+  </tr>
+  <tr>
+    <td width="180" align="center"><a href="https://kasaro.com/zh-hans/?ref=ikaijua" target="_blank"><img src="assets/sponsors/kasaro-logo.svg" alt="Kasaro" width="100"><br><b>Kasaro</b></a></td>
+    <td><a href="https://kasaro.com/zh-hans/?ref=ikaijua" target="_blank"><b>Kasaro</b></a>：为 AI Agent 和公开网页数据采集提供住宅代理，每 GB 0.30 美元，按量付费，已购买的额度不过期，覆盖 150 多个国家，支持 HTTP、HTTPS 和 SOCKS5。通过<a href="https://kasaro.com/?ref=ikaijua" target="_blank">此链接</a>注册可得 10 GB，30 天内有效。（推广链接，购买后本项目可获得佣金）</td>
   </tr>
 </table>
+
 </details>
 
 ## 全部分类
@@ -99,18 +85,18 @@ Zapply 提供：
 ### AI 助手与专有模型
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
-| ChatGPT | 🌟 OpenAI 的 AI 助手，当前最强模型：**GPT-6.3 Astra，用来处理复杂编程、视觉设计与专业知识工作**，原生理解音视频并支持 Codex 长时持续模式；日常主力为 **GPT-6.2 Sol**，搭配 GPT-6.1 Terra、Luna 兼顾速度与成本。<br>**核心优势：**<br>1. **旗舰模型能力在第一梯队，图像生成模型行业最强。**<br>2. 持久记忆和用户画像——跨会话记住偏好、续聊最自然。<br>3. 通用能力最均衡，适合日常、编程和创意写作。<br>4. 相比 Claude，对特定区域用户的风控没那么严格。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1079)<br>[开通 ChatGPT 订阅经验](https://github.com/ikaijua/Awesome-AITools/discussions/1025) | 1. [URL](https://chatgpt.com)<br>2. [API](https://platform.openai.com/) | 免费/付费 |
+| Gemini / Antigravity | 🌟 Google 的多模态 AI 助手与智能体编程平台。Gemini 可处理文本、图像、音频和视频：Carbon 面向高难长程任务，Neon 侧重高效编程与知识工作，Helium 适合快速日常及智能体任务；授权后可连接 Gmail、Drive 和 Calendar，Deep Research 汇总多源资料生成报告，符合条件的套餐上下文最高 100 万 token。<br><br>**Antigravity** 提供桌面/Web 应用、终端 CLI、IDE 扩展与 SDK，可跨项目并行委派智能体，在编辑器、终端和浏览器中编码与验证，并交付计划、截图供审查；支持 Gemini 及部分第三方模型，权限因套餐而异。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1108) [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1468) | [Gemini](https://gemini.google.com)<br>[API](https://aistudio.google.com/)<br>[Antigravity](https://antigravity.google/) | 免费/付费 |
+| ChatGPT / Codex | 🌟 OpenAI 的 AI 助手与开源编程智能体。ChatGPT 当前最强模型：**GPT-6.3 Astra，用于复杂编程、视觉设计与专业知识工作**，原生理解音视频并支持 Codex 长时持续模式；日常主力 **GPT-6.2 Sol**，搭配 GPT-6.1 Terra、Luna 兼顾速度与成本；旗舰推理与图像生成能力突出，具备持久记忆和用户画像。<br><br>**Codex** 为 Apache-2.0 开源终端智能体（Rust），覆盖 CLI、IDE 扩展、桌面 App 与 Codex Web 云端任务，内置内核级沙箱、MCP、Skills/Plugins/Hooks、子代理和 Remote SSH，会话经 ChatGPT relay 在手机/桌面/Web 同步。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1079)<br>[开通 ChatGPT 订阅经验](https://github.com/ikaijua/Awesome-AITools/discussions/1025) | [ChatGPT](https://chatgpt.com)<br>[API](https://platform.openai.com/)<br>[Codex](https://github.com/openai/codex) ![GitHub Repo stars](https://img.shields.io/github/stars/openai/codex?style=social) | 免费/付费 |
+| Claude / Claude Code | 🌟 Anthropic 的 AI 助手与编程智能体。Fable 5.2 面向高难技术任务，Opus 5.6 适合日常复杂工作，Sonnet 5.6 和 Haiku 兼顾速度与成本；Cowork 结合本地文件与已连接应用制作文档、表格和演示文稿。订阅与 API 用量分别计费。<br><br>**Claude Code** 处理代码、文件与终端任务，覆盖终端 CLI、IDE 插件、桌面 App 和 Web，具备长上下文代码理解、跨文件编辑、shell 执行、MCP、Skills/Hooks/子代理、CLAUDE.md 项目规则与自动记忆，支持 Remote Control 从手机或浏览器续跑本地会话。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1104) [对比](https://github.com/ikaijua/Awesome-AITools/discussions/1117) | [Claude](https://claude.ai/)<br>[API](https://console.anthropic.com/)<br>[Claude Code](https://github.com/anthropics/claude-code) ![GitHub Repo stars](https://img.shields.io/github/stars/anthropics/claude-code?style=social) | 免费/付费 |
 | 豆包 | 🌟 字节跳动的 AI 助手，支持对话、写作、联网搜索和多模态交互。办公 Agent 豆包工作可制作文档、表格和演示文稿，操作虚拟桌面和浏览器（Computer Use），并支持飞书协作及选择豆包、Kimi、GLM、DeepSeek 等供应商的模型；可用模型与额度以产品界面为准。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/944) | [URL](https://www.doubao.com/) | 免费/付费 |
-| Claude | 🌟 Anthropic 的 AI 助手，擅长编程与知识工作。Fable 5.2 面向高难技术任务，Opus 5.6 适合日常复杂工作，Sonnet 5.6 和 Haiku 兼顾速度与成本。Claude Code 可修改、测试和排查代码；Cowork 可结合本地文件与已连接应用制作文档、表格和演示文稿。Skills、连接器和子代理支持可复用工作流。Claude 订阅与 API 用量分别计费。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1104) | 1. [URL](https://claude.ai/)<br>2. [API](https://console.anthropic.com/) | 免费/付费 |
-| Gemini | 🌟 Google 的多模态 AI 助手，可处理文本、图像、音频和视频。Carbon 面向高难长程任务，Neon 侧重高效编程与知识工作，Helium 适合快速日常及智能体任务。授权后可连接 Gmail、Drive 和 Calendar；Deep Research 汇总多源资料生成报告，Gemini agent 可在支持的地区处理多步骤任务。符合条件的套餐上下文窗口最高 100 万 token；功能和额度因模式、账号及地区而异。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1108) | 1. [URL](https://gemini.google.com/)<br>2. [API](https://aistudio.google.com/) | 免费/付费 |
 | DeepSeek | DeepSeek 的 AI 助手，支持推理、编程、联网搜索和文件分析。网页、App 与 API 已更新至 **DeepSeek-V4.1-Flash-1214**；模型支持多模态理解和工具调用，电脑操作需配合执行框架与授权。开放权重采用 MIT 许可；网页及 App 与 API 的功能和费用以各自产品说明为准。 | 1. [URL](https://chat.deepseek.com/)<br>2. [API](https://platform.deepseek.com/) | 免费/付费 |
 | 月之暗面的 Kimi Chat | Moonshot AI 的 AI 助手，适合长文档分析、编程与研究。Kimi K3.1 Pro 面向复杂任务，K3.2 Flash 侧重快速、低成本的日常任务；模型支持长上下文及多模态输入。Kimi Code 可辅助项目开发，3D Make 支持模型创作；功能及模型可用性依产品和套餐而异。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1413) | 1. [Kimi](https://kimi.moonshot.cn/)<br>2. [Moonshot AI 开放平台](https://platform.moonshot.cn/) | 免费/付费 |
 | 通义千问 | 阿里云的 AI 助手，支持问答、写作、联网搜索及多模态资料处理。Qwen4-Max 面向编程、知识工作和智能体任务，模型支持图像与视频理解及最高 100 万 token 上下文；应用功能、额度与百炼 API 服务分别以对应产品为准。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1656) | 1. [URL](https://chat.qwen.ai/)<br>2. [API](https://bailian.console.aliyun.com/) | 免费/付费 |
-| 腾讯元宝 | 腾讯的 AI 助手，提供问答、搜索、写作和文档处理，并结合腾讯内容生态。支持混元和 DeepSeek 模型；混元 Hy4 与 Hy4 flash 已接入元宝，具体模型和功能以客户端为准。 | [URL](https://yuanbao.tencent.com/) | 免费 |
+| WorkBuddy / 腾讯元宝 | 🌟 腾讯推出的 AI 智能体桌面工作台，可规划并操作本地文件、Office 等完成办公任务，支持连接微信、企业微信、QQ、飞书和钉钉；免费及付费方案的额度见官方定价。<br><br>**腾讯元宝** 是腾讯的 AI 助手，提供问答、搜索、写作和文档处理，并结合腾讯内容生态；支持混元和 DeepSeek 模型，混元 Hy4 与 Hy4 flash 已接入，具体模型和功能以客户端为准。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1073) | [WorkBuddy](https://www.workbuddy.cn/)<br>[腾讯元宝](https://yuanbao.tencent.com/) | 免费/付费 |
 | 智谱AI | 智谱 AI 的 AI 助手，当前最强模型：**GLM-5.4**（Loop Transformer 架构，原生多模态，100 万 token 上下文），将 Agentic 编程与仓库级分析拓展到视频生成、游戏开发与 3D/CAD 建模等「泛 Coding」场景；开源侧提供 **GLM-5.3-Flash**（MIT 许可）。 | 1. [URL](https://chat.z.ai/)<br>2. [API 开发者网站](https://open.bigmodel.cn/) | 免费/付费 |
 | Minimax | MiniMax 的 AI 助手与模型服务，旗舰模型 **MiniMax M4** 面向多模态理解、长程编程和智能体任务；可用性因产品与套餐而异。 | 1. [URL](https://www.minimax.io/)<br>2. [API](https://platform.minimaxi.com/) | 免费/付费 |
 | Grok | SpaceXAI（原 xAI）的 AI 助手，当前最强模型：**Grok 4.7**（主打编程与知识工作，500K 上下文，支持文本与图像输入）。**核心差异：** 实时 X 数据访问 —— 可直接调用 X 帖子作为信息源，实时新闻和事件跟踪能力强。 | 1. [URL](https://x.com/i/grok)<br>2. [API](https://console.x.ai/) | 免费/付费 |
-| Meta Muse | 🌱 Meta 的个人 AI 智能体，可代办差旅、购物、表单和邮件日历任务，在隔离虚拟机中执行，敏感操作需用户确认。**Muse Wonder** 计划优先向 Muse 订阅用户推出；开发者已可通过 Meta Model API、Muse Code 使用 Wonder，Wonder Full 则面向 Muse Code 订阅用户。**Muse Ember 1.1** 是面向高频编程和智能体子任务的低成本模型，可通过 Meta Model API 和 Muse Code 使用；API 按量付费，第三方提供限额免费入口。服务可用范围因地区及产品而异。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1010) | [URL](https://muse.ai/) [API](https://dev.meta.ai/docs/muse-ember) [免费试用](https://openrouter.ai/meta/muse-ember-1.1:free) | 免费/付费 |
+| Meta Muse | 🌱 Meta 的个人 AI 智能体，可代办差旅、购物、表单和邮件日历任务，在隔离虚拟机中执行，敏感操作需用户确认。**Muse Wonder** 计划优先向 Muse 订阅用户推出；开发者已可通过 Meta Model API、Muse Code 使用 Wonder，Wonder Full 则面向 Muse Code 订阅用户。**Muse Ember 1.1** 是面向高频编程和智能体子任务的低成本模型，可通过 Meta Model API 和 Muse Code 使用；API 按量付费，第三方提供限额免费入口。服务可用范围因地区及产品而异。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1010) | 1. [URL](https://muse.ai/)<br>2. [API](https://dev.meta.ai/docs/muse-ember) | 免费/付费 |
 
 ### 开源大语言模型
 | 名称 | 说明 | 链接 | 费用 |
@@ -156,10 +142,6 @@ Zapply 提供：
 ### AI Agent
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
-| Claude Code | 🌟 Anthropic 推出的 AI 智能体，可处理代码、文件与终端任务。支持终端 CLI、VS Code/Cursor/JetBrains IDE 插件、桌面 App 和 Web，<br>基于 Claude 系列模型，具备长上下文代码理解、跨文件编辑、shell 命令执行、MCP 扩展、Skills/Hooks/子代理、CLAUDE.md 项目规则与自动记忆能力；支持 Remote Control，可从手机或浏览器继续本地会话。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1104) [对比](https://github.com/ikaijua/Awesome-AITools/discussions/1117) | [URL](https://docs.anthropic.com/en/docs/claude-code/quickstart) [GitHub](https://github.com/anthropics/claude-code)<br> ![GitHub Repo stars](https://img.shields.io/github/stars/anthropics/claude-code?style=social) | 免费/付费 |
-| Codex | 🌟 OpenAI 推出的开源（Apache-2.0）终端 AI 智能体，使用 Rust 编写。支持终端 CLI、VS Code/Cursor/Windsurf 等 IDE 扩展、Codex App/桌面体验及 Codex Web 云端任务；<br>可直接理解并修改代码，内置内核级沙箱、MCP、Skills/Plugins/Hooks、子代理，通过 ChatGPT relay 在手机/桌面/Web 之间同步活跃会话，并支持 Remote SSH 连接远程环境。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1079) [对比](https://github.com/ikaijua/Awesome-AITools/discussions/1117) | [GitHub](https://github.com/openai/codex) ![GitHub Repo stars](https://img.shields.io/github/stars/openai/codex?style=social) | 免费/付费 |
-| WorkBuddy | 🌟 腾讯推出的 AI 智能体桌面工作台，可规划并操作本地文件、Office 等完成办公任务，支持连接微信、企业微信、QQ、飞书和钉钉。免费及付费方案的额度见官方定价。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1073) | [URL](https://www.workbuddy.cn/) [定价](https://www.workbuddy.cn/pricing/) | 免费/付费 |
-| Antigravity | 🌟 Google 的智能体编程平台，提供桌面和 Web 应用、终端 CLI、IDE 扩展与 SDK。可跨项目并行委派智能体，在编辑器、终端和浏览器中完成编码与验证，并通过计划、截图等成果供用户审查；支持 Gemini 和部分第三方模型，具体权限取决于方案。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1468) | [URL](https://antigravity.google/) | 免费/付费 |
 | Kimi Code | 🌟 月之暗面推出的 AI 智能体 CLI，在终端中运行。<br>可读取和编辑代码、执行 shell 命令、搜索文件、抓取网页，并根据反馈规划下一步。可配置兼容模型供应商，支持视频输入、AI 原生 MCP 配置、子代理、生命周期钩子以及 ACP 编辑器集成（Zed、JetBrains）。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/975) [对比](https://github.com/ikaijua/Awesome-AITools/discussions/1117) | [GitHub](https://github.com/MoonshotAI/kimi-code) ![GitHub Repo stars](https://img.shields.io/github/stars/MoonshotAI/kimi-code?style=social) | 代码免费，模型及算力可能收费 |
 | Hermes Agent | 🌟 Nous Research 开源的 AI 智能体，支持多家模型供应商及自定义端点，提供跨会话记忆、技能与多种运行环境。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1460) | [GitHub](https://github.com/NousResearch/hermes-agent) ![GitHub Repo stars](https://img.shields.io/github/stars/NousResearch/hermes-agent?style=social) | 代码免费，模型及算力可能收费 |
 | DeepSeek Harness | 🌱 DeepSeek 开源（MIT）的 agent harness（智能体运行时）：提供 CLI 与本地 Web UI，基于 Cordis 的“一切皆插件”架构，内置 40+ 子包（LLM、MCP、沙箱、Skills、子代理、Web、Shell 等）。当前为开发者预览版，预计会有不兼容更新。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1112) | [GitHub](https://github.com/deepseek-ai/deepseek-harness) ![GitHub Repo stars](https://img.shields.io/github/stars/deepseek-ai/deepseek-harness?style=social) | 代码免费，模型及算力可能收费 |
@@ -282,6 +264,7 @@ Zapply 提供：
 | Screenpipe | 可检索的屏幕文字与音频历史，通过 MCP 或本地 API 为回忆、会议笔记和工作总结提供上下文。原始历史默认保存在本地；启用云端 AI、转录、同步或外部集成时，相关上下文可能在设备外处理。<br>源码按 [Screenpipe Commercial License](https://github.com/screenpipe/screenpipe/blob/main/LICENSE.md) 提供。支持 macOS、Windows 和 Linux。 | [GitHub](https://github.com/screenpipe/screenpipe) ![GitHub Repo stars](https://img.shields.io/github/stars/screenpipe/screenpipe?style=social) | 免费版有限制；[付费订阅](https://screenpipe.com/pricing) |
 | codesight | CLI 令牌（token）优化器和 AI 上下文生成器，内置 MCP 服务器。扫描代码库以提取路由、架构、组件和依赖项，将 AI 上下文令牌减少 9 倍至 13 倍。支持 Claude Code、Cursor、Copilot、Codex 和 Windsurf。零运行时依赖。 | [GitHub](https://github.com/Houseofmvps/codesight) ![GitHub Repo stars](https://img.shields.io/github/stars/Houseofmvps/codesight?style=social) | 免费 |
 | Understand Anything | 基于 AI 的代码库和知识库分析工具，构建交互式可视化知识图谱。支持多智能体分析、架构引导教程以及针对大型代码库的语义搜索。可作为 Claude Code、Cursor 等工具的插件使用。 | [GitHub](https://github.com/Egonex-AI/Understand-Anything) ![GitHub Repo stars](https://img.shields.io/github/stars/Egonex-AI/Understand-Anything?style=social) | 免费 |
+| Claude-Mem | Apache-2.0 开源跨会话记忆系统，适用于 Claude Code、Codex、Gemini CLI、OpenClaw、OpenCode、Copilot 等编码智能体。通过钩子捕获工具调用并压缩存入 SQLite/FTS5 与向量存储，按需提供渐进式上下文检索。支持本地 stdio（`npx -y claude-mem@17.18.1 mcp`，本地只读无需 API Key）或 OAuth 2.1 Streamable HTTP（`https://cmem.ai/api/mcp`）接入。 | [GitHub](https://github.com/thedotmack/claude-mem) ![GitHub Repo stars](https://img.shields.io/github/stars/thedotmack/claude-mem?style=social) | 免费 |
 
 ### Agent Skills
 | 名称 | 说明 | 链接 | 费用 |
@@ -398,6 +381,7 @@ Zapply 提供：
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
 | Seedance | 🌟 字节跳动的视频生成模型系列。**Seedance 2.6**（含旗舰版与 Flash 版，API 陆续开放）驱动即梦 / 小云雀等产品：在文生视频、图生视频、首尾帧控制与局部编辑基础上，进一步强化视频编辑、视频延长与多模态参考素材处理。人物动作一致性与镜头语言表现突出，适合短视频与广告内容生产。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1111) · [Skills](https://github.com/ikaijua/Awesome-AITools/discussions/1111#discussioncomment-18726373) · [实测对比](https://github.com/ikaijua/Awesome-AITools/discussions/1124) | [URL](https://dreamina.capcut.com/) | 免费/付费 |
+| HotAPI | 面向全球开发者的无审查（Uncensored）多模型 AI 视频与图像 API 网关，覆盖 Seedance 2.6、Wan 3.0、MiniMax H3、Seedream 5.5 等 96+ 模型，提供 OpenAI 兼容接口，支持 USDT 或国际银行卡按量付费、无需国内实名，失败任务 100% 自动退款。通过赞助链接注册，首充满 $20 额外赠送 $3 额度。 | [官网](https://hotapi.ai/?ref=IKAIJUA&utm_source=github&utm_medium=sponsorship&utm_campaign=awesome-aitools) | 付费（按量） |
 | Higgsfield | 🌟 多模型 AI 视频创作平台：一个订阅接入 15+ 第三方前沿模型（Seedance、Kling、Veo、Sora、Nano Banana 等），统一积分钱包。差异化在于 70+ 确定性电影运镜预设、Soul ID 跨镜头角色一致性（5 张以上参考照片训练）、自有 Soul 图像模型，面向营销和社媒内容团队。由前 Snap 生成式 AI 负责人 Alex Mashrabov 创立。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1057) | [URL](https://higgsfield.ai/) | 免费/付费 |
 | 通义万相 Wan / HappyWan | 🌱 阿里视频生成模型系列，包括 Wan 3.0 和 HappyWan，支持文本及多模态参考的视频生成与编辑。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1933) | [官网](https://tongyi.aliyun.com/wanxiang/videoCreation) [模型文档](https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference) | 免费/付费 |
 | MiniMax H3 | 🌱 MiniMax 开源的通用多模态生成系统，支持文生视频、图生视频、首尾帧生视频、文生音视频等，可通过 SGLang、vLLM、diffusers、ComfyUI 本地部署。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1114) | [GitHub](https://github.com/MiniMax-AI/MiniMax-H3) ![GitHub Repo stars](https://img.shields.io/github/stars/MiniMax-AI/MiniMax-H3?style=social), [HuggingFace](https://huggingface.co/MiniMaxAI/MiniMax-H3) | 免费 |
@@ -426,6 +410,7 @@ Zapply 提供：
 ### AI基础设施平台
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
+| HotAPI | 面向全球开发者的无审查（Uncensored）多模型 AI 视频与图像 API 网关，覆盖 Seedance 2.6、Wan 3.0、MiniMax H3、Seedream 5.5 等 96+ 模型，提供 OpenAI 兼容接口，支持 USDT 或国际银行卡按量付费、无需国内实名，失败任务 100% 自动退款。通过赞助链接注册，首充满 $20 额外赠送 $3 额度。 | [官网](https://hotapi.ai/?ref=IKAIJUA&utm_source=github&utm_medium=sponsorship&utm_campaign=awesome-aitools) | 付费（按量） |
 | Hugging Face | 🌟 领先的开源 AI 平台与社区。托管 300 万+ 模型、50 万+ 数据集和 100 万+ Spaces 演示（2026 年 9 月英伟达收购公告口径）；通过 Hub、Transformers、Diffusers、Accelerate 等生态支持模型发现、推理、微调和部署。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1109) | [官网](https://huggingface.co/) [GitHub](https://github.com/huggingface) ![GitHub Repo stars](https://img.shields.io/github/stars/huggingface/transformers?style=social) | 免费/付费 |
 | OpenRouter | 🌟 集成 500+ AI 模型（OpenAI、Anthropic、Google、DeepSeek 等 80+ 家提供商）的统一 API 网关，一个 OpenAI 兼容 API Key 即可调用全部模型。<br>模型按厂商原价计费（充值收 5.5% 手续费），支持智能路由 / 故障转移、`:free` 免费模型和 BYOK 自带 Key。日处理 10+ 万亿 token；2026 年 8 月 Stripe 宣布同意收购。[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/989) | [URL](https://openrouter.ai/) | 免费/付费 |
 | Google Colab | 🌟 Google 的托管 Jupyter 笔记本环境——AI/ML 领域事实标准的免费 GPU 运行时：免费档即可使用 GPU（T4 级）与 TPU，零配置、Google Drive/GitHub 集成、Notebook 可直接分享。免费档限制：每周约 15–30 GPU 小时动态额度（不保证可用）、单次会话最长约 12 小时、闲置 90 分钟断开；付费 Pro/Pro+ 解锁更强 GPU 与更长会话。没有本地硬件时运行、微调和演示模型的首选。 [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/2234) | [URL](https://colab.research.google.com/) | 免费/付费 |
