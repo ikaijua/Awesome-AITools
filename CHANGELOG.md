@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added SuZhe AI Pricing MCP & Cost Calculator to Code Review & Development Utilities: open-source MIT MCP server and zero-login AI subscription vs API cost calculator with live status checks
 - Added HotAPI to Video Creation and AI Infrastructure Platform
 - Merged ChatGPT/Codex, Claude/Claude Code, Gemini/Antigravity and Tencent Yuanbao/WorkBuddy into one entry per vendor in AI Assistants & Proprietary Models
 - Added Claude-Mem to Agent Memory & Context: Apache-2.0 cross-session memory system for coding agents with local stdio and OAuth 2.1 MCP support
