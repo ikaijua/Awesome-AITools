@@ -172,6 +172,7 @@ Coding editors, IDEs, and app builders with AI assistance and agentic developmen
 | Trae | ByteDance's AI coding IDE built around agentic programming: AI Q&A, code auto-completion, and autonomous multi-step coding tasks. [More Info](https://github.com/ikaijua/Awesome-AITools/discussions/1473) | [URL](https://www.trae.ai/) | Free |
 | GitHub Copilot | GitHub's code writing assistant, now a multi-vendor model picker (OpenAI, Anthropic, Gemini and more) chosen per task [More Info](https://github.com/ikaijua/Awesome-AITools/discussions/1467) | [URL](https://github.com/features/copilot) | Free/Paid|
 | Bolt.new | StackBlitz's browser-based AI full-stack app builder — describe an app in plain language and the AI agent scaffolds, runs, and deploys it in the browser via WebContainers (real Node.js at near-native speed, no local setup or cloud VM).<br>Free / Pro $25/mo / Teams $30 per member / Enterprise plans; open-source sibling bolt.diy supports bring-your-own-key. One of the fastest-growing dev tools ($40M ARR within 5 months of launch; Microsoft Azure partnership since May 2026). [More Info](https://github.com/ikaijua/Awesome-AITools/discussions/1471) | [URL](https://bolt.new/) | Free/Paid |
+| Silt | Design on your live React app with Claude Code, Codex or Cursor on a visual canvas; every change opens as a GitHub pull request with before and after screenshots. | [URL](https://silt.app) | Free/Paid |
 
 ### Code Review & Development Utilities
 
