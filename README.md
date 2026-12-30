@@ -417,6 +417,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
 |System Prompts and Models of AI Tools|The most comprehensive collection of system prompts, tool definitions, and model configurations for mainstream AI tools (Cursor, Claude Code, Windsurf, Trae, v0, etc.). Essential for studying Prompt Engineering and AI Agent architectures.|[GitHub](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) ![GitHub Repo stars](https://img.shields.io/github/stars/x1xhlol/system-prompts-and-models-of-ai-tools?style=social)|Free|
+| StudioAI (PromptingStudioAI) | Model-native prompt optimizer, Image-to-Prompt reverse-engineer, Prompt Rater, 8,900+ prompt library, and a free 440-lesson Prompting Academy across 30 text, image, video, audio, and coding models — paired with MIT-licensed Agent Skills (`npx skills add sparow-svg/promptingstudioai-skills`). | [GitHub](https://github.com/sparow-svg/promptingstudioai-skills) ![GitHub Repo stars](https://img.shields.io/github/stars/sparow-svg/promptingstudioai-skills?style=social) [Website](https://promptingstudioai.com) | Free/Paid |
 
 ### LLM training platform
 | Name | Description | Links | Fees |

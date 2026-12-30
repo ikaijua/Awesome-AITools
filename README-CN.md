@@ -428,6 +428,7 @@
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
 |System Prompts and Models of AI Tools|目前最全面的主流 AI 工具（Cursor, Claude Code, Windsurf, Trae, v0 等）系统提示词、工具定义和模型配置集合。是研究提示词工程（Prompt Engineering）和 AI Agent 架构设计的终极参考。|[GitHub](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) ![GitHub Repo stars](https://img.shields.io/github/stars/x1xhlol/system-prompts-and-models-of-ai-tools?style=social)|免费|
+| StudioAI (PromptingStudioAI) | 面向 30 款主流文本、图像、视频、音频与编程模型的原生提示词优化平台，提供图生提示词（Image-to-Prompt）、提示词评分器、8,900+ 提示词库与免费 440 节提示词课程，并开源 MIT 协议 Agent Skills（`npx skills add sparow-svg/promptingstudioai-skills`）。 | [GitHub](https://github.com/sparow-svg/promptingstudioai-skills) ![GitHub Repo stars](https://img.shields.io/github/stars/sparow-svg/promptingstudioai-skills?style=social) [网站](https://promptingstudioai.com) | 免费/付费 |
 
 ### 大语言模型训练与评估平台
 | 名称 | 说明 | 链接 | 费用 |
