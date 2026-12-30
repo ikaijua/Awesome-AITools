@@ -27,7 +27,9 @@ A huge thank you to our sponsors! Want to appear here? [Contact us](#become-spon
 <details open>
 <summary>Click to collapse</summary>
 
-<br>
+<p align="center">
+  <a href="https://x.com/gaven4/status/2137564084698861775"><img src="assets/sponsors/earth-do-you-copy-cover.jpg" alt="Watch 2026: Earth, Do You Copy? on X" width="400"></a>
+</p>
 
 <table>
   <tr>
@@ -39,6 +41,7 @@ A huge thank you to our sponsors! Want to appear here? [Contact us](#become-spon
     <td><a href="https://kasaro.com/?ref=ikaijua" target="_blank"><b>Kasaro</b></a> provides residential proxies for AI agents and public web data collection at $0.30 per GB, with pay-as-you-go pricing and purchased credits that never expire. Covers 150+ countries and supports HTTP, HTTPS, and SOCKS5. Register through <a href="https://kasaro.com/?ref=ikaijua" target="_blank">this link</a> to receive 10 GB, valid for 30 days. (Affiliate link: this project may earn a commission if you make a purchase.)</td>
   </tr>
 </table>
+
 </details>
 
 ## All Categories
@@ -279,6 +282,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | webcmd | Browser skills for AI agents: learns how a site is navigated once, then compiles it into deterministic per-site CLI commands. Installs into Claude Code, Codex, and other hosts via `webcmd skills add`. | [GitHub](https://github.com/agentrhq/webcmd) ![GitHub Repo stars](https://img.shields.io/github/stars/agentrhq/webcmd?style=social) | Free |
 | Modern Web Guidance | Open-source Agent Skills library (Apache-2.0) maintained by Chrome, Edge, Firefox and MDN. Gives coding agents versioned web-platform best practices, 250+ modern web features, 200+ real-world use cases, and live Baseline browser-compatibility data instead of stale training knowledge. Framework- and model-agnostic, installs with one npx command, and can audit existing codebases for modernization. | [GitHub](https://github.com/GoogleChrome/modern-web-guidance) ![GitHub Repo stars](https://img.shields.io/github/stars/GoogleChrome/modern-web-guidance?style=social) [Website](https://developer.chrome.com/blog/modern-web-guidance-v1) | Free |
 | Archify | Open-source interactive diagramming skill (Apache-2.0) for Claude Code, Codex, Cursor, Devin, and more. Turns prompts, Mermaid, or source code (TS/JS, Python, Java, Kotlin, Go, Rust, C/C++) into validated self-contained HTML diagrams across 10 diagram types with offline Direct Edit, 8 presets (including hand-drawn styles), 10 Viewer locales, `.excalidraw`/`.pptx`/video export, and the `archify-action` PR drift guard. | [GitHub](https://github.com/tt-a1i/archify) ![GitHub Repo stars](https://img.shields.io/github/stars/tt-a1i/archify?style=social) [Website](https://archify.si) | Free |
+| free-llm-apis | Agent skill that assists users in selecting an LLM provider with a permanent free tier and setting up the API key. | [GitHub](https://github.com/mnfst/awesome-free-llm-apis/tree/main/free-llm-apis) ![GitHub Repo stars](https://img.shields.io/github/stars/mnfst/awesome-free-llm-apis?style=social) [Website](https://www.skills.sh/mnfst/awesome-free-llm-apis/free-llm-apis) | Free |
 
 ### AI News & Information
 | Name | Description | Links | Fees |

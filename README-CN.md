@@ -17,8 +17,6 @@
 - [AI新闻动态](https://github.com/ikaijua/Awesome-AITools/discussions?discussions_q=is%3Aopen+label%3A%22AI+news%22)
 - [赞助项目/赞赏支持](#赞助项目-赞赏支持)
 
-
-
 ## 💎 赞助商
 
 非常感谢赞助商的慷慨支持！有意赞助请[联系我们](#赞助项目-赞赏支持)。
@@ -26,7 +24,9 @@
 <details open>
 <summary>点击折叠</summary>
 
-<br>
+<p align="center">
+  <a href="https://b23.tv/8VR80yb"><img src="assets/sponsors/earth-please-answer-cover.jpg" alt="在哔哩哔哩观看《2026：地球，请回答》" width="400"></a>
+</p>
 
 <table>
   <tr>
@@ -38,6 +38,7 @@
     <td><a href="https://kasaro.com/zh-hans/?ref=ikaijua" target="_blank"><b>Kasaro</b></a>：为 AI Agent 和公开网页数据采集提供住宅代理，每 GB 0.30 美元，按量付费，已购买的额度不过期，覆盖 150 多个国家，支持 HTTP、HTTPS 和 SOCKS5。通过<a href="https://kasaro.com/?ref=ikaijua" target="_blank">此链接</a>注册可得 10 GB，30 天内有效。（推广链接，购买后本项目可获得佣金）</td>
   </tr>
 </table>
+
 </details>
 
 ## 全部分类
@@ -283,6 +284,7 @@
 | webcmd | 面向 AI 智能体的浏览器技能：学会一次网站的导航方式，即编译为确定性的站点专属 CLI 命令。通过 `webcmd skills add` 安装到 Claude Code、Codex 等宿主。 | [GitHub](https://github.com/agentrhq/webcmd) ![GitHub Repo stars](https://img.shields.io/github/stars/agentrhq/webcmd?style=social) | 免费 |
 | Modern Web Guidance | Chrome 团队联合 Edge、Firefox 与 MDN 维护的 Web 开发智能体技能库（Apache-2.0）。把 250+ 现代 Web 特性、200+ 真实开发用例与 Baseline 浏览器兼容数据注入编码智能体，避免凭过时记忆生成废弃写法；不绑定模型或框架，一行 npx 命令即可安装，也可扫描旧代码库做现代化改造。 | [GitHub](https://github.com/GoogleChrome/modern-web-guidance) ![GitHub Repo stars](https://img.shields.io/github/stars/GoogleChrome/modern-web-guidance?style=social) [官网](https://developer.chrome.com/blog/modern-web-guidance-v1) | 免费 |
 | Archify | 开源交互式架构图与流程图 Agent Skill（Apache-2.0），支持 Claude Code、Codex、Cursor、Devin 等编码智能体。支持 10 种图类型与 8 语言静态代码分析（TS/JS、Python、Java、Kotlin、Go、Rust、C/C++），输出可离线 Direct Edit 的单文件 HTML；内置 8 套预设（含手绘风格）、10 种界面语言、`.excalidraw`/`.pptx`/视频导出及 `archify-action` PR 架构漂移门禁。 | [GitHub](https://github.com/tt-a1i/archify) ![GitHub Repo stars](https://img.shields.io/github/stars/tt-a1i/archify?style=social) [官网](https://archify.si) | 免费 |
+| free-llm-apis | 帮助用户挑选带永久免费额度的 LLM 服务商并完成 API Key 配置的 Agent Skill。 | [GitHub](https://github.com/mnfst/awesome-free-llm-apis/tree/main/free-llm-apis) ![GitHub Repo stars](https://img.shields.io/github/stars/mnfst/awesome-free-llm-apis?style=social) [Website](https://www.skills.sh/mnfst/awesome-free-llm-apis/free-llm-apis) | 免费 |
 
 ### AI 新闻与资讯
 | 名称 | 说明 | 链接 | 费用 |
