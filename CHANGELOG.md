@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added Appcanto to Office Collaboration CLI / MCP: unified mobile app revenue, payout calendar, ASO ranks, and 21-tool Remote Streamable HTTP MCP server across App Store Connect, Google Play, AdMob, AdSense, and GA4 (both EN/CN)
 - Added free-llm-apis to Agent Skills: skill for choosing and setting up LLM providers with permanent free tiers (both EN/CN)
 - Added HotAPI to Video Creation and AI Infrastructure Platform
 - Merged ChatGPT/Codex, Claude/Claude Code, Gemini/Antigravity and Tencent Yuanbao/WorkBuddy into one entry per vendor in AI Assistants & Proprietary Models
