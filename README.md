@@ -368,6 +368,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Anatomy | A Claude Code / Codex / OpenCode / Antigravity skill that explains technical ideas by building them as interactive isometric figures. Instead of boxes and arrows, it invents a physical object whose working *is* the concept—token bucket rate limiter becomes a pin-tumbler lock, GPU context sharing becomes a gantry plotter—and renders it via a custom kit as SVG, SVG+WebGL shader, or true 3D. Outputs standalone HTML, a lone SVG, or React/Next.js components, with built-in geometry audit and headless-Chrome verification. | [GitHub](https://github.com/wheresryan22/anatomy) ![GitHub Repo stars](https://img.shields.io/github/stars/wheresryan22/anatomy?style=social) | Free |
 
 ### Video Creation
+- [GikyAPI](https://gikyapi.com/) - Unified pay-as-you-go API, MCP server, and n8n node for 54+ AI video, image, music, and 3D generation models (Google Flow AI, Seedance 2.5, Wan 3, Happy Wan, Nano Banana, Kling, Veo).
 
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
