@@ -456,6 +456,7 @@
 | Notion AI | AI辅助笔记软件，支持AI写作、总结、头脑风暴等功能 | [官网](https://www.notion.so) | 提供一定的免费AI试用额度，AI功能每月$10 |
 | Obsidian | 强大的本地优先 markdown 笔记工具，拥有丰富的 AI 插件生态 - 通过社区插件支持 AI 总结、RAG、智能笔记处理等功能 | [官网](https://obsidian.md/) | 免费/付费|
 | Deep L Write | 英文、德文写作工具，可以及時修正写作錯誤、改写句子。 | [官网](https://www.deepl.com/write) | 免費版本使用有文字字数限制/有付费升级版 |
+| 老陈AI（LaoChenAI） | 面向中文创作者、教师与职场人的 AI 与纯本地效率工具站：免费开放教师减负工作台（全班 50 人去 AI 味期末评语批量生成导教务 Excel/Word、新课标教案与家长会发言稿）、长文写作与降 AI 改写，以及 23+ 永久免费、纯浏览器本地计算不上传文件的工具（无水印简历、PDF 本地合并、发票拼 A4、试卷去手写、37 项 300 DPI 证件照），并附 2 款 MIT 开源零依赖单文件离线 HTML 工具。 | • [官网](https://laochenai.cn/)<br>• [教师减负工作台](https://laochenai.cn/teacher/)<br>• [GitHub](https://github.com/hainanyanglao-wq/laochenai-free-tools) ![GitHub Repo stars](https://img.shields.io/github/stars/hainanyanglao-wq/laochenai-free-tools?style=social) | 80% 本地工具永久免费；教师工作台每日免费 100 条评语 + 10 篇教案；旗舰模型按原厂成本计费 |
 
 ### 翻译工具
 | 名称 | 说明 | 链接 | 费用 |
