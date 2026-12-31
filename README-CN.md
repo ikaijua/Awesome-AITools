@@ -537,6 +537,7 @@
 | Stable Audio | Stability AI 旗下的 AI 音乐、音效生成应用：从文本提示词生成完整曲目与音效。当前版本 **Stable Audio 3.0**（2026 年 5 月 20 日发布）。 | [URL](https://www.stableaudio.com/) | 免费/付费 |
 |OptimizerAI|音效生成|[URL](https://www.optimizerai.xyz/) [官方推文介绍](https://twitter.com/OptimizerAI/status/1779881263358419243)|免费/付费|
 | SFX Engine | AI 音效生成工具。 | [URL](https://sfxengine.com/) | 免费/付费 |
+| TuneSplit | 网页端 AI 音乐创作与免费音频工具套件，把歌词成歌、免登录 4/6 轨人声伴奏分轨（MP3）、人声消除与音频合并/转码等常用处理集成在同一个浏览器工作台内。 | [URL](https://tunesplit.app/) | 免费/付费 |
 
 ### 学术科研
 | 名称 | 说明 | 链接 | 费用 |
