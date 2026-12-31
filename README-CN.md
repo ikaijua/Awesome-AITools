@@ -1,5 +1,6 @@
 <div align="center">
     <h1>Awesome AI Tools</h1>
+    <p><a href="https://ikaijua.github.io/Awesome-AITools-Site/"><b>网页版浏览 →</b></a></p>
     <a href="https://awesome.re"><img src="https://awesome.re/badge.svg"/></a>
     <br>
     <a href="https://github.com/ikaijua/Awesome-AITools/stargazers"><img src="https://img.shields.io/github/stars/ikaijua/Awesome-AITools?style=social" alt="Stars"></a>
