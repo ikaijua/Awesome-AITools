@@ -439,6 +439,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Notion AI | AI-assisted note-taking software | [Website](https://www.notion.so) | with certain free AI trials, AI features $10/month |
 | Obsidian | Powerful local-first markdown note-taking tool with extensive AI plugin ecosystem - supports AI summarization, RAG, and intelligent note processing via community plugins | [Website](https://obsidian.md/) | Free/Paid|
 | Deep L Write | English and German writing tools to fix writing errors and rewrite sentences promptly. | [Website](https://www.deepl.com/write) | Free version to use with text word limit / paid upgrade available |
+| BookTemplatesPro | 11 LaTeX book designs with AI prompts that chunk and typeset manuscripts for Amazon KDP paperbacks; free spine calculator included | [Website](https://www.booktemplatespro.com/) | Paid, $29/template |
 
 
 ### Translation
