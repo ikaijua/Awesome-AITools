@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added n8n-workflow-audit to Agent Skills: zero-dependency n8n workflow linter (14 rules + n8n 3.0 migrator), LLM provider swapper, 4-tool stdio MCP server, and Agent Skill (both EN/CN)
 - Added free-llm-apis to Agent Skills: skill for choosing and setting up LLM providers with permanent free tiers (both EN/CN)
 - Added HotAPI to Video Creation and AI Infrastructure Platform
 - Merged ChatGPT/Codex, Claude/Claude Code, Gemini/Antigravity and Tencent Yuanbao/WorkBuddy into one entry per vendor in AI Assistants & Proprietary Models
