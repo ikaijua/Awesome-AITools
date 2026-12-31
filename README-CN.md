@@ -329,6 +329,7 @@
 | Jev 聊天助手 | 开源安卓聊天辅助决策工具。回复前先读当前聊天、判断对方意图和风险，起草候选回复并一键填进输入框，发不发由你。国内版支持 QQ、飞书、X、WhatsApp；同仓库另有英文海外版。与上述聊天 App 无官方关联。MIT。 | [GitHub](https://github.com/jev-chat/jev-chat-jarvis) ![GitHub Repo stars](https://img.shields.io/github/stars/jev-chat/jev-chat-jarvis?style=social) | 免费，需自备 API Key |
 | Open WebUI | 流行的开源自托管 AI 界面，可对接 Ollama 及 OpenAI 兼容后端。功能丰富：RAG 文档对话、联网搜索、语音/视频通话、图像生成、Pipeline 扩展，以及带角色权限的多用户管理。 | [GitHub](https://github.com/open-webui/open-webui) ![GitHub Repo stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social) | 免费 |
 | Langfuse | 开源 LLM 工程平台，用于追踪、评估和调试 AI 应用，在可观测性之上提供提示词管理、数据集与评估工作流。可自托管，也可使用托管云服务。 | • [GitHub](https://github.com/langfuse/langfuse) ![GitHub Repo stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social)<br>• [官网](https://langfuse.com/) | 免费/付费 |
+| ConvoExport | Microsoft Edge 扩展，把单个 ChatGPT、Claude 或 Gemini 对话导出为干净的 Markdown、纯文本、Word（DOCX）或 PDF（经打印）。完全本地处理：无账号、无 API Key、无网络请求、不上传任何内容，导出在浏览器内基于当前打开的对话生成。目前仅支持 Edge；只导出单个已打开对话，不做账号历史批量导出。 | [Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle) | 免费（每天 3 次）；Pro 一次性 ¥19.9 |
 
 ### 办公协作 CLI / MCP
 | 名称 | 说明 | 链接 | 费用 |
