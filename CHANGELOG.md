@@ -35,6 +35,7 @@ All notable changes to the Awesome AI Tools list will be documented in this file
 - Removed Seamless from Speech Processing & Translation: official development stopped in November 2024
 - Added TestMu AI Test Manager to Code Review & Development Utilities
 - Removed dbForge AI Assistant from Code Review & Development Utilities
+- Added NexQ to Speech Recognition & Subtitles: open-source desktop meeting assistant that transcribes both sides of a call live (both EN/CN)
 
 ## November 2026
 - Added CLI Printing Press to Code Review & Development Utilities
