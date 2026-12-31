@@ -1,12 +1,11 @@
 <div align="center">
     <h1>Awesome AI Tools</h1>
+    <p><a href="https://ikaijua.github.io/Awesome-AITools-Site/"><b>网页版浏览 →</b></a></p>
     <a href="https://awesome.re"><img src="https://awesome.re/badge.svg"/></a>
     <br>
     <a href="https://github.com/ikaijua/Awesome-AITools/stargazers"><img src="https://img.shields.io/github/stars/ikaijua/Awesome-AITools?style=social" alt="Stars"></a>
     <a href="https://github.com/ikaijua/Awesome-AITools/network/members"><img src="https://img.shields.io/github/forks/ikaijua/Awesome-AITools?style=social" alt="Forks"></a>
     <a href="https://github.com/ikaijua/Awesome-AITools/commits"><img src="https://img.shields.io/github/last-commit/ikaijua/Awesome-AITools" alt="Last Commit"></a>
-    <br>
-    <sub>每周新增收录：点右上角 <b>Watch → Custom → Releases</b>，或 <a href="https://github.com/ikaijua/Awesome-AITools/releases.atom">订阅 RSS</a></sub>
 </div>
 
 [English](README.md) | 中文
@@ -15,7 +14,6 @@
 
 - [薅羊毛指南（免费额度/优惠）](https://github.com/ikaijua/Awesome-AITools/discussions/1616)
 - [AI新闻动态](https://github.com/ikaijua/Awesome-AITools/discussions?discussions_q=is%3Aopen+label%3A%22AI+news%22)
-- [赞助项目/赞赏支持](#赞助项目-赞赏支持)
 
 ## 💎 赞助商
 
