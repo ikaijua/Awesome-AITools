@@ -3,6 +3,9 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added free-llm-apis to Agent Skills: skill for choosing and setting up LLM providers with permanent free tiers (both EN/CN)
+- Added HotAPI to Video Creation and AI Infrastructure Platform
+- Merged ChatGPT/Codex, Claude/Claude Code, Gemini/Antigravity and Tencent Yuanbao/WorkBuddy into one entry per vendor in AI Assistants & Proprietary Models
 - Added Claude-Mem to Agent Memory & Context: Apache-2.0 cross-session memory system for coding agents with local stdio and OAuth 2.1 MCP support
 - Added Kunavo, an API gateway with balance and reservation checks for batch jobs (both EN/CN).
 - Added Muse Video 2 to Video Creation: Meta's 4–30s native-audio video model with reference inputs, clip extension and video-to-video editing (both EN/CN)
