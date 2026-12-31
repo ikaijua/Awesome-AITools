@@ -351,6 +351,7 @@
 | AkShare | 开源的 Python 金融数据库，提供股票、期货、期权等金融数据接口。主要覆盖中国市场，是 AI 量化交易和金融分析的重要数据源。 | [GitHub](https://github.com/akfamily/akshare) ![GitHub Repo stars](https://img.shields.io/github/stars/akfamily/akshare?style=social) | 免费 |
 | Fincept Terminal | 基于 C++20 + Qt6 的原生金融终端（内嵌 Python）：AGPL-3.0 开源、个人与学术免费，商业版 $15–$45/人/月；集成 100+ 数据源、37 个交易/投资/经济/地缘 AI Agent、多资产量化分析与 MCP 工作流。注意：公开版自 2026 年 6 月起改为每月更新。 | [GitHub](https://github.com/Fincept-Corporation/FinceptTerminal) ![GitHub Repo stars](https://img.shields.io/github/stars/Fincept-Corporation/FinceptTerminal?style=social) | 免费/付费 |
 | AlphaSift | 开源跨市场股票筛选 CLI、零依赖 STDIO MCP 服务与公开 T+N 纸面战绩验证引擎，覆盖 A 股、美、港、日、韩、台、印 7 大市场。将确定性 YAML 因子过滤与行业上限、可选 AI 复核（未消除重大利空在代码层强行封顶 ≤35 分）及零前视 H1→H2 Walk-Forward K 线形态样本外实证相结合。定位为开源投研与量化基准工具，不接实盘下单，未过统计门槛的经典形态保持观察期披露。 | [GitHub](https://github.com/ZhuLinsen/alphasift) ![GitHub Repo stars](https://img.shields.io/github/stars/ZhuLinsen/alphasift?style=social) <br> [公开看板](https://alphasift.zhulinsen.tech/?lang=zh) | 免费 |
+| OpuAs | 足球量化数据 API + 面向 Agent 的 MCP server：10 个欧洲赛事加韩K1/K2 的实时胜率曲线、逐射 xG 与传球网络，带中英实体名映射。样本工具免 key。只有比赛数据、无赔率；覆盖面窄于广度型比分 API，胜在单场深度。 | [官网](https://opuas.kaimoweb.cloud/football-data-api?utm_source=github_awesome_aitools) [GitHub](https://github.com/KEithwy1030/opuas-mcp) ![GitHub Repo stars](https://img.shields.io/github/stars/KEithwy1030/opuas-mcp?style=social) | 免费 1,000 次/天、无需绑卡；付费 $29/月起 |
 
 ### AI 图像创作与 UI 设计
 | 名称 | 说明 | 链接 | 费用 |
