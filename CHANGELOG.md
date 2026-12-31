@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added SecLynx to AI Security & Reverse Engineering: continuous code, dependency and cloud security monitoring with exploitability checks and patches prepared for review, never auto-merged (both EN/CN)
 - Added free-llm-apis to Agent Skills: skill for choosing and setting up LLM providers with permanent free tiers (both EN/CN)
 - Added HotAPI to Video Creation and AI Infrastructure Platform
 - Merged ChatGPT/Codex, Claude/Claude Code, Gemini/Antigravity and Tencent Yuanbao/WorkBuddy into one entry per vendor in AI Assistants & Proprietary Models
