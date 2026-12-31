@@ -284,6 +284,8 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Archify | Open-source interactive diagramming skill (Apache-2.0) for Claude Code, Codex, Cursor, Devin, and more. Turns prompts, Mermaid, or source code (TS/JS, Python, Java, Kotlin, Go, Rust, C/C++) into validated self-contained HTML diagrams across 10 diagram types with offline Direct Edit, 8 presets (including hand-drawn styles), 10 Viewer locales, `.excalidraw`/`.pptx`/video export, and the `archify-action` PR drift guard. | [GitHub](https://github.com/tt-a1i/archify) ![GitHub Repo stars](https://img.shields.io/github/stars/tt-a1i/archify?style=social) [Website](https://archify.si) | Free |
 | free-llm-apis | Agent skill that assists users in selecting an LLM provider with a permanent free tier and setting up the API key. | [GitHub](https://github.com/mnfst/awesome-free-llm-apis/tree/main/free-llm-apis) ![GitHub Repo stars](https://img.shields.io/github/stars/mnfst/awesome-free-llm-apis?style=social) [Website](https://www.skills.sh/mnfst/awesome-free-llm-apis/free-llm-apis) | Free |
 
+| SCOUT Buyers | Adversarial North American buyer panels as an Agent Skill (`SKILL.md`), zero-key Streamable HTTP MCP (`https://scout.renlab.ai/mcp`), CLI, and GitHub Action — test pricing pages, landing copy, and A/B variants inside Claude Code, Cursor, or CI. | [GitHub](https://github.com/anzy-renlab-ai/scout-mcp)<br>[Web Roast](https://scout.renlab.ai/roast?utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_ikaijua) | Free/Paid |
+
 ### AI News & Information
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
