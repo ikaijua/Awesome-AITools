@@ -439,6 +439,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Notion AI | AI-assisted note-taking software | [Website](https://www.notion.so) | with certain free AI trials, AI features $10/month |
 | Obsidian | Powerful local-first markdown note-taking tool with extensive AI plugin ecosystem - supports AI summarization, RAG, and intelligent note processing via community plugins | [Website](https://obsidian.md/) | Free/Paid|
 | Deep L Write | English and German writing tools to fix writing errors and rewrite sentences promptly. | [Website](https://www.deepl.com/write) | Free version to use with text word limit / paid upgrade available |
+| LaoChenAI (老陈AI) | Chinese privacy-first AI & utility suite: free AI workbench for K-12 teachers (batch non-cliché student report-card comments with Excel/Word export, new-curriculum lesson plans, parent comms), long-form writing/rewriting, plus 23+ permanently free 100% client-side browser tools (zero-watermark resume, local PDF merge/split, invoice A4 layout, 300 DPI ID photos) and 2 MIT single-file offline HTML tools. | • [Website](https://laochenai.cn/)<br>• [Teacher AI](https://laochenai.cn/teacher/)<br>• [GitHub](https://github.com/hainanyanglao-wq/laochenai-free-tools) ![GitHub Repo stars](https://img.shields.io/github/stars/hainanyanglao-wq/laochenai-free-tools?style=social) | 80% tools permanently free; Teacher AI free daily tier (100 comments + 10 lesson plans/day); flagship LLM API plans billed at cost |
 
 
 ### Translation
