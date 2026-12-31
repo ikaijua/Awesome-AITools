@@ -2,6 +2,9 @@
 
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
+## January 2027
+- Added LaoChenAI (老陈AI) to Writing: free K-12 teacher batch comment/lesson-plan AI workbench + 23+ zero-upload client-side productivity tools and 2 MIT offline HTML tools (both EN/CN)
+
 ## December 2026
 - Added free-llm-apis to Agent Skills: skill for choosing and setting up LLM providers with permanent free tiers (both EN/CN)
 - Added HotAPI to Video Creation and AI Infrastructure Platform
