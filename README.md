@@ -439,6 +439,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Notion AI | AI-assisted note-taking software | [Website](https://www.notion.so) | with certain free AI trials, AI features $10/month |
 | Obsidian | Powerful local-first markdown note-taking tool with extensive AI plugin ecosystem - supports AI summarization, RAG, and intelligent note processing via community plugins | [Website](https://obsidian.md/) | Free/Paid|
 | Deep L Write | English and German writing tools to fix writing errors and rewrite sentences promptly. | [Website](https://www.deepl.com/write) | Free version to use with text word limit / paid upgrade available |
+| Yingchao AI (映潮AI) | Web-based content creation tool that turns a website URL, product description, or photos into promotional copy and short-video scripts adapted to the styles and content rules of 15 Chinese and global platforms. Also creates illustrated travel notes for 72 Chinese 5A scenic spots, plus lyrics, music, and vertical short videos. Users copy the results and publish them manually. Guest trial available without registration. | [Website](https://aizaizheli.com) | Free trial / Paid |
 
 
 ### Translation
