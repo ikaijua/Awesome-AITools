@@ -2,6 +2,9 @@
 
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
+## January 2027
+- Added ConstantCoder to Coding Agents: autopilot coding harness that hands maintenance tasks to coding agents and returns tested changes as pull requests (both EN/CN)
+
 ## December 2026
 - Added free-llm-apis to Agent Skills: skill for choosing and setting up LLM providers with permanent free tiers (both EN/CN)
 - Added HotAPI to Video Creation and AI Infrastructure Platform
