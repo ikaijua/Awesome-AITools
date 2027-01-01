@@ -2,6 +2,9 @@
 
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
+## January 2027
+- Added ComputerTech AI Model Leaderboard to LLM Leaderboard: intelligence score vs API price for 43 models, daily price refresh, JSON data on GitHub and a no-key MCP server (both EN/CN)
+
 ## December 2026
 - Added free-llm-apis to Agent Skills: skill for choosing and setting up LLM providers with permanent free tiers (both EN/CN)
 - Added HotAPI to Video Creation and AI Infrastructure Platform
