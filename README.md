@@ -176,6 +176,7 @@ Code review, debugging, development conventions, configuration, and companion to
 
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
+| ZhiSheng Radar | Real-time AI subscription price tracker (550+ stores), LLM API relay cost-per-dollar comparator (63 relays with RDAP domain age & clone-cluster detection), local zero-upload API tester, Codex/Claude/Gemini quota reset tracker, and free no-auth Remote MCP (`https://aivipradar.com/mcp`). | • [Website](https://aivipradar.com/)<br>• [Remote MCP](https://aivipradar.com/mcp/) | Free |
 | git-lrc | Free, Unlimited AI Code Reviews That Run on Every Commit | [GitHub](https://github.com/HexmosTech/git-lrc) <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/HexmosTech/git-lrc?style=social"> | Free|
 | alibaba/open-code-review | Open-source AI code-review CLI/agent by Alibaba. Reviews Git diffs with deterministic pipelines plus an LLM agent, supports line-level comments, configurable OpenAI/Anthropic-compatible endpoints, custom rules, JSON CI output, WebUI session viewer, and Claude Code/Codex integrations. | [GitHub](https://github.com/alibaba/open-code-review) ![GitHub Repo stars](https://img.shields.io/github/stars/alibaba/open-code-review?style=social) | Free |
 | Kodus | Open Source Code Review Agent | [GitHub](https://github.com/kodustech/kodus-ai/) <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/kodustech/kodus-ai?style=social"> | Free/Paid|
