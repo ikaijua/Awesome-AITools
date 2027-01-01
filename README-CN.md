@@ -284,6 +284,8 @@
 | Archify | 开源交互式架构图与流程图 Agent Skill（Apache-2.0），支持 Claude Code、Codex、Cursor、Devin 等编码智能体。支持 10 种图类型与 8 语言静态代码分析（TS/JS、Python、Java、Kotlin、Go、Rust、C/C++），输出可离线 Direct Edit 的单文件 HTML；内置 8 套预设（含手绘风格）、10 种界面语言、`.excalidraw`/`.pptx`/视频导出及 `archify-action` PR 架构漂移门禁。 | • [GitHub](https://github.com/tt-a1i/archify) ![GitHub Repo stars](https://img.shields.io/github/stars/tt-a1i/archify?style=social)<br>• [官网](https://archify.si) | 免费 |
 | free-llm-apis | 帮助用户挑选带永久免费额度的 LLM 服务商并完成 API Key 配置的 Agent Skill。 | • [GitHub](https://github.com/mnfst/awesome-free-llm-apis/tree/main/free-llm-apis) ![GitHub Repo stars](https://img.shields.io/github/stars/mnfst/awesome-free-llm-apis?style=social)<br>• [官网](https://www.skills.sh/mnfst/awesome-free-llm-apis/free-llm-apis) | 免费 |
 
+| Tianji Ziwei | 开源 MIT 确定性 TypeScript Agent Skill、CLI 与零鉴权远程 Streamable HTTP MCP 服务，提供中国农历公历换算（含正月初一换年与 1986–1991 中国夏令时边界检测）、三层紫微斗数排盘与《天纪》阳宅 64 卦查询；支持 Claude Code、Cursor、Cherry Studio、LobeHub 与 Open WebUI，已上线官方 MCP Registry。 | [GitHub](https://github.com/xuejinwei97/tianji-ziwei-skill) ![GitHub Repo stars](https://img.shields.io/github/stars/xuejinwei97/tianji-ziwei-skill?style=social) [官网](https://tianji-ziwei-a26.pages.dev) | 免费/付费 |
+
 ### AI 新闻与资讯
 | 名称 | 说明 | 链接 | 费用 |
 | --- | --- | --- | --- |
