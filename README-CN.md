@@ -416,6 +416,7 @@
 | AutoDL | 国内 GPU 算力租赁云：按小时租 NVIDIA 或国产加速卡，预置 PyTorch、CUDA、LLaMA-Factory、ComfyUI 等镜像，支持网页 JupyterLab、SSH 与远程 IDE，数据集可跨实例挂载。适合学生、个人开发者和小团队低成本做训练、微调或 AIGC 出图，学生认证可享会员折扣；站点与计费面向国内。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1997) | [官网](https://www.autodl.com/) | 付费（按量） |
 | Together AI | 专为开源生成式模型打造的 AI 云平台：提供主流开源模型的 serverless 推理端点、微调与按需 GPU 集群，OpenAI 兼容 API 便于迁移，适合想低成本跑开源模型、又不想自建 GPU 的团队。 | • [官网](https://www.together.ai/)<br>• [更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/2281) | 免费/付费 |
 | Featherless.ai | 开源模型无服务器推理平台：一个 OpenAI 兼容 API Key 即可调用 5 万+ 开源模型，无需备卡或下载权重，热门模型无冷启动、上下文最高 256K。提供包月私密聊天档和面向应用 / Agent 的按量预付费档；自述为 Hugging Face 官方推理服务商。无免费档。<br>[更多介绍](https://github.com/ikaijua/Awesome-AITools/discussions/1999) | [官网](https://featherless.ai/) | 付费（订阅或预付费） |
+| ChronoVM | 🌱 面向并行 AI Agent 集群的裸金属 AMD Zen 5 Linux 6.12 KVM 微虚拟机沙箱云：支持毫秒级内存+磁盘 Merkle 写时复制分叉、最高 32 vCPU / 64 GiB 在线免重启扩缩容、三方工作区合并与闲置休眠 $0/小时计费，提供远程 Streamable HTTP MCP（16 个工具）及 Python / TypeScript SDK。 | • [官网](https://chronovm.com/)<br>• [GitHub](https://github.com/apenugon/chronovm) | 免费/付费 |
 
 ### GPU 编程
 | 名称 | 说明 | 链接 | 费用 |
