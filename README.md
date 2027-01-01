@@ -435,7 +435,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Name | Description | Links | Fees |
 | --- | --- | --- | --- |
 |System Prompts and Models of AI Tools|The most comprehensive collection of system prompts, tool definitions, and model configurations for mainstream AI tools (Cursor, Claude Code, Windsurf, Trae, v0, etc.). Essential for studying Prompt Engineering and AI Agent architectures.|[GitHub](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) ![GitHub Repo stars](https://img.shields.io/github/stars/x1xhlol/system-prompts-and-models-of-ai-tools?style=social)|Free|
-| DSH Explore | Try a game or fly through a 3D galaxy before writing a prompt. On supported projects, DSH Explore turns your idea into an editable prompt in DeepSeek Harness with a credit and source link. | [Website](https://dshapp.ai/) · [Plugin](https://github.com/beacon-ai-labs/dsh-explore) | Free public previews. Model costs depend on the provider. |
+| DSH Explore | Try AI games, 3D scenes and interactive apps in Beacon AI Labs’ gallery. Copy prompt templates and use the included tests to check what you build. The optional DeepSeek Harness plugin finds projects in chat. | [Prompt templates](https://dshapp.ai/templates) | Free templates and public previews. Model usage depends on your provider’s rates. |
 
 ### LLM training platform
 | Name | Description | Links | Fees |
