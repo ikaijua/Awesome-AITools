@@ -470,6 +470,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | IndexTTS | Bilibili's open-source industrial-grade controllable zero-shot text-to-speech system. Current flagship: **IndexTTS-2.5** supports Chinese, English, Japanese, Spanish, and Arabic with emotion control, speaking-speed control, and Pinyin/CMU/Japanese-Kana pronunciation control. Faster inference than 2.0; deployable via vLLM.<br>Online Demo: https://huggingface.co/spaces/IndexTeam/IndexTTS-2.5-Demo<br>Paper: https://arxiv.org/abs/2601.03888 | [GitHub](https://github.com/index-tts/index-tts) ![GitHub Repo stars](https://img.shields.io/github/stars/index-tts/index-tts?style=social) | Free |
 | Azure Text to speech| Microsoft's cloud text-to-speech service (now Azure Speech in Foundry Tools, part of Azure AI Foundry)| [Website](https://speech.microsoft.com/portal/voicegallery) |Paid / 500,000 characters per month free|
 | Hailuo AI Text to Speech | Offer over 300 voices in 17 languages and multiple accents, covering a wide range of styles and age groups to provide the voice effects you need.| [Website](https://www.hailuo.ai/audio) |Limited-time Free|
+| Giggy Speech | Text-to-speech, voice cloning, and audio transcription API with a remote MCP server (`https://giggy.ai/mcp`), supporting OAuth 2.0 and Bearer API keys. | • [Website](https://giggy.ai)<br>• [GitHub](https://github.com/giggy-ai/giggy-mcp) | Free tier/Paid |
 
 ### Voice Cloning & Conversion
 

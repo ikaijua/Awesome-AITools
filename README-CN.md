@@ -498,6 +498,7 @@
 | 配音神器 | 有网页端、windows客户端工具，使用比较方便 | [官网](https://peiyinshenqi.club/) |免费/付费|
 |QwenAudio/CosyVoice|阿里开源的TTS模型|[GitHub](https://github.com/QwenAudio/CosyVoice) ![GitHub Repo stars](https://img.shields.io/github/stars/QwenAudio/CosyVoice?style=social)|免费|
 | fish-speech | 输入 10 到 30 秒声音样本即可生成高质量 TTS 输出。已归入 Fish Audio 品牌线：开源主线 Fish Audio S2 / S2-Pro，云端 API 旗舰 S2.1 Pro（83 语种）；旧 Fish Speech 1.5 已停止演进。 | [GitHub](https://github.com/fishaudio/fish-speech) ![GitHub Repo stars](https://img.shields.io/github/stars/fishaudio/fish-speech?style=social) | 免费 |
+| Giggy Speech | 文字转语音、声音克隆与音频转写 API，提供远程 MCP 服务器（`https://giggy.ai/mcp`），支持 OAuth 2.0 与 Bearer API Key 接入。 | • [官网](https://giggy.ai)<br>• [GitHub](https://github.com/giggy-ai/giggy-mcp) | 免费额度/付费 |
 | open-mmlab/Amphion | 开源音频、音乐和语音生成工具包， 在线使用：https://huggingface.co/amphion<br> 文章介绍：机器之心：[霉霉演唱《稻香》，国内团队的Amphion音频生成火了](https://mp.weixin.qq.com/s/2oR7tu-ltnXnZqNCi-unlA) | [GitHub](https://github.com/open-mmlab/Amphion) ![GitHub Repo stars](https://img.shields.io/github/stars/open-mmlab/Amphion?style=social) | 免费 |
 
 ### 声音克隆与变声
