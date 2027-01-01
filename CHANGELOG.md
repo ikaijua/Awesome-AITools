@@ -2,6 +2,9 @@
 
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
+## January 2027
+- Added KnownPet to General LLM Applications: bilingual (EN/ZH) AI pet care advisor, pet-food label scanner, and no-signup dog and cat safety calculators
+
 ## December 2026
 - Added free-llm-apis to Agent Skills: skill for choosing and setting up LLM providers with permanent free tiers (both EN/CN)
 - Added HotAPI to Video Creation and AI Infrastructure Platform
