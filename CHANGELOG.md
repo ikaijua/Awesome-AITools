@@ -2,6 +2,9 @@
 
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
+## January 2027
+- Added ChronoVM to AI Infrastructure Platform: bare-metal AMD Zen 5 Linux KVM microVM sandbox cloud for parallel AI agent swarms with live Merkle CoW forks, $0/hr idle sleep, and Streamable HTTP MCP (both EN/CN)
+
 ## December 2026
 - Added free-llm-apis to Agent Skills: skill for choosing and setting up LLM providers with permanent free tiers (both EN/CN)
 - Added HotAPI to Video Creation and AI Infrastructure Platform
