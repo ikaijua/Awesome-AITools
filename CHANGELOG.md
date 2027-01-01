@@ -2,6 +2,9 @@
 
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
+## January 2027
+- Added JuXiaoMan (剧小满) to AI Video Creation: free streaming site for AI animated dramas and live-action short dramas, 166 series / 2,093 episodes, mobile-first, no registration required (both EN/CN)
+
 ## December 2026
 - Added free-llm-apis to Agent Skills: skill for choosing and setting up LLM providers with permanent free tiers (both EN/CN)
 - Added HotAPI to Video Creation and AI Infrastructure Platform
