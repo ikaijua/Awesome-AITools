@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added AISpecLab to LLM Inference & Deployment: 100% client-side checker for which local AI models fit a GPU, Mac, laptop or phone, with a PC-vs-Cloud payback calculator (both EN/CN)
 - Added free-llm-apis to Agent Skills: skill for choosing and setting up LLM providers with permanent free tiers (both EN/CN)
 - Added HotAPI to Video Creation and AI Infrastructure Platform
 - Merged ChatGPT/Codex, Claude/Claude Code, Gemini/Antigravity and Tencent Yuanbao/WorkBuddy into one entry per vendor in AI Assistants & Proprietary Models
