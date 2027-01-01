@@ -2,6 +2,9 @@
 
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
+## January 2027
+- Added Tianji Ziwei to Agent Skills: deterministic TypeScript Agent Skill, CLI, and remote Streamable HTTP MCP server for Chinese lunisolar calendar, 3-layer Ziwei Doushu charts, and Yangzhai 64-hexagram lookup (both EN/CN)
+
 ## December 2026
 - Added free-llm-apis to Agent Skills: skill for choosing and setting up LLM providers with permanent free tiers (both EN/CN)
 - Added HotAPI to Video Creation and AI Infrastructure Platform
