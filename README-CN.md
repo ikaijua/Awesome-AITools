@@ -294,6 +294,7 @@
 | ArtificialWatch | 新 AI 模型发布即时提醒，覆盖各大实验室。每 60 秒扫描厂商 API，只有新模型真正响应 API 请求才会提醒；公开记录每次发布的首次发现与确认时间。邮件和推送提醒免费，付费方案增加短信和电话提醒。 | [官网](https://artificialwatch.com) | 免费/付费 |
 | NeoLabs | 按估值对 100+ 家 AI 研究实验室做的主观排名，给出清晰的「neolab」定义（顶尖研究员、重算力、无显著营收、$2.5 亿+ 融资），并对每家是否契合逐一判定。快速看清谁在造前沿模型、实验室格局如何演化。 | [官网](https://debarghyadas.com/neolabs/) | 免费 |
 | AIHOT | 跟踪中文 AI 行业动态，把同一事件的不同报道合成可追踪的时间线，保留原文入口，并提供日报、周报和月报。 | [官网](https://aihot.news/) | 免费 |
+| AI Power Atlas | 基于多个公开数据源（Epoch AI、微软 AI 扩散报告、OWID、Anthropic 经济指数、BLS、Hugging Face、npm、PyPI、YC、PeeringDB）自动构建的全球 AI 格局开放数据地图。覆盖全球 AI 采用率、大型算力园区、芯片/EUV/HBM 供应链瓶颈、电力缺口、机器人、千兆瓦园区模拟器与每日引证动态——零后端，提供 CSV、JSON/GeoJSON 与 RSS 2.0 导出。 | [在线地图](https://amir-h-rassafi.github.io/ai-power-atlas/)、[GitHub](https://github.com/amir-h-rassafi/ai-power-atlas) ![GitHub Repo stars](https://img.shields.io/github/stars/amir-h-rassafi/ai-power-atlas?style=social) | 免费 |
 
 ### AI 安全与逆向工程
 | 名称 | 说明 | 链接 | 费用 |
