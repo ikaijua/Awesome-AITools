@@ -439,6 +439,7 @@ Store and retrieve historical memory, and build context from codebases and knowl
 | Notion AI | AI-assisted note-taking software | [Website](https://www.notion.so) | with certain free AI trials, AI features $10/month |
 | Obsidian | Powerful local-first markdown note-taking tool with extensive AI plugin ecosystem - supports AI summarization, RAG, and intelligent note processing via community plugins | [Website](https://obsidian.md/) | Free/Paid|
 | Deep L Write | English and German writing tools to fix writing errors and rewrite sentences promptly. | [Website](https://www.deepl.com/write) | Free version to use with text word limit / paid upgrade available |
+| SAGALITH | All-in-one private worldbuilding and novel writing workspace linking an interactive story bible (Atlas maps, timelines, family trees) with chapters via @-mentions and optional AI assistance | [URL](https://www.sagalith.com/) | Free plan (all tools, 2 worlds, full exports) / Paid $9–$19/mo |
 
 
 ### Translation
