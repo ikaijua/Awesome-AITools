@@ -395,6 +395,7 @@
 | PixVerse | 利用文本和照片创建令人惊叹的人工智能视频 | [官网](https://app.pixverse.ai/) |付费/试用|
 | Dream Machine | Luma AI 的视频生成工具（Dream Machine 品牌已停用，旧链接跳转至 lumalabs.ai/app）。能根据文本和图像快速制作高质量、逼真的视频，底层采用 **Luma Ray 3.2**。<br>定价页已无公开免费档，最低付费档 Plus 为 $30/月（年付约合 $25/月）。[官方介绍视频](https://www.youtube.com/watch?v=Zb3tffmBPRE) | [官网](https://lumalabs.ai/) | 付费 |
 | Runway | AI 视频生成与编辑平台——AI 电影制作的开创者。当前 Gen-4/Gen-4.5 模型支持文生视频、图生视频、视频生视频、运动笔刷及高级电影级镜头控制。 | [官网](https://runwayml.com/) | 免费试用/付费 |
+| VideoBase | 多模型浏览器端 AI 视频工作室，聚合主流视频、图像/控图与动作迁移引擎，并提供免登录本地创作工具（AI 分镜生成器、视频抽帧器）及 CC BY 4.0 开源每秒成本基准。采用一次性永不过期积分包按量计费，无月度订阅，失败生成自动退积分。 | • [官网](https://videobase.app/)<br>• [成本基准](https://videobase.app/ai-video-cost-calculator) | 免费/付费 |
 | krea.ai | 提供文生图/视频、图片放大、模型训练等功能，已自研并开源 **Krea 2** 图像基础模型（社区许可）；视频侧以聚合 Veo、Kling、Luma、Runway、Seedance 等第三方模型为主。 | [官网](https://www.krea.ai/) | 免费试用/付费 |
 | HeyGen | 根据文字生成数字人配音视频——领先的 AI 数字人视频平台，以逼真的虚拟主播和多语言口播著称。 | [官网](https://app.heygen.com/) | 免费试用/付费 |
 | Palmier Pro | 面向 AI 构建的 macOS 视频编辑器（注意：v0.7.6 之后已转为闭源专有，仓库仅保留历史 GPLv3 源码）。结合专业时间线剪辑、AI 辅助工作流，以及 Seedance、Kling、Nano Banana 等生成式图像/视频能力；<br>支持 MCP，可让 Claude Code、Codex、Cursor 或内置 Agent 控制视频时间线。仅支持 Apple Silicon Mac。 | [GitHub](https://github.com/palmier-io/palmier-pro) ![GitHub Repo stars](https://img.shields.io/github/stars/palmier-io/palmier-pro?style=social) | 免费/付费 |
