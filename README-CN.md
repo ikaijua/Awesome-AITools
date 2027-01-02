@@ -374,6 +374,7 @@
 | Skybox AI | 输入文字生成360度全景图片 | [官网](https://www.blockadelabs.com/) | 免费/ 付费|
 | Stitch | Google Labs 推出的 AI 驱动 UI 设计工具，主打“氛围设计（vibe design）”。支持通过文字提示、草图或语音生成高保真多屏原型、设计系统和前端代码，可导出到 Figma 或 Google AI Studio，并提供 MCP Server 与 SDK 供编码代理调用。 | [官网](https://stitch.withgoogle.com/) | 免费 |
 | Anatomy | Claude Code / Codex / OpenCode / Antigravity 的 Agent Skill，能把技术概念解释成可交互的等距 SVG 图解。它不画普通框图，而是先「发明」一个工作原理就是该概念的实物——比如把令牌桶限流器变成弹子锁、把 GPU 上下文共享变成龙门绘图仪——再用自研 kit 渲染为 SVG、SVG+WebGL 着色器或真 3D。输出可为独立 HTML、单张 SVG 或 React/Next.js 组件，并自带几何审计和无头 Chrome 校验。 | [GitHub](https://github.com/wheresryan22/anatomy) ![GitHub Repo stars](https://img.shields.io/github/stars/wheresryan22/anatomy?style=social) | 免费 |
+| ScreenBench | 面向 Claude Code、Cursor 与 Codex 的本地优先 UI 设计系统库与 21 工具 MCP 工作台（`npx -y screenbench@latest setup`），内置 122 套成套多屏 HTML/CSS 规范（36 套 MIT 永久免费 + 86 套 Pro 买断）、88 个零依赖 WebGL2/CSS 微动效（中位 5.3 KB gzipped）与 15 套可交互 App 动效；提供本地多屏画布、按 C 点选 DOM 批注及一键导入可编辑 Figma 图层（专注前端与视觉规范，不负责后端数据库或云部署）。 | • [官网](https://screenbench.dev/)<br>• [GitHub](https://github.com/xintu1314/screenbench) ![GitHub Repo stars](https://img.shields.io/github/stars/xintu1314/screenbench?style=social) | 免费/付费 |
 
 ### AI 视频创作
 | 名称 | 说明 | 链接 | 费用 |
