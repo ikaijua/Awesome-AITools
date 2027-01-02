@@ -3,6 +3,7 @@
 All notable changes to the Awesome AI Tools list will be documented in this file.
 
 ## December 2026
+- Added Frontier AI Feed Reader to AI News & Information: zero-dependency Chrome MV3 extension sorting 17 frontier AI labs & engineering blogs into 7 layers across New Tab and Side Panel with OPML export (both EN/CN)
 - Added free-llm-apis to Agent Skills: skill for choosing and setting up LLM providers with permanent free tiers (both EN/CN)
 - Added HotAPI to Video Creation and AI Infrastructure Platform
 - Merged ChatGPT/Codex, Claude/Claude Code, Gemini/Antigravity and Tencent Yuanbao/WorkBuddy into one entry per vendor in AI Assistants & Proprietary Models
