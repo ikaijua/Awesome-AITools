@@ -139,6 +139,7 @@ Hosted API prices are in USD per million input tokens; the APIs listed do not ch
 
 ### AI Agent
 | Name | Description | Links | Fees |
+- [Artificial Persona](https://artificialpersona.org) - One shared memory, drive, `AGENTS.md` instructions, `SKILL.md` skills, and MCP connections across every AI app with isolated personas. Free tier + MIT local edition.
 | --- | --- | --- | --- |
 | Kimi Code | 🌟 Moonshot AI's AI agent CLI that runs in your terminal — stands out with native video input and first-class Chinese-language support.<br>Reads and edits code, runs shell commands, searches files, fetches web pages, and plans next steps based on feedback. Supports compatible model providers, AI-native MCP configuration, subagents, lifecycle hooks, and ACP editor integration (Zed, JetBrains). [More Info](https://github.com/ikaijua/Awesome-AITools/discussions/976) [Comparison](https://github.com/ikaijua/Awesome-AITools/discussions/1116) | [GitHub](https://github.com/MoonshotAI/kimi-code) ![GitHub Repo stars](https://img.shields.io/github/stars/MoonshotAI/kimi-code?style=social) | Free code; model and compute may cost extra |
 | Hermes Agent | 🌟 Open-source agent by Nous Research with multiple model providers and custom endpoints, cross-session memory, skills, and several runtime environments. [More Info](https://github.com/ikaijua/Awesome-AITools/discussions/1461) | [GitHub](https://github.com/NousResearch/hermes-agent) ![GitHub Repo stars](https://img.shields.io/github/stars/NousResearch/hermes-agent?style=social) | Free code; model and compute may cost extra |
